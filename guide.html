@@ -123,6 +123,15 @@
   .row.hide,.group.hide{display:none}
   .none{display:none;color:var(--muted);padding:20px 0}
 
+  /* image slot waiting for a real screenshot */
+  .slot{margin:12px 0 2px;max-width:520px;border:2px dashed var(--muted);border-radius:12px;padding:22px 18px;text-align:center;color:var(--muted);font-size:13.5px;background:repeating-linear-gradient(45deg,transparent 0 10px,rgba(0,0,0,.025) 10px 20px)}
+  .slot b{display:block;color:var(--ink);font-size:13px;margin-bottom:4px}
+  .kicker{font-family:"Instrument Serif","IBM Plex Sans Thai",serif;font-size:clamp(24px,3.4vw,32px);color:var(--accent);margin:-2px 0 10px}
+  .tree pre{white-space:pre;overflow-x:auto;word-break:normal}
+  .cta{text-align:center;background:var(--accent-soft);border:1.5px solid var(--ink);border-radius:16px;box-shadow:4px 4px 0 var(--ink);padding:26px 20px}
+  .cta small{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+  .cta p{font-size:18px;font-weight:500;margin-bottom:16px}
+  .cta a{display:inline-block;font-weight:600;padding:12px 26px;border-radius:999px;background:var(--ink);color:var(--bg)}
   /* prompts */
   .prompts{display:grid;gap:16px}
   .code{background:var(--code);color:var(--code-ink);border-radius:14px;overflow:hidden;border:1.5px solid var(--ink)}
@@ -250,6 +259,8 @@
           if (x.w) im.style.maxWidth = x.w + "px";
           f.appendChild(im); if (x.cap) f.appendChild(el("figcaption", "", x.cap)); d.appendChild(f);
         }
+        // { slot: "what screenshot goes here" } = empty image box until the real screenshot is added
+        if (x && x.slot){ const b = el("div", "slot"); b.append(el("b", "", t("📷 Screenshot coming", "📷 รอใส่ภาพจริง")), document.createTextNode(x.slot)); d.appendChild(b); }
         li.appendChild(d); ol.appendChild(li);
       });
       sec.appendChild(ol);
@@ -277,6 +288,17 @@
         h.append(el("span", "", title), b);
         c.append(h, el("pre", "", code)); box.appendChild(c);
       });
+      sec.appendChild(box);
+    },
+    tree(s, sec){
+      const c = el("div", "code tree"); const h = el("header"); h.appendChild(el("span", "", s.title || ""));
+      c.append(h, el("pre", "", s.text)); sec.appendChild(c);
+    },
+    cta(s, sec){
+      const box = el("div", "cta");
+      if (s.small) box.appendChild(el("small", "", s.small));
+      box.appendChild(el("p", "", s.text));
+      if (s.href){ const a = el("a", "", s.button || "Follow"); a.href = s.href; a.target = "_blank"; a.rel = "noopener"; box.appendChild(a); }
       sec.appendChild(box);
     },
     commands(s, sec){
@@ -329,6 +351,7 @@
     if (m.children.length) app.appendChild(m);
 
     app.appendChild(el("h1", "", d.title));
+    if (d.kicker) app.appendChild(el("p", "kicker", d.kicker));
     if (d.subtitle) app.appendChild(el("p", "sub", d.subtitle));
     if (window.LANG === "en" && !d._en) app.appendChild(el("div", "callout hi", "🇹🇭 This guide is written in Thai — prompts and commands work the same in any language."));
     if (d.greeting) app.appendChild(el("div", "callout hi", d.greeting));

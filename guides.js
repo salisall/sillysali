@@ -19,6 +19,13 @@ const TOOLS  = ["ChatGPT", "Gamma", "HeyGen", "Higgsfield", "Claude", "Multi-too
 
 const GUIDES = [
   {
+    slug: "style-kit", title: "มหากาพย์ตัดคลิปด้วย AI — EP 1 คลังวัตถุดิบ",
+    desc: "ทำ Style Kit ครั้งเดียว ให้ Claude ตัดคลิปออกมาเป็นสไตล์เรา ไม่เหมือนใคร",
+    topic: "AI video", tool: "Claude", keyword: "kits", count: "4 พรอมต์", isNew: true,
+    titleEn: "The Epic of Editing with AI — EP 1: The Style Kit",
+    descEn: "Build a Style Kit once so Claude edits clips in your own style, not everyone else's", countEn: "4 prompts"
+  },
+  {
     slug: "christmas-photobooth", title: "Christmas Photobooth — คลิปโฟโต้บูธแฟลชสตูดิโอ",
     desc: "Prompt เดียวใส่ไฟแดง แฟลชตรงบีต และปริ้นขาวดำเด้งทับหน้าทุกท่า",
     topic: "AI video", tool: "Claude", keyword: "BOOTH", count: "6 ขั้น", isNew: true,

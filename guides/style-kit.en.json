@@ -1,0 +1,133 @@
+{
+ "title": "The Epic of Editing with AI",
+ "kicker": "EP 1 · The Style Kit",
+ "uses": "✦ Made with Claude Pro · Opus 5.5 model",
+ "subtitle": "AI tends to make everyone's videos look the same. Even with your brand colours and fonts, they still come out polished and techy. The key is a \"style kit\" of materials AI can't generate for you. Make it once, use it for every clip.",
+ "greeting": "Thanks for commenting kits 😊 Here are the steps and all 4 prompts for building your Style Kit.",
+ "sections": [
+  {
+   "type": "cards",
+   "label": "before we start",
+   "heading": "What you need",
+   "items": [
+    [
+     "Claude Code",
+     "Use the Claude app (Code tab) or Claude Code in the Terminal. It has to be Claude Code, because Claude needs to open the video files on your computer to transcribe them and grab frames. Pasting the prompts into a normal chat won't work for step 2"
+    ],
+    [
+     "3 of your own videos",
+     "Your 2 most popular clips + your latest one, as video files on your computer (not links)"
+    ],
+    [
+     "Your fonts + graphics",
+     "Your brand font files and graphics saved from Pinterest / Canva. You can start without all of them and add more later"
+    ],
+    [
+     "Allow it when Claude asks",
+     "Claude installs the tools it needs (such as ffmpeg for grabbing frames, and a transcriber) by itself. If it asks for permission, allow it"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "label": "in short",
+   "heading": "The clip in steps",
+   "items": [
+    [
+     "Create a folder called Style Kit",
+     "Use the step 1 prompt below and let Claude create all the subfolders",
+     {
+      "slot": "Finder window showing the Style Kit folder and its subfolders"
+     }
+    ],
+    [
+     "3 of your own videos",
+     "Put them in the first folder (references) so Claude can find your pacing and the phrases you repeat"
+    ],
+    [
+     "Claude distils it into style.md",
+     "To use when making your next clips",
+     {
+      "slot": "The moments.md or style.md file Claude actually wrote"
+     }
+    ],
+    [
+     "Your graphics",
+     "Collect them into the kit (mostly from Pinterest and Canva). Find them once, reuse them every time. This is what makes your clips stand out the most",
+     {
+      "slot": "The graphics/ folder with graphics from Pinterest / Canva"
+     }
+    ],
+    [
+     "Have Claude read this folder before every edit",
+     "Your clip looks like you from the very first frame"
+    ]
+   ]
+  },
+  {
+   "type": "tree",
+   "label": "folder map",
+   "heading": "Folder structure",
+   "title": "Style Kit/",
+   "text": "Style Kit/\n├── references/     ← 3 of my own videos (top performers + my latest)\n├── moments.md      ← written by Claude: pacing + catchphrases\n├── style.md        ← written by Claude: fonts, colours, layout, allowed visuals\n├── fonts/          ← brand font files\n├── logos/          ← official logos of tools I use often\n├── graphics/       ← graphics from Pinterest / Canva\n├── inspiration/    ← screenshots of clips I like (cover vibe)\n└── sounds/         ← clicks, typing sounds, etc."
+  },
+  {
+   "type": "prompts",
+   "label": "copy-paste",
+   "heading": "Prompts, step by step",
+   "intro": "Paste them into Claude one box at a time, in order",
+   "items": [
+    [
+     "Step 1 — Create the folder",
+     "Create a folder called \"Style Kit\" in this project, with subfolders references, fonts, logos, graphics, inspiration, sounds.\nThen tell me which files I should put in each folder. Don't create any other files yet."
+    ],
+    [
+     "Step 2 — Have Claude watch your clips for pacing + catchphrases",
+     "Watch all 3 videos in Style Kit/references/, one at a time.\n1. Transcribe with timestamps (one line per phrase, split at pauses) and grab a frame at every cut. Note what's on screen.\n2. Split into Moments: hook, problem, tool name, steps, typing the prompt, result, twist, CTA, outro.\n   For each, write the exact sentence spoken, its timestamp and what % of the clip it's at.\n3. Find catchphrases that appear in 2 or more clips.\n4. Rank by frequency, no guessing: in all 3 clips = required, in 2 = use when it fits, in 1 = optional extra.\n5. Write the results as a table in Style Kit/moments.md, plus a \"timing map\" (hook ends at what %, main content starts at what %, twist at what %).\nIf there are no view counts, write: \"This is what I repeat. Not yet proven to drive views.\""
+    ],
+    [
+     "Step 3 — Distil it into style.md",
+     "Using moments.md, the images in Style Kit/inspiration/ and the fonts in Style Kit/fonts/,\nwrite Style Kit/style.md. Keep it short and practical:\n- cover vibe (where the title sits, which font pair, how big the size difference is)\n- no more than 2 font families, colours as hex codes\n- layout on a vertical 9:16 screen (where text goes, where screen recordings go, never covering the face)\n- allowed visuals, in order: real screen recordings > real website screenshots > my footage > official logos > graphics from the kit\n- not allowed: AI-generated images, fake screens drawn with code, hand-drawn logos, made-up numbers"
+    ],
+    [
+     "Step 4 — Use the kit every time you edit",
+     "Before planning this edit, read Style Kit/moments.md and Style Kit/style.md.\nTranscribe the new clip, then match every sentence to a Moment in the table.\nOnly use real visuals from Style Kit and the files I give you. If a shot has no real visual, use the talking head + subtitles and list the footage that's missing.\nDon't add any words I didn't say. Before sending the draft, show me a checklist table: which Moments are there/missing, at which second, and which file each visual comes from."
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "check",
+   "heading": "Did it work?",
+   "intro": "After each step you should see this. If you don't, just tell Claude to fix it",
+   "items": [
+    [
+     "Step 1",
+     "A Style Kit folder with 6 subfolders, and Claude telling you which files go in each one. No other files yet"
+    ],
+    [
+     "Step 2",
+     "A moments.md file with a table of Moments: the exact sentence spoken, the timestamp and the % of the clip, plus a timing map. The catchphrases should really be yours. If they sound generic, say \"quote the real sentences from my clips\""
+    ],
+    [
+     "Step 3",
+     "A short style.md: no more than 2 font families, colours as hex codes, the order of allowed visuals and a list of what's not allowed"
+    ],
+    [
+     "Step 4",
+     "Before sending the draft, Claude shows a checklist table: which Moments are there/missing, at which second, and which file each visual comes from. If it doesn't, ask for it before you accept the draft"
+    ]
+   ]
+  },
+  {
+   "type": "tips",
+   "label": "tip",
+   "heading": "Tips",
+   "items": [
+    "Reference clips: your 2 most popular clips + your latest one",
+    "Every time you praise or criticise an AI edit, say \"note this in moments.md or style.md with today's date\". The kit gets better over time",
+    "Find graphics once, keep them in graphics/, and name files so you know what they are"
+   ]
+  }
+ ]
+}
