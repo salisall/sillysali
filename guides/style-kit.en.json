@@ -1,6 +1,5 @@
 {
  "title": "The Epic of Editing with AI",
- "kicker": "EP 1 · The Style Kit",
  "uses": "✦ Made with Claude Pro · Opus 5.5 model",
  "subtitle": "AI tends to make everyone's videos look the same. Even with your brand colours and fonts, they still come out polished and techy. The key is a \"style kit\" of materials AI can't generate for you. Make it once, use it for every clip.",
  "greeting": "Thanks for commenting kits 😊 Here are the steps and all 4 prompts for building your Style Kit.",
@@ -107,15 +106,12 @@
   },
   {
    "type": "steps",
-   "label": "in short",
+   "label": "The Style Kit",
    "heading": "The clip in steps",
    "items": [
     [
      "Create a folder called Style Kit",
-     "Use the step 1 prompt below and let Claude create all the subfolders",
-     {
-      "slot": "Finder window showing the Style Kit folder and its subfolders"
-     }
+     "Use the step 1 prompt below and let Claude create all the subfolders"
     ],
     [
      "3 of your own videos",
@@ -123,17 +119,11 @@
     ],
     [
      "Claude distils it into style.md",
-     "To use when making your next clips",
-     {
-      "slot": "The moments.md or style.md file Claude actually wrote"
-     }
+     "To use when making your next clips"
     ],
     [
      "Your graphics",
-     "Collect them into the kit (mostly from Pinterest and Canva). Find them once, reuse them every time. This is what makes your clips stand out the most",
-     {
-      "slot": "The graphics/ folder with graphics from Pinterest / Canva"
-     }
+     "Collect them into the kit (mostly from Pinterest and Canva). Find them once, reuse them every time. This is what makes your clips stand out the most"
     ],
     [
      "Have Claude read this folder before every edit",
