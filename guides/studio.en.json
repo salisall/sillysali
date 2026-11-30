@@ -1,0 +1,138 @@
+{
+ "title": "Studio — my own clip-editing studio",
+ "uses": "✦ Made with Claude Pro · Opus 5.5 model",
+ "subtitle": "A clip-editing website that runs on your computer (localhost) for vertical 9:16 talking-head clips. Claude does the first cut, then you fine-tune shot by shot.",
+ "greeting": "This is the studio I'm about to build. Copy the prompt below and start building your own.",
+ "sections": [
+  {
+   "type": "cards",
+   "label": "before we start",
+   "heading": "What you need",
+   "items": [
+    [
+     "Claude Code",
+     "Use the Claude app (Code tab) or Claude Code in the Terminal, since it has to create files and run a website on your computer"
+    ],
+    [
+     "Tools",
+     "Node.js, FFmpeg, Whisper, Remotion and HyperFrames. If any are missing, Claude installs them first"
+    ],
+    [
+     "A talking-head clip",
+     "A vertical 9:16 clip you've recorded"
+    ],
+    [
+     "Real visuals",
+     "Images or screen recordings from real websites or apps you want to use"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "label": "how it works",
+   "heading": "4 pages, one step at a time",
+   "items": [
+    [
+     "Upload",
+     "Drop in your recorded clip + the real images/screen recordings you'll use + a short brief box saying what the clip is about"
+    ],
+    [
+     "Generate",
+     "Transcribe, split into shots by sentence, cut silences/repeats/mistakes, let Claude pick the best shots for about 1 minute, write the cover text, and suggest which shots need visuals"
+    ],
+    [
+     "Review shot by shot",
+     "Shot list on the left: drag to reorder, right-click to delete, see cut shots and bring them back, a + button to write a change request for Claude, and ↶ (⌘Z) to undo every edit step by step. Preview and editing tabs on the right"
+    ],
+    [
+     "Render",
+     "A 1080x1920, 30fps file"
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "step 3",
+   "heading": "Editing tabs on the review page",
+   "items": [
+    [
+     "Motion",
+     "Motion cards to drop in, e.g. words popping one by one with sound, typing into a Claude chat box, text running behind you, images popping up behind you, zoom in/out, star transitions"
+    ],
+    [
+     "Insert / B-roll",
+     "Place an image or video on a shot: drag, resize, round corners, pick an entrance (pop up/slide/pop/zoom), when it appears, how long it stays, video speed"
+    ],
+    [
+     "Text",
+     "On-screen text: font, colour, size, entrance (type/pop/zoom/wave/float), when it appears, how long, and copy the style to other shots"
+    ],
+    [
+     "Sub",
+     "Edit subtitles and the shot's heading"
+    ],
+    [
+     "Trim",
+     "Trim the start/end of a shot and change its speed"
+    ],
+    [
+     "FX",
+     "Your sound-effect library: add one to each shot with a start time and volume"
+    ],
+    [
+     "Brand",
+     "Adjust this clip's look right there"
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "more pages",
+   "heading": "Other pages",
+   "items": [
+    [
+     "Brand Kit",
+     "Save several styles. Each has a cover (lettering, font, colour, size, spacing, border), subtitles, headings and an ending (comment call-to-action). Pick one per clip"
+    ],
+    [
+     "Motion Lab",
+     "All motion cards in one place, each showing just the motion on a transparent background. Cards you like show up in the Motion tab"
+    ]
+   ]
+  },
+  {
+   "type": "tips",
+   "label": "rules",
+   "heading": "Ground rules",
+   "items": [
+    "The preview must match the rendered file exactly (timing, moves, sound, speed)",
+    "Real things only: screens from real websites or apps, real brand logos. No generated images or fake screens (except typing what I said into a real chat box image)",
+    "Saves automatically, no save button",
+    "No background music (add it yourself after rendering)",
+    "Never render over my clip unless I say so"
+   ]
+  },
+  {
+   "type": "prompts",
+   "label": "copy-paste",
+   "heading": "Prompt to build the studio",
+   "intro": "Paste it into Claude Code",
+   "items": [
+    [
+     "Clip-editing studio",
+     "Help me build my own \"clip-editing studio\": a website that runs on my computer (localhost) for editing vertical 9:16 talking-head clips. Claude does the cutting, then I fine-tune shot by shot.\n\nTools: Node.js (server + plain HTML pages), FFmpeg (cutting/converting files), Whisper (speech to text), Remotion and HyperFrames (motion graphics + rendering). Store data as JSON files in the project folder. If any of these aren't installed, install them first.\n\n4 pages, one step at a time:\n1. Upload: drop in my recorded clip + the real images/screen recordings I'll use + a short brief box saying what this clip is about\n2. Generate: transcribe, split into shots by sentence, cut silences/repeats/mistakes, have Claude pick the best shots for about 1 minute, write the cover text, and suggest which shots should have visuals\n3. Review shot by shot: shot list on the left, preview and editing tabs on the right\n   - Shot list: drag to reorder, right-click to delete a shot, see cut shots and bring them back, a + button to write a change request for Claude (then I type \"do the requests\" in the chat)\n   - ↶ undo button (and ⌘Z) undoes every edit step by step\n   - Motion tab: motion cards to click in, e.g. words popping one by one with sound, typing text into a Claude chat box, text running behind me, images popping up behind me (cut me out and keep me in front), zoom in/out, star transitions\n   - Insert / B-roll tab: place an image or video on a shot, drag, resize, round corners, pick an entrance (pop up/slide/pop/zoom), when it appears, how long it stays, video speed\n   - Text tab: on-screen text, pick font, colour, size, entrance (type/pop/zoom/wave/float), when it appears, how long it stays, and copy the style to other shots\n   - Sub tab: edit subtitles and the shot's heading\n   - Trim tab: trim the start/end of a shot and change its speed\n   - FX tab: my sound-effect library, add one to each shot with a \"starts at\" time and volume\n   - Brand tab: adjust this clip's look right there\n4. Render: a 1080x1920, 30fps file\n\nOther pages:\n- Brand Kit: save several styles, each with a cover (lettering style, font, colour, size, spacing, border), subtitles, headings and an ending (comment call-to-action), then pick one per clip\n- Motion Lab: all motion cards in one place, each showing just the motion on a transparent background. Cards I like show up in the Motion tab\n\nGround rules:\n- The preview must match the rendered file exactly (timing, moves, sound, speed)\n- Real things only: screens from real websites or apps, real brand logos. No generated images or fake screens (except typing what I said into a real chat box image)\n- Save automatically, no save button\n- No background music (I add it myself after rendering)\n- Never render over my clip unless I say so\n\nStart with the smallest version that works (upload → generate → review → render), then add tabs one at a time. After each step, open it in the browser so I can try it."
+    ]
+   ]
+  },
+  {
+   "type": "tips",
+   "label": "tip",
+   "heading": "Tips",
+   "items": [
+    "Tools not installed yet? Do the \"get your computer ready\" part of the kits guide first",
+    "Start with the smallest version that works (upload → generate → review → render), then add tabs one at a time",
+    "After each step, have Claude open it in the browser so you can try it before moving on"
+   ]
+  }
+ ]
+}
