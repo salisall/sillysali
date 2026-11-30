@@ -30,6 +30,83 @@
   },
   {
    "type": "steps",
+   "label": "set up first",
+   "heading": "ขั้นแรก: เตรียมเครื่องให้พร้อม",
+   "items": [
+    [
+     "อัดให้จบในเทคเดียว",
+     "พูดให้จบทีเดียว ยาวประมาณ 2–3 นาที แล้วค่อยให้ AI ตัด ช่วยประหยัดเวลาเจนและประหยัดโทเคน",
+     {
+      "img": "guides/img/ai-video-start/record.jpg",
+      "alt": "ภาพจากคลิป ตอนพูดเรื่องการอัด",
+      "w": 130
+     }
+    ],
+    [
+     "สร้างโฟลเดอร์ AI Video",
+     "ทุกอย่างอยู่ในโฟลเดอร์เดียว Claude จะเข้าไปอ่านและเรนเดอร์ในนี้ทั้งหมด ข้างในมี setup (เครื่องมือที่ติดตั้ง), remotion (กราฟิก), reference (คลิปสไตล์ที่อยากทำ) และ raw footage (คลิปที่เราอัด)",
+     {
+      "img": "guides/img/ai-video-start/folder.jpg",
+      "alt": "ภาพจากคลิป โฟลเดอร์ AI Video",
+      "w": 130
+     }
+    ],
+    [
+     "ติดตั้ง 4 เครื่องมือ",
+     "สี่ตัวนี้พอสำหรับเริ่มต้น: ffmpeg-llm, WhisperAI, Remotion + HyperFrames และ capcut-mcp ดูว่าแต่ละตัวทำอะไรด้านล่าง"
+    ],
+    [
+     "หรือให้ Claude ติดตั้งให้",
+     "ก็อปพรอมต์ด้านล่างไปวางในแชต Claude ได้เลย",
+     {
+      "img": "guides/img/ai-video-start/claude.jpg",
+      "alt": "ภาพจากคลิป พิมพ์ในช่อง Claude",
+      "w": 130
+     }
+    ]
+   ],
+   "intro": "ทำ 4 ขั้นนี้ก่อนให้ Claude ตัดคลิปให้ หรือข้ามไปขั้นที่ 4 แล้วก็อปพรอมต์ไปใช้ได้เลย"
+  },
+  {
+   "type": "cards",
+   "label": "the tools",
+   "heading": "4 เครื่องมือ",
+   "items": [
+    [
+     "ffmpeg-llm",
+     "ตัดต่อ แปลงไฟล์วิดีโอ",
+     "guides/img/ai-video-start/ffmpeg.jpg"
+    ],
+    [
+     "WhisperAI",
+     "ถอดเสียงพูดเป็นตัวหนังสือ",
+     "guides/img/ai-video-start/whisper.jpg"
+    ],
+    [
+     "Remotion + HyperFrames",
+     "ทำกราฟิกเคลื่อนไหว เรนเดอร์เป็นคลิป",
+     "guides/img/ai-video-start/remotion.jpg"
+    ],
+    [
+     "capcut-mcp",
+     "ส่งงานเข้า CapCut ไปแก้ด้วยมือต่อได้",
+     "guides/img/ai-video-start/capcut.jpg"
+    ]
+   ]
+  },
+  {
+   "type": "prompts",
+   "label": "copy-paste",
+   "heading": "พรอมต์ให้ Claude ติดตั้งให้",
+   "items": [
+    [
+     "เตรียมเครื่องตัดคลิปด้วย AI",
+     "ช่วยเตรียมเครื่องสำหรับตัดคลิปด้วย AI ให้หน่อย\n1. สร้างโฟลเดอร์ \"AI Video\" บน Desktop ข้างในมีโฟลเดอร์ setup, remotion, reference และ raw footage\n2. ติดตั้ง FFmpeg, Whisper, Remotion และ HyperFrames\n3. เชื่อม capcut-mcp จาก GitHub เพื่อส่งงานเข้า CapCut\nเสร็จแล้วเช็กว่าทุกตัวใช้งานได้ แล้วสรุปให้ฉันสั้นๆ"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
    "label": "in short",
    "heading": "สรุปคลิปเป็นขั้นตอน",
    "items": [

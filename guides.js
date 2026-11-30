@@ -19,18 +19,11 @@ const TOOLS  = ["ChatGPT", "Gamma", "HeyGen", "Higgsfield", "Claude", "Multi-too
 
 const GUIDES = [
   {
-    slug: "ai-video-start", title: "AI ตัดคลิป เริ่มยังไงดี — EP.1 จับมือเริ่ม",
-    desc: "4 ขั้นเตรียมเครื่องก่อนให้ Claude ตัดคลิป + พรอมต์ให้ Claude ติดตั้งให้",
-    topic: "AI video", tool: "Claude", keyword: "START", count: "4 ขั้น", isNew: true,
-    titleEn: "Editing clips with AI: where to start — EP.1",
-    descEn: "4 steps to set up before Claude edits your clips + a prompt that has Claude install everything", countEn: "4 steps"
-  },
-  {
     slug: "style-kit", title: "มหากาพย์ตัดคลิปด้วย AI — EP 1 คลังวัตถุดิบ",
     desc: "ทำ Style Kit ครั้งเดียว ให้ Claude ตัดคลิปออกมาเป็นสไตล์เรา ไม่เหมือนใคร",
-    topic: "AI video", tool: "Claude", keyword: "kits", count: "4 พรอมต์", isNew: true,
+    topic: "AI video", tool: "Claude", keyword: "kits", count: "5 พรอมต์", isNew: true,
     titleEn: "The Epic of Editing with AI — EP 1: The Style Kit",
-    descEn: "Build a Style Kit once so Claude edits clips in your own style, not everyone else's", countEn: "4 prompts"
+    descEn: "Build a Style Kit once so Claude edits clips in your own style, not everyone else's", countEn: "5 prompts"
   },
   {
     slug: "christmas-photobooth", title: "Christmas Photobooth — คลิปโฟโต้บูธแฟลชสตูดิโอ",
