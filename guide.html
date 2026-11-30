@@ -73,6 +73,9 @@
   .cards div{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
   .cards b{display:block;font-weight:600}
   .cards p{font-size:14px;color:var(--muted)}
+  .cards div.thumb{display:grid;grid-template-columns:56px 1fr;gap:12px;align-items:center}
+  .cards div.thumb img{width:56px;aspect-ratio:1;object-fit:cover;object-position:50% 64%;border-radius:8px;border:1px solid var(--line)}
+  .cards div.thumb > div{border:none;padding:0;background:none}
 
   .steps{list-style:none;counter-reset:s;display:grid;gap:12px}
   .steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
@@ -241,7 +244,13 @@
   const renderers = {
     cards(s, sec){
       const box = el("div", "cards");
-      s.items.forEach(([title, p]) => { const d = el("div"); d.append(el("b", "", title), el("p", "", p)); box.appendChild(d); });
+      // optional 3rd item: "guides/img/…jpg" = small square picture beside the card text
+      s.items.forEach(([title, p, img]) => {
+        const d = el("div");
+        if (img){ d.className = "thumb"; const im = el("img"); im.src = img; im.alt = ""; im.loading = "lazy"; const tx = el("div"); tx.append(el("b", "", title), el("p", "", p)); d.append(im, tx); }
+        else d.append(el("b", "", title), el("p", "", p));
+        box.appendChild(d);
+      });
       sec.appendChild(box);
     },
     steps(s, sec){

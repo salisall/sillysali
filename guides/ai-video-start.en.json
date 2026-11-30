@@ -1,0 +1,88 @@
+{
+ "title": "Editing clips with AI: where to start",
+ "kicker": "The Epic of Editing with AI · EP.1 Getting started",
+ "uses": "✦ Made with Claude Pro · Opus 5.5 model",
+ "subtitle": "Do these 4 steps before letting Claude edit your clips, or skip to step 4 and copy the prompt.",
+ "sections": [
+  {
+   "type": "steps",
+   "label": "step by step",
+   "heading": "Follow these steps",
+   "items": [
+    [
+     "Record it in one take",
+     "Say everything in one go, about 2–3 minutes, then let AI cut it. It saves generating time and tokens",
+     {
+      "img": "guides/img/ai-video-start/record.jpg",
+      "alt": "Frame from the clip, talking about recording",
+      "w": 130
+     }
+    ],
+    [
+     "Create an AI Video folder",
+     "Everything lives in one folder. Claude reads and renders everything in here. Inside: setup (installed tools), remotion (graphics), reference (clips in the style you want) and raw footage (your recordings)",
+     {
+      "img": "guides/img/ai-video-start/folder.jpg",
+      "alt": "Frame from the clip, the AI Video folder",
+      "w": 130
+     }
+    ],
+    [
+     "Install 4 tools",
+     "These four are enough to start: ffmpeg-llm, WhisperAI, Remotion + HyperFrames and capcut-mcp. See what each one does below"
+    ],
+    [
+     "Or let Claude install them",
+     "Copy the prompt below and paste it into Claude",
+     {
+      "img": "guides/img/ai-video-start/claude.jpg",
+      "alt": "Frame from the clip, typing in Claude",
+      "w": 130
+     }
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "label": "the tools",
+   "heading": "4 tools",
+   "items": [
+    [
+     "ffmpeg-llm",
+     "Cuts and converts video files",
+     "guides/img/ai-video-start/ffmpeg.jpg"
+    ],
+    [
+     "WhisperAI",
+     "Turns speech into text",
+     "guides/img/ai-video-start/whisper.jpg"
+    ],
+    [
+     "Remotion + HyperFrames",
+     "Makes motion graphics and renders them as video",
+     "guides/img/ai-video-start/remotion.jpg"
+    ],
+    [
+     "capcut-mcp",
+     "Sends the project to CapCut so you can keep editing by hand",
+     "guides/img/ai-video-start/capcut.jpg"
+    ]
+   ]
+  },
+  {
+   "type": "prompts",
+   "label": "copy-paste",
+   "heading": "Prompt: let Claude set it up",
+   "items": [
+    [
+     "Set up for AI video editing",
+     "Help me set up my computer for editing videos with AI.\n1. Create an \"AI Video\" folder on the Desktop, with folders setup, remotion, reference and raw footage inside\n2. Install FFmpeg, Whisper, Remotion and HyperFrames\n3. Connect capcut-mcp from GitHub so I can send projects to CapCut\nWhen you're done, check that everything works and give me a short summary."
+    ]
+   ]
+  },
+  {
+   "type": "note",
+   "text": "From EP.1 Getting started · next episodes add scripts and plugins"
+  }
+ ]
+}
