@@ -60,6 +60,13 @@
   .callout.hi{border-left-color:var(--accent)}
   .callout.dl{background:var(--butter);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .callout.dl span{font-weight:500}
+  .toolgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+  .toolgrid > div{aspect-ratio:1;display:flex;flex-direction:column;justify-content:space-between;background:var(--paper);border:1.5px solid var(--ink);border-radius:14px;box-shadow:4px 4px 0 var(--ink);padding:14px}
+  .toolgrid > div:nth-child(odd){background:var(--butter)}
+  .toolgrid i{font-style:normal;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;color:var(--muted)}
+  .toolgrid b{display:block;font-family:"Instrument Serif",serif;font-weight:400;font-size:28px;line-height:1.05;overflow-wrap:anywhere}
+  .toolgrid span{font-size:13.5px;color:var(--ink);opacity:.75;line-height:1.4}
+  @media (max-width:560px){ .toolgrid{grid-template-columns:1fr 1fr} .toolgrid b{font-size:24px} }
   .callout.yellow{background:var(--butter);margin-top:16px}
   .dlbtn{display:inline-block;font-weight:600;font-size:14px;padding:10px 18px;border-radius:999px;background:var(--ink);color:var(--bg);white-space:nowrap}
   .dlbtn:hover{transform:translateY(-1px)}
@@ -298,6 +305,12 @@
         h.append(el("span", "", title), b);
         c.append(h, el("pre", "", code)); box.appendChild(c);
       });
+      sec.appendChild(box);
+    },
+    // big square block per tool: items = [name, what it does]
+    tools(s, sec){
+      const box = el("div", "toolgrid");
+      s.items.forEach(([name, what], i) => { const d = el("div"); const top = el("div"); top.append(el("i", "", String(i + 1).padStart(2, "0")), el("b", "", name)); d.append(top, el("span", "", what)); box.appendChild(d); });
       sec.appendChild(box);
     },
     tree(s, sec){

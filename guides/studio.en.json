@@ -12,10 +12,34 @@
     [
      "Claude Code",
      "Use the Claude app (Code tab) or Claude Code in the Terminal, since it has to create files and run a website on your computer"
+    ]
+   ]
+  },
+  {
+   "type": "tools",
+   "label": "tools",
+   "heading": "The tools",
+   "intro": "If any aren't installed yet, Claude installs them first",
+   "items": [
+    [
+     "Node.js",
+     "Server + plain HTML pages"
     ],
     [
-     "Tools",
-     "Node.js, FFmpeg, Whisper, Remotion and HyperFrames. If any are missing, Claude installs them first"
+     "FFmpeg",
+     "Cuts and converts files"
+    ],
+    [
+     "Whisper",
+     "Turns speech into text"
+    ],
+    [
+     "Remotion",
+     "Motion graphics + rendering"
+    ],
+    [
+     "HyperFrames",
+     "Motion graphics + rendering"
     ]
    ]
   },
