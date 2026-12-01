@@ -101,18 +101,6 @@
    ]
   },
   {
-   "type": "tips",
-   "label": "rules",
-   "heading": "Ground rules",
-   "items": [
-    "The preview must match the rendered file exactly (timing, moves, sound, speed)",
-    "Real things only: screens from real websites or apps, real brand logos. No generated images or fake screens (except typing what I said into a real chat box image)",
-    "Saves automatically, no save button",
-    "No background music (add it yourself after rendering)",
-    "Never render over my clip unless I say so"
-   ]
-  },
-  {
    "type": "prompts",
    "label": "copy-paste",
    "heading": "Prompt to build the studio",
