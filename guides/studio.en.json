@@ -16,14 +16,6 @@
     [
      "Tools",
      "Node.js, FFmpeg, Whisper, Remotion and HyperFrames. If any are missing, Claude installs them first"
-    ],
-    [
-     "A talking-head clip",
-     "A vertical 9:16 clip you've recorded"
-    ],
-    [
-     "Real visuals",
-     "Images or screen recordings from real websites or apps you want to use"
     ]
    ]
   },
