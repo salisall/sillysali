@@ -83,7 +83,8 @@
      "Brand",
      "Adjust this clip's look right there"
     ]
-   ]
+   ],
+   "footnote": "✏️ These tabs are just my setup, so make them fit your own style. Want another tab, or don't need one? Edit the prompt or just tell Claude, e.g. \"add a Sticker tab\" or \"remove the FX tab\""
   },
   {
    "type": "cards",

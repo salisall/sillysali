@@ -60,6 +60,7 @@
   .callout.hi{border-left-color:var(--accent)}
   .callout.dl{background:var(--butter);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .callout.dl span{font-weight:500}
+  .callout.yellow{background:var(--butter);margin-top:16px}
   .dlbtn{display:inline-block;font-weight:600;font-size:14px;padding:10px 18px;border-radius:999px;background:var(--ink);color:var(--bg);white-space:nowrap}
   .dlbtn:hover{transform:translateY(-1px)}
 
@@ -375,6 +376,8 @@
       if (s.type === "note"){ app.appendChild(el("p", "note", s.text)); return; }
       const sec = section(s);
       (renderers[s.type] || (() => {}))(s, sec);
+      // optional "footnote": yellow box under the section
+      if (s.footnote) sec.appendChild(el("div", "callout yellow", s.footnote));
       app.appendChild(sec);
     });
 
