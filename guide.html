@@ -67,6 +67,15 @@
   .toolgrid b{display:block;font-family:"Instrument Serif",serif;font-weight:400;font-size:28px;line-height:1.05;overflow-wrap:anywhere}
   .toolgrid span{font-size:13.5px;color:var(--ink);opacity:.75;line-height:1.4}
   @media (max-width:560px){ .toolgrid{grid-template-columns:1fr 1fr} .toolgrid b{font-size:24px} }
+  .sheet{background:var(--paper);border:1.5px solid var(--ink);border-radius:16px;box-shadow:4px 4px 0 var(--ink);padding:8px 18px}
+  .sheet label{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px dashed var(--line);cursor:pointer}
+  .sheet label:first-child{border-top:none}
+  .sheet label.txt{flex-wrap:wrap;cursor:text}
+  .sheet label.txt span{flex:0 0 auto;font-weight:500}
+  .sheet input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent);flex:none}
+  .sheet input[type=text]{flex:1 1 200px;min-width:0;border:none;border-bottom:1.5px solid var(--ink);background:none;font:inherit;color:var(--ink);padding:2px 0;outline:none}
+  .sheet input[type=text]:focus{border-bottom-color:var(--accent)}
+  .sheet .clear{display:block;margin:10px 0 4px auto;font-size:12.5px;color:var(--muted);text-decoration:underline}
   .callout.yellow{background:var(--butter);margin-top:16px}
   .dlbtn{display:inline-block;font-weight:600;font-size:14px;padding:10px 18px;border-radius:999px;background:var(--ink);color:var(--bg);white-space:nowrap}
   .dlbtn:hover{transform:translateY(-1px)}
@@ -312,6 +321,23 @@
       const box = el("div", "toolgrid");
       s.items.forEach(([name, what], i) => { const d = el("div"); const top = el("div"); top.append(el("i", "", String(i + 1).padStart(2, "0")), el("b", "", name)); d.append(top, el("span", "", what)); box.appendChild(d); });
       sec.appendChild(box);
+    },
+    // fill-in worksheet, saved in this browser: items = [label, "check" | "text"]
+    worksheet(s, sec){
+      const key = "sheet:" + slug + ":" + (s.heading || ""); let saved = {};
+      try { saved = JSON.parse(localStorage.getItem(key) || "{}"); } catch(e){}
+      const save = () => { try { localStorage.setItem(key, JSON.stringify(saved)); } catch(e){} };
+      const box = el("div", "sheet"); const inputs = [];
+      s.items.forEach(([label, kind], i) => {
+        const row = el("label", kind === "text" ? "txt" : "");
+        const inp = el("input"); inp.type = kind === "text" ? "text" : "checkbox"; inputs.push(inp);
+        if (kind === "text"){ inp.value = saved[i] || ""; inp.oninput = () => { saved[i] = inp.value; save(); }; row.append(el("span", "", label), inp); }
+        else { inp.checked = !!saved[i]; inp.onchange = () => { saved[i] = inp.checked; save(); }; row.append(inp, el("span", "", label)); }
+        box.appendChild(row);
+      });
+      const c = el("button", "clear", t("Clear worksheet", "ล้างเวิร์กชีต")); c.type = "button";
+      c.onclick = () => { saved = {}; save(); inputs.forEach(x => { x.value = ""; x.checked = false; }); };
+      box.appendChild(c); sec.appendChild(box);
     },
     tree(s, sec){
       const c = el("div", "code tree"); const h = el("header"); h.appendChild(el("span", "", s.title || ""));

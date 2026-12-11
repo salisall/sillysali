@@ -1,0 +1,206 @@
+{
+ "title": "CapCut Web: generate, then fix only what you need",
+ "uses": "✦ Made with CapCut Web · Seedance 2.5 Flash model",
+ "subtitle": "A worksheet for 3 features: generate a first draft with Seedance 2.5 Flash, use AI Edit to fix just one section by typing what you want, and combine the two to finish faster.",
+ "greeting": "Thanks for commenting CAPCUTWEB 😊 Here's a step-by-step worksheet.",
+ "sections": [
+  {
+   "type": "cards",
+   "label": "before we start",
+   "heading": "What you need",
+   "items": [
+    [
+     "CapCut Web",
+     "Open capcut.com. Every step in this worksheet happens on the web"
+    ],
+    [
+     "A clip idea",
+     "Know what kind of clip you want, or have a starting image/video"
+    ],
+    [
+     "A list of fixes",
+     "Note what isn't right yet. You'll use it in the worksheet below"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "label": "feature 1",
+   "heading": "Generate with Seedance 2.5 Flash",
+   "intro": "Use it for the first draft. According to CapCut, it costs about 35% less to generate than Seedance 2.5, with higher quality than 2.0 Mini and 2.0 Fast",
+   "items": [
+    [
+     "Open Video Editor",
+     "From anywhere on CapCut Web, e.g. Home → Video Editor or Video Studio → Generate Video"
+    ],
+    [
+     "Pick Seedance 2.5 Flash",
+     "Select this model and generate your clip"
+    ],
+    [
+     "Add it to the timeline",
+     "Click the generated clip to add it to the timeline"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "label": "feature 2",
+   "heading": "AI Edit: fix just one part",
+   "intro": "Type what you want changed instead of adjusting settings by hand. It edits only the section you pick, no full regeneration",
+   "items": [
+    [
+     "Select a clip on the timeline",
+     "Pick the image or video to fix. You can drag to select just a time range"
+    ],
+    [
+     "Describe the change",
+     "Write it in plain words. You can add an image, video or audio reference too"
+    ],
+    [
+     "AI Edit the selection",
+     "The result replaces the original clip in that section"
+    ],
+    [
+     "Export",
+     "Click Export in the top-right corner"
+    ]
+   ],
+   "footnote": "📌 Works with images and with videos 4–30 seconds long, keeping the original aspect ratio and resolution. It picks the most cost-effective model for the clip length"
+  },
+  {
+   "type": "cards",
+   "label": "what it can do",
+   "heading": "What AI Edit can do",
+   "items": [
+    [
+     "Remove things",
+     "Remove subtitles, watermarks or objects you don't want in frame"
+    ],
+    [
+     "Change the background",
+     "Swap a product's background and make several ad versions"
+    ],
+    [
+     "Change the style",
+     "Adjust colours, mood or the overall look"
+    ],
+    [
+     "Use references",
+     "Add an image, video or audio for AI to follow, so the look stays consistent"
+    ]
+   ]
+  },
+  {
+   "type": "prompts",
+   "label": "copy-paste",
+   "heading": "AI Edit prompt examples",
+   "intro": "Paste one into AI Edit and change the details to match your clip",
+   "items": [
+    [
+     "Remove subtitles",
+     "Remove the subtitles from this clip"
+    ],
+    [
+     "Remove an object",
+     "Remove the cup on the left side of the table"
+    ],
+    [
+     "Change the background",
+     "Replace the background with a clean white studio"
+    ],
+    [
+     "Change the look",
+     "Make the colours warmer, like golden hour light"
+    ]
+   ]
+  },
+  {
+   "type": "steps",
+   "label": "feature 3",
+   "heading": "Generate + AI Edit together",
+   "intro": "Generate once, then fix only what needs fixing, instead of regenerating over and over",
+   "items": [
+    [
+     "Generate a first draft",
+     "Use Seedance 2.5 Flash, as in feature 1"
+    ],
+    [
+     "List the fixes",
+     "Watch the draft and write down everything that isn't right, in the worksheet below"
+    ],
+    [
+     "Edit or regenerate?",
+     "Objects, backgrounds, subtitles and colours can be fixed with AI Edit. Character movement or wrong scene content needs regenerating"
+    ],
+    [
+     "AI Edit only that section",
+     "Keep everything that already works and edit just the selected range"
+    ],
+    [
+     "Compare before and after",
+     "Put the first draft next to the final one and see how long the fixes took"
+    ],
+    [
+     "Export",
+     "Click Export in the top-right corner for a ready-to-use clip"
+    ]
+   ]
+  },
+  {
+   "type": "worksheet",
+   "label": "worksheet",
+   "heading": "Worksheet: before you fix",
+   "intro": "Fill it in right here. It's saved in your browser",
+   "items": [
+    [
+     "First draft generated with Seedance 2.5 Flash",
+     "check"
+    ],
+    [
+     "Fix 1:",
+     "text"
+    ],
+    [
+     "Fix 2:",
+     "text"
+    ],
+    [
+     "Fix 3:",
+     "text"
+    ],
+    [
+     "Needs regenerating (movement/scene content):",
+     "text"
+    ],
+    [
+     "Selected only the range to fix on the timeline (30 s max)",
+     "check"
+    ],
+    [
+     "Total time spent fixing:",
+     "text"
+    ],
+    [
+     "Compared before and after",
+     "check"
+    ],
+    [
+     "Exported",
+     "check"
+    ]
+   ]
+  },
+  {
+   "type": "tips",
+   "label": "tip",
+   "heading": "Tips",
+   "items": [
+    "For a small fix, don't regenerate the whole clip. AI Edit just that section and save time and credits",
+    "Select the narrowest time range you can, only where the fix is",
+    "Add an image, video or audio reference for results closer to what you want",
+    "Character movement or scene content can't be fixed with AI Edit. Regenerate that section instead"
+   ]
+  }
+ ]
+}

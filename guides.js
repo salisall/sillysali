@@ -15,9 +15,16 @@
    ============================================================ */
 
 const TOPICS = ["Image & photo", "Office & productivity", "Presentation", "AI video", "Content creation", "Prompting", "Vibe coding"];
-const TOOLS  = ["ChatGPT", "Gamma", "HeyGen", "Higgsfield", "Claude", "Multi-tool"];
+const TOOLS  = ["ChatGPT", "Gamma", "HeyGen", "Higgsfield", "Claude", "CapCut", "Multi-tool"];
 
 const GUIDES = [
+  {
+    slug: "capcut-web", title: "CapCut Web: เจนแล้วแก้เฉพาะจุด ไม่ต้องเจนใหม่ทั้งคลิป",
+    desc: "เวิร์กชีต 3 ฟีเจอร์: Generate ด้วย Seedance 2.5 Flash, AI Edit และใช้รวมกัน",
+    topic: "AI video", tool: "CapCut", keyword: "CAPCUTWEB", count: "3 ฟีเจอร์", isNew: true,
+    titleEn: "CapCut Web: generate, then fix only what you need",
+    descEn: "A worksheet for 3 features: Generate with Seedance 2.5 Flash, AI Edit, and both together", countEn: "3 features"
+  },
   {
     slug: "studio", title: "Studio — สตูดิโอตัดคลิปของฉันเอง",
     desc: "พรอมต์เดียวสร้างเว็บตัดคลิปในเครื่อง ให้ Claude ตัดก่อน แล้วปรับทีละช็อตเอง",
