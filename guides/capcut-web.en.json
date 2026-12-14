@@ -67,6 +67,23 @@
     "AI Edit works on 4–30 seconds at a time. Select the narrowest range you can, only where the fix is",
     "If the face on the billboard looks off, generate a blank billboard and place your clip on the screen yourself in CapCut (mask + match the screen angle)"
    ]
+  },
+  {
+   "type": "prompts",
+   "label": "try it",
+   "heading": "Test Seedance yourself",
+   "intro": "Generate this simple shot and check that the object's shape, shadows and continuity hold in every frame",
+   "items": [
+    [
+     "Test prompt",
+     "A short product shot of a plain white ceramic mug on a wooden table. The camera moves slowly from left to right in soft morning light. Keep the mug's shape, texture and shadows the same in every frame. One continuous shot, no text, no extra objects."
+    ]
+   ],
+   "link": {
+    "url": "https://www.capcut.com/features/seedance-2-5-flash",
+    "text": "📖 Read the Seedance page on CapCut's site",
+    "label": "Open the Seedance page ↗"
+   }
   }
  ]
 }

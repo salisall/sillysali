@@ -447,6 +447,8 @@
       if (s.type === "note"){ app.appendChild(el("p", "note", s.text)); return; }
       const sec = section(s);
       (renderers[s.type] || (() => {}))(s, sec);
+      // optional "link": { url, text, label } = yellow box with a button inside the section
+      if (s.link){ const c = el("div", "callout dl"); c.appendChild(el("span", "", s.link.text || "")); const a = el("a", "dlbtn", s.link.label || s.link.url); a.href = s.link.url; a.target = "_blank"; a.rel = "noopener"; c.appendChild(a); sec.appendChild(c); }
       // optional "footnote": yellow box under the section
       if (s.footnote) sec.appendChild(el("div", "callout yellow", s.footnote));
       app.appendChild(sec);

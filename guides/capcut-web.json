@@ -67,6 +67,23 @@
     "AI Edit แก้ได้ทีละช่วง 4–30 วินาที เลือกให้แคบที่สุดเฉพาะตรงที่ต้องแก้",
     "ถ้าหน้าบนบิลบอร์ดเพี้ยน ให้เจนบิลบอร์ดจอว่าง แล้วแปะคลิปของเราลงบนจอเองใน CapCut (mask + ปรับมุมให้เข้ากับจอ)"
    ]
+  },
+  {
+   "type": "prompts",
+   "label": "try it",
+   "heading": "ลองเทสต์ Seedance เอง",
+   "intro": "เจนช็อตง่ายๆ นี้ แล้วดูว่ารูปทรง เงา และความต่อเนื่องของวัตถุอยู่ครบทุกเฟรมไหม",
+   "items": [
+    [
+     "พรอมต์ทดลอง",
+     "A short product shot of a plain white ceramic mug on a wooden table. The camera moves slowly from left to right in soft morning light. Keep the mug's shape, texture and shadows the same in every frame. One continuous shot, no text, no extra objects."
+    ]
+   ],
+   "link": {
+    "url": "https://www.capcut.com/features/seedance-2-5-flash",
+    "text": "📖 อ่านหน้า Seedance บนเว็บ CapCut",
+    "label": "เปิดหน้า Seedance ↗"
+   }
   }
  ]
 }
