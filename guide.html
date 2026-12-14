@@ -298,6 +298,12 @@
           if (x.w) im.style.maxWidth = x.w + "px";
           f.appendChild(im); if (x.cap) f.appendChild(el("figcaption", "", x.cap)); d.appendChild(f);
         }
+        // { img2: "…jpg", alt2, cap2, w2 } = a second picture under the first
+        if (x && x.img2){
+          const f = el("figure", "shot"); const im = el("img"); im.src = x.img2; im.alt = x.alt2 || title; im.loading = "lazy"; im.decoding = "async";
+          if (x.w2) im.style.maxWidth = x.w2 + "px";
+          f.appendChild(im); if (x.cap2) f.appendChild(el("figcaption", "", x.cap2)); d.appendChild(f);
+        }
         // { slot: "what screenshot goes here" } = empty image box until the real screenshot is added
         if (x && x.slot){ const b = el("div", "slot"); b.append(el("b", "", t("📷 Screenshot coming", "📷 รอใส่ภาพจริง")), document.createTextNode(x.slot)); d.appendChild(b); }
         li.appendChild(d); ol.appendChild(li);
