@@ -2,6 +2,11 @@
  "title": "CapCut Web: generate, then fix only what you need",
  "uses": "✦ Made with CapCut Web · Seedance 2.5 Flash model",
  "subtitle": "The 3 features behind this clip: select a range on the timeline, the production studio, and a giant billboard",
+ "link": {
+  "url": "https://www.capcut.com",
+  "text": "✨ Everything here happens on CapCut Web",
+  "label": "Open capcut.com ↗"
+ },
  "greeting": "Thanks for commenting CAPCUTWEB 😊 Here are the 3 features and the prompts I used.",
  "sections": [
   {
@@ -28,37 +33,29 @@
     ],
     [
      "Production studio",
-     "Create a new background, change colours, edit the image, and pull elements in and out, all on one page (Remove BG, Recolor, Separate layers, Expand)",
+     "Create a new background, change colours, edit the image, and pull elements in and out, all on one page (Remove BG, Recolor, Separate layers, Expand). Attach your Christmas photo as the reference before pasting the prompt",
      {
       "img": "guides/img/capcut-web/02-studio.jpg",
-      "alt": "The CapCut Web canvas with the Edit tools panel"
+      "alt": "The CapCut Web canvas with the Edit tools panel",
+      "prompt": {
+       "title": "Christmas scene (AI Edit)",
+       "text": "Use {Video 1} as the source and the reference image for the background, accessories, and photo style only. Do not copy the person from the reference image.\n\nFor the entire clip, replace the background to match the reference image: white window blinds with soft daylight, and a decorated Christmas tree on the right side with red berries, gold and red ornaments, a white snowflake, and a red-and-white candy cane.\n\nAdd the same accessories as the reference image: a mini red-and-white Santa hat clip and small star clips in the hair, a small red bow sticker on the cheek, and soft floating soap bubbles with glitter sparkles. The accessories must stay in the same place in every frame.\n\nPreserve the person's face, hair, outfit, pose, movement, timing, camera framing, and original audio. Keep natural skin texture. Match the soft, bright lighting on the person to the new background. Natural photo look, no glossy AI look."
+      }
      }
     ],
     [
      "Giant billboard",
-     "Put the Christmas photo on a giant city billboard with Seedance 2.5 Flash",
+     "Put the Christmas photo on a giant city billboard with Seedance 2.5 Flash. Attach your Christmas photo as the reference before pasting the prompt",
      {
       "video": "guides/img/capcut-web/03-billboard.mp4",
       "poster": "guides/img/capcut-web/03-billboard.jpg",
       "alt": "A giant Merry Christmas billboard",
-      "w": 260
+      "w": 260,
+      "prompt": {
+       "title": "Giant billboard (Seedance 2.5 Flash)",
+       "text": "A real photograph-style video of a huge freestanding billboard on a single steel pole, shot from a low angle looking up from the ground, with the billboard angled slightly to the left. A row of metal spotlights is mounted on top of the billboard. Behind it: a deep blue sky with soft white clouds, warm golden-hour sunlight, and a city skyline at the bottom of the frame.\n\nThe billboard is a real LED screen showing a Christmas welcome ad:\n- Left side: the person from the reference image, with the same face, outfit, hair accessories, and Christmas background. On the screen, the person slowly smiles and winks. Soap bubbles float gently and glitter sparkles twinkle around them.\n- Right side: elegant text that reads \"Merry Christmas\" with a smaller line \"Holiday Collection\" below, in red, white, and gold, with small snowflakes.\n\nPhotorealistic, shot on a 24mm lens, natural sunlight reflections and slight glare on the screen surface, visible LED screen texture, realistic metal frame with slight wear. The clouds drift slowly. Slow, smooth camera push-in with a slight upward tilt. No brand logos, no CGI or 3D render look."
+      }
      }
-    ]
-   ]
-  },
-  {
-   "type": "prompts",
-   "label": "copy-paste",
-   "heading": "The prompts",
-   "intro": "Attach your Christmas photo as the reference before pasting the prompt",
-   "items": [
-    [
-     "Feature 2 · Christmas scene (AI Edit)",
-     "Use {Video 1} as the source and the reference image for the background, accessories, and photo style only. Do not copy the person from the reference image.\n\nFor the entire clip, replace the background to match the reference image: white window blinds with soft daylight, and a decorated Christmas tree on the right side with red berries, gold and red ornaments, a white snowflake, and a red-and-white candy cane.\n\nAdd the same accessories as the reference image: a mini red-and-white Santa hat clip and small star clips in the hair, a small red bow sticker on the cheek, and soft floating soap bubbles with glitter sparkles. The accessories must stay in the same place in every frame.\n\nPreserve the person's face, hair, outfit, pose, movement, timing, camera framing, and original audio. Keep natural skin texture. Match the soft, bright lighting on the person to the new background. Natural photo look, no glossy AI look."
-    ],
-    [
-     "Feature 3 · Giant billboard (Seedance 2.5 Flash)",
-     "A real photograph-style video of a huge freestanding billboard on a single steel pole, shot from a low angle looking up from the ground, with the billboard angled slightly to the left. A row of metal spotlights is mounted on top of the billboard. Behind it: a deep blue sky with soft white clouds, warm golden-hour sunlight, and a city skyline at the bottom of the frame.\n\nThe billboard is a real LED screen showing a Christmas welcome ad:\n- Left side: the person from the reference image, with the same face, outfit, hair accessories, and Christmas background. On the screen, the person slowly smiles and winks. Soap bubbles float gently and glitter sparkles twinkle around them.\n- Right side: elegant text that reads \"Merry Christmas\" with a smaller line \"Holiday Collection\" below, in red, white, and gold, with small snowflakes.\n\nPhotorealistic, shot on a 24mm lens, natural sunlight reflections and slight glare on the screen surface, visible LED screen texture, realistic metal frame with slight wear. The clouds drift slowly. Slow, smooth camera push-in with a slight upward tilt. No brand logos, no CGI or 3D render look."
     ]
    ]
   },

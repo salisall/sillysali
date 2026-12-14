@@ -2,6 +2,11 @@
  "title": "CapCut Web: เจนแล้วแก้เฉพาะจุด ไม่ต้องเจนใหม่ทั้งคลิป",
  "uses": "✦ ใช้ CapCut Web · โมเดล Seedance 2.5 Flash",
  "subtitle": "3 ฟีเจอร์ที่ใช้ทำคลิปนี้: เลือกช่วงบนไทม์ไลน์, สตูดิโอโปรดักชัน และบิลบอร์ดยักษ์",
+ "link": {
+  "url": "https://www.capcut.com",
+  "text": "✨ ทำทุกขั้นบน CapCut Web",
+  "label": "เปิด capcut.com ↗"
+ },
  "greeting": "ขอบคุณที่คอมเมนต์ CAPCUTWEB นะคะ😊 นี่คือ 3 ฟีเจอร์ พร้อมพรอมต์ที่ใช้ค่ะ",
  "sections": [
   {
@@ -28,37 +33,29 @@
     ],
     [
      "สตูดิโอโปรดักชัน",
-     "สร้างพื้นหลังใหม่ เปลี่ยนสี แก้ภาพ ดึง element เข้า-ออก ได้ในหน้าเดียว (Remove BG, Recolor, Separate layers, Expand)",
+     "สร้างพื้นหลังใหม่ เปลี่ยนสี แก้ภาพ ดึง element เข้า-ออก ได้ในหน้าเดียว (Remove BG, Recolor, Separate layers, Expand) แนบรูปคริสต์มาสเป็น reference ก่อนวางพรอมต์",
      {
       "img": "guides/img/capcut-web/02-studio.jpg",
-      "alt": "หน้าแคนวาสของ CapCut Web พร้อมแผง Edit tools"
+      "alt": "หน้าแคนวาสของ CapCut Web พร้อมแผง Edit tools",
+      "prompt": {
+       "title": "ฉากคริสต์มาส (AI Edit)",
+       "text": "Use {Video 1} as the source and the reference image for the background, accessories, and photo style only. Do not copy the person from the reference image.\n\nFor the entire clip, replace the background to match the reference image: white window blinds with soft daylight, and a decorated Christmas tree on the right side with red berries, gold and red ornaments, a white snowflake, and a red-and-white candy cane.\n\nAdd the same accessories as the reference image: a mini red-and-white Santa hat clip and small star clips in the hair, a small red bow sticker on the cheek, and soft floating soap bubbles with glitter sparkles. The accessories must stay in the same place in every frame.\n\nPreserve the person's face, hair, outfit, pose, movement, timing, camera framing, and original audio. Keep natural skin texture. Match the soft, bright lighting on the person to the new background. Natural photo look, no glossy AI look."
+      }
      }
     ],
     [
      "บิลบอร์ดยักษ์",
-     "เอาภาพคริสต์มาสไปขึ้นป้ายบิลบอร์ดกลางเมืองด้วย Seedance 2.5 Flash",
+     "เอาภาพคริสต์มาสไปขึ้นป้ายบิลบอร์ดกลางเมืองด้วย Seedance 2.5 Flash แนบรูปคริสต์มาสเป็น reference ก่อนวางพรอมต์",
      {
       "video": "guides/img/capcut-web/03-billboard.mp4",
       "poster": "guides/img/capcut-web/03-billboard.jpg",
       "alt": "บิลบอร์ดยักษ์ Merry Christmas",
-      "w": 260
+      "w": 260,
+      "prompt": {
+       "title": "บิลบอร์ดยักษ์ (Seedance 2.5 Flash)",
+       "text": "A real photograph-style video of a huge freestanding billboard on a single steel pole, shot from a low angle looking up from the ground, with the billboard angled slightly to the left. A row of metal spotlights is mounted on top of the billboard. Behind it: a deep blue sky with soft white clouds, warm golden-hour sunlight, and a city skyline at the bottom of the frame.\n\nThe billboard is a real LED screen showing a Christmas welcome ad:\n- Left side: the person from the reference image, with the same face, outfit, hair accessories, and Christmas background. On the screen, the person slowly smiles and winks. Soap bubbles float gently and glitter sparkles twinkle around them.\n- Right side: elegant text that reads \"Merry Christmas\" with a smaller line \"Holiday Collection\" below, in red, white, and gold, with small snowflakes.\n\nPhotorealistic, shot on a 24mm lens, natural sunlight reflections and slight glare on the screen surface, visible LED screen texture, realistic metal frame with slight wear. The clouds drift slowly. Slow, smooth camera push-in with a slight upward tilt. No brand logos, no CGI or 3D render look."
+      }
      }
-    ]
-   ]
-  },
-  {
-   "type": "prompts",
-   "label": "copy-paste",
-   "heading": "พรอมต์ที่ใช้",
-   "intro": "แนบรูปคริสต์มาสของเราเป็น reference ก่อนวางพรอมต์",
-   "items": [
-    [
-     "ฟีเจอร์ 2 · ฉากคริสต์มาส (AI Edit)",
-     "Use {Video 1} as the source and the reference image for the background, accessories, and photo style only. Do not copy the person from the reference image.\n\nFor the entire clip, replace the background to match the reference image: white window blinds with soft daylight, and a decorated Christmas tree on the right side with red berries, gold and red ornaments, a white snowflake, and a red-and-white candy cane.\n\nAdd the same accessories as the reference image: a mini red-and-white Santa hat clip and small star clips in the hair, a small red bow sticker on the cheek, and soft floating soap bubbles with glitter sparkles. The accessories must stay in the same place in every frame.\n\nPreserve the person's face, hair, outfit, pose, movement, timing, camera framing, and original audio. Keep natural skin texture. Match the soft, bright lighting on the person to the new background. Natural photo look, no glossy AI look."
-    ],
-    [
-     "ฟีเจอร์ 3 · บิลบอร์ดยักษ์ (Seedance 2.5 Flash)",
-     "A real photograph-style video of a huge freestanding billboard on a single steel pole, shot from a low angle looking up from the ground, with the billboard angled slightly to the left. A row of metal spotlights is mounted on top of the billboard. Behind it: a deep blue sky with soft white clouds, warm golden-hour sunlight, and a city skyline at the bottom of the frame.\n\nThe billboard is a real LED screen showing a Christmas welcome ad:\n- Left side: the person from the reference image, with the same face, outfit, hair accessories, and Christmas background. On the screen, the person slowly smiles and winks. Soap bubbles float gently and glitter sparkles twinkle around them.\n- Right side: elegant text that reads \"Merry Christmas\" with a smaller line \"Holiday Collection\" below, in red, white, and gold, with small snowflakes.\n\nPhotorealistic, shot on a 24mm lens, natural sunlight reflections and slight glare on the screen surface, visible LED screen texture, realistic metal frame with slight wear. The clouds drift slowly. Slow, smooth camera push-in with a slight upward tilt. No brand logos, no CGI or 3D render look."
     ]
    ]
   },

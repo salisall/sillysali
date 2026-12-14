@@ -304,6 +304,12 @@
           if (x.w2) im.style.maxWidth = x.w2 + "px";
           f.appendChild(im); if (x.cap2) f.appendChild(el("figcaption", "", x.cap2)); d.appendChild(f);
         }
+        // { prompt: { title, text } } = black prompt box with a copy button, inside the step
+        if (x && x.prompt){
+          const c = el("div", "code"); c.style.marginTop = "12px"; const h = el("header");
+          const b = el("button", "copy", t("Copy", "ก๊อป")); b.type = "button"; b.onclick = () => copy(x.prompt.text, t("Prompt copied", "ก๊อป prompt แล้ว"));
+          h.append(el("span", "", x.prompt.title || "Prompt"), b); c.append(h, el("pre", "", x.prompt.text)); d.appendChild(c);
+        }
         // { slot: "what screenshot goes here" } = empty image box until the real screenshot is added
         if (x && x.slot){ const b = el("div", "slot"); b.append(el("b", "", t("📷 Screenshot coming", "📷 รอใส่ภาพจริง")), document.createTextNode(x.slot)); d.appendChild(b); }
         li.appendChild(d); ol.appendChild(li);
@@ -421,6 +427,13 @@
     app.appendChild(el("h1", "", d.title));
     if (d.kicker) app.appendChild(el("p", "kicker", d.kicker));
     if (d.subtitle) app.appendChild(el("p", "sub", d.subtitle));
+    // optional "link": { url, text, label } = big yellow box with a button, right under the title
+    if (d.link){
+      const c = el("div", "callout dl");
+      c.appendChild(el("span", "", d.link.text || ""));
+      const a = el("a", "dlbtn", d.link.label || d.link.url); a.href = d.link.url; a.target = "_blank"; a.rel = "noopener";
+      c.appendChild(a); app.appendChild(c);
+    }
     if (window.LANG === "en" && !d._en) app.appendChild(el("div", "callout hi", "🇹🇭 This guide is written in Thai — prompts and commands work the same in any language."));
     if (d.greeting) app.appendChild(el("div", "callout hi", d.greeting));
     if (d.download){
