@@ -45,46 +45,69 @@
   .pill{font-size:14px;font-weight:600;padding:10px 20px;border-radius:999px;background:var(--ink);color:var(--bg);box-shadow:0 6px 16px -6px rgba(0,0,0,.35);transition:.2s;white-space:nowrap}
   .pill:hover{transform:translateY(-2px)}
 
-  /* ---------- hero ---------- */
-  .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:72px 0 80px}
-  .hi{font-size:40px;color:var(--accent);line-height:1;transform:rotate(-3deg);display:inline-block}
-  h1{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(48px,7vw,84px);line-height:.98;letter-spacing:-.02em;margin:14px 0 22px}
-  h1 em{font-style:italic;position:relative;white-space:nowrap}
-  h1 em::after{content:"";position:absolute;left:-2%;right:-2%;bottom:.08em;height:.32em;background:var(--butter);z-index:-1;border-radius:4px}
-  .lead{font-size:17px;color:var(--muted);max-width:500px}
-  .lead-th{font-family:"IBM Plex Sans Thai",sans-serif;font-size:15px;color:var(--muted);margin-top:8px}
-  .cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
-  .btn{padding:12px 22px;border-radius:999px;font-size:14px;font-weight:600;border:1.5px solid var(--ink);transition:.2s}
-  .btn:hover{transform:translateY(-2px)}
-  .btn.solid{background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:0 8px 18px -8px var(--accent)}
-  .btn.butter{background:var(--butter);color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
-  .btn.butter:hover{box-shadow:4px 5px 0 var(--ink)}
-  .tags a.hot{background:var(--butter);border-color:var(--ink);color:var(--ink);font-weight:600}
+  /* ---------- walk: Sali walks past a box for each part of the site ---------- */
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  .walk{position:relative;padding:0;border-bottom:1px dashed var(--line)}
+  .walk.is-live{margin-top:-73px}  /* the stage runs under the see-through top bar */
+  .walk-stage{position:relative;overflow:hidden;padding:40px 20px 0}
+  .walk-head{text-align:center;max-width:1100px;margin:0 auto}
+  .walk .mono{font-family:"IBM Plex Mono","IBM Plex Sans Thai",monospace}
+  .walk-count{font-size:13px;color:var(--muted)}
+  .walk-series{margin-left:14px;padding-left:14px;border-left:1px solid var(--line)}
+  .walk-title{font-family:"Instrument Serif","IBM Plex Sans Thai",serif;font-size:clamp(40px,5.2vw,64px);line-height:1;letter-spacing:-.02em;text-wrap:balance}
+  .walk-title.swap{animation:walk-swap .28s cubic-bezier(.2,.8,.2,1)}
+  @keyframes walk-swap{from{opacity:0;transform:translateY(8px)}}
 
-  /* ---------- folder window ---------- */
-  .stage{position:relative;padding:30px 10px 10px}
-  .folder-tab{position:absolute;top:8px;left:34px;width:140px;height:34px;background:var(--sage);border:2px solid var(--ink);border-bottom:none;border-radius:12px 12px 0 0;font-size:13px;padding:6px 14px;transform:rotate(-2deg)}
-  .window{position:relative;background:var(--paper);border:2px solid var(--ink);border-radius:18px;box-shadow:8px 10px 0 var(--ink);transform:rotate(-2deg);overflow:hidden}
-  .bar{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:2px solid var(--ink)}
-  .bar .ctrl{width:20px;height:20px;border:2px solid var(--ink);border-radius:50%;flex:none}
-  .bar .search{flex:1;height:22px;border:2px solid var(--ink);border-radius:999px;display:flex;align-items:center;padding:0 10px;font-size:11px;color:var(--muted)}
-  .screen{aspect-ratio:4/4.3;position:relative;background:var(--accent-soft)}
-  .screen img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;display:block}
-  .fallback{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:28px;gap:14px}
-  .fallback .big{font-family:"Instrument Serif",serif;font-size:clamp(36px,5vw,54px);line-height:1;color:var(--accent)}
-  .fallback .small{font-size:13px;color:var(--muted)}
-  .sticker{position:absolute;font-size:24px;padding:4px 14px;border:1.5px solid var(--ink);border-radius:6px;box-shadow:2px 3px 0 var(--ink);z-index:3}
-  .s1{right:-6px;top:56px;background:var(--butter);transform:rotate(7deg)}
-  .s2{left:-8px;bottom:42px;background:var(--pink);transform:rotate(-6deg)}
-  .s3{right:22px;bottom:-12px;background:var(--paper);transform:rotate(4deg);font-size:14px;font-family:"IBM Plex Mono",monospace}
-  .flag{position:absolute;right:30px;top:-4px;width:46px;height:46px;transform:rotate(12deg);z-index:3}
+  /* no script: a plain row of boxes you can scroll sideways */
+  .walk-track{list-style:none;display:flex;gap:20px;overflow-x:auto;padding:28px 0 32px;scroll-snap-type:x mandatory}
+  .walk-item{flex:none;width:260px;scroll-snap-align:start}
+  .walk-pill{display:none}
+  .walk-card{position:relative;display:block;aspect-ratio:16/10;background:var(--paper);border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);overflow:hidden}
+  .walk-card img{display:block;width:100%;height:100%;object-fit:cover;image-rendering:auto}
+  .walk-name{display:block;margin-top:12px;font-size:13px;color:var(--muted)}
+  .walk-go{position:absolute;left:50%;top:12px;transform:translateX(-50%);font-family:"Press Start 2P","IBM Plex Sans Thai",monospace;font-size:9px;line-height:1.4;white-space:nowrap;padding:9px 12px;background:var(--butter);color:var(--ink);border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);pointer-events:none}
+  .walk-me,.walk-ground,.walk-total,.walk-hint{display:none}
+  .walk-card:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
 
-  /* ---------- ticker ---------- */
-  .ticker{border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);background:var(--ink);color:var(--bg);overflow:hidden}
-  .ticker .track{display:flex;gap:40px;padding:12px 0;white-space:nowrap;animation:scroll 30s linear infinite;width:max-content;font-size:14px}
-  .ticker span::before{content:"✦ ";color:var(--butter)}
-  @keyframes scroll{to{transform:translateX(-50%)}}
-  @media (prefers-reduced-motion:reduce){.ticker .track{animation:none}}
+  /* with script: a pinned stage, scrolling walks Sali along the row */
+  .walk.is-live .walk-stage{position:sticky;top:0;height:100vh;height:100svh;min-height:560px;padding:0;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+  .walk.is-live .walk-stage.dragging{cursor:grabbing}
+  .walk.is-live .walk-head{position:absolute;left:0;right:0;top:calc(var(--head-y) * 1px);padding:0 20px;z-index:4;pointer-events:none}
+  .walk.is-live .walk-track{display:block;overflow:visible;padding:0;position:absolute;inset:0;scroll-snap-type:none}
+  .walk.is-live .walk-item{position:absolute;left:50%;top:0;width:calc(var(--card-w) * 1px);margin-left:calc(var(--card-w) * -.5px);will-change:transform}
+  .walk.is-live .walk-card{box-shadow:0 18px 30px -18px rgba(29,28,26,.45);border-width:2px;transition:box-shadow .3s}
+  .walk.is-live .walk-item.on .walk-card{box-shadow:6px 6px 0 var(--ink)}
+  .walk.is-live .walk-card img{filter:grayscale(var(--grey,1)) contrast(calc(1 - var(--grey,1) * .25)) brightness(calc(1 + var(--grey,1) * .06))}
+  .walk.is-live .walk-go{opacity:0;transition:opacity .2s}
+  .walk.is-live .walk-item.on .walk-go{opacity:1}
+  .walk.is-live .walk-name{text-align:center;transition:opacity .2s}
+  .walk.is-live .walk-item.on .walk-name{opacity:0}
+  .walk.is-live .walk-pill{display:block;position:absolute;left:50%;top:0;white-space:nowrap;font-size:12px;color:var(--muted);padding:5px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--paper);will-change:transform,opacity}
+
+  .walk.is-live .walk-me{display:block;position:absolute;left:50%;bottom:calc(var(--ground-h) * 1px - 6px);width:calc(var(--me-w) * 1px);margin-left:calc(var(--me-w) * -.5px);z-index:3;pointer-events:none}
+  .walk-me img{display:block;width:100%;height:auto;image-rendering:pixelated;transform-origin:50% 100%;transform:rotate(calc(var(--lean,0) * 1deg));transition:transform .25s}
+  .walk-me::after{content:"";position:absolute;left:12%;right:12%;bottom:-10px;height:18px;border-radius:50%;background:radial-gradient(closest-side,rgba(29,28,26,.28),transparent);z-index:-1}
+  .walk-me.idle img{animation:walk-breathe 2.4s steps(4) infinite}
+  .walk-me.walking img{animation:walk-bob .36s steps(2) infinite}
+  @keyframes walk-breathe{50%{translate:0 -3px}}
+  @keyframes walk-bob{50%{translate:0 -9px}}
+
+  .walk.is-live .walk-ground{display:block;position:absolute;left:0;right:0;bottom:0;height:calc(var(--ground-h) * 1px);background:var(--bg);border-top:1.5px solid var(--ink);z-index:4;overflow:hidden}
+  .walk-ticks{position:absolute;left:-200px;right:-200px;top:0;height:12px;background:repeating-linear-gradient(90deg,var(--ink) 0 1.5px,transparent 1.5px 60px);opacity:.5;will-change:transform}
+  .walk.is-live .walk-total,.walk.is-live .walk-hint{display:block;position:absolute;bottom:calc(var(--ground-h) * 1px + 18px);font-size:12px;color:var(--muted);z-index:5;line-height:1.6}
+  .walk-total{left:max(20px,calc(50% - 530px))}
+  .walk-hint{right:max(20px,calc(50% - 530px));text-align:right}
+
+  @media (max-width:700px){
+    .walk.is-live .walk-total{display:none}
+    .walk.is-live .walk-hint{left:20px;right:20px;text-align:center;bottom:14px}
+    .walk.is-live .walk-go{font-size:8px;padding:7px 9px;top:8px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .walk-me.idle img,.walk-me.walking img{animation:none}
+    .walk-me img{transition:none}
+    .walk-title.swap{animation:none}
+  }
 
   /* ---------- sections ---------- */
   section{padding:80px 0;border-bottom:1px dashed var(--line)}
@@ -104,13 +127,8 @@
 
   @media (max-width:900px){
     .tags li:not(.keep){display:none}
-    .hero{grid-template-columns:1fr;gap:40px;padding:48px 0 60px}
-    .stage{max-width:420px;margin:0 auto;width:100%}
     .about,.contact-box{grid-template-columns:1fr}
     .contact-box{padding:26px}
-  }
-  @media (max-width:560px){
-    .window{box-shadow:5px 6px 0 var(--ink)}
   }
 
   /* ---------- AI news ---------- */
@@ -131,68 +149,6 @@
     .ncard{scroll-snap-align:start}
   }
 
-  /* ---------- AI club (pixel community) ---------- */
-  .px{font-family:"Press Start 2P","IBM Plex Sans Thai",monospace}
-  .club{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
-  .club h2 .px-title{display:block;font-family:"Press Start 2P","IBM Plex Sans Thai",monospace;font-size:clamp(16px,2vw,20px);color:var(--accent);margin-bottom:14px;letter-spacing:.02em}
-  .club-copy p{color:var(--muted);margin-bottom:12px}
-  .chan{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px}
-  .chan a:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
-  .chan span,.chan a{transition:transform .08s steps(2),box-shadow .08s steps(2);font-family:"IBM Plex Mono",monospace;font-size:13px;padding:5px 10px;background:var(--paper);border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
-  .chan span b,.chan a b{color:var(--accent);font-weight:500}
-  .px-btn{display:inline-flex;align-items:center;gap:10px;font-family:"Press Start 2P","IBM Plex Sans Thai",monospace;font-size:11px;line-height:1.4;padding:14px 18px;background:var(--butter);color:var(--ink);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);transition:transform .1s steps(2),box-shadow .1s steps(2)}
-  .px-btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
-  .px-btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
-  .px-btn.soon{background:var(--paper);cursor:default}
-  .px-btn.soon:hover{transform:none;box-shadow:5px 5px 0 var(--ink)}
-  .club-note{font-size:12px;color:var(--muted);margin-top:16px}
-  .club-cta{display:flex;flex-wrap:wrap;gap:14px}
-  .px-btn.ask{background:var(--pink)}
-
-  .pxwin{position:relative;background:var(--paper);border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);display:grid;grid-template-columns:150px 1fr;grid-template-rows:auto 1fr;image-rendering:pixelated}
-  .pxwin .tbar{grid-column:1/-1;display:flex;align-items:center;gap:10px;padding:10px 12px;background:var(--accent);color:#fff;border-bottom:3px solid var(--ink);font-family:"Press Start 2P","IBM Plex Sans Thai",monospace;font-size:10px}
-  .pxwin .tbar .sq{width:12px;height:12px;background:#fff;border:2px solid var(--ink)}
-  .pxwin .tbar .online{margin-left:auto;display:flex;align-items:center;gap:6px}
-  .pxwin .tbar .online i{width:8px;height:8px;background:#7CFC9A;animation:blink 1.2s steps(2) infinite}
-  @keyframes blink{50%{opacity:.25}}
-  .side{border-right:3px solid var(--ink);padding:12px 10px;display:flex;flex-direction:column;gap:6px;background:color-mix(in srgb,var(--accent-soft) 60%,var(--paper))}
-  .side .h{font-family:"Press Start 2P","IBM Plex Sans Thai",monospace;font-size:8px;color:var(--muted);margin:4px 0 4px}
-  .side span{font-family:"IBM Plex Mono",monospace;font-size:12.5px;padding:4px 6px;color:var(--muted)}
-  .side span.on{background:var(--ink);color:var(--bg)}
-  .side .who{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--ink)}
-  .side .who svg{width:20px;height:20px}
-  .feed{height:380px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;gap:12px;padding:16px 14px;font-family:"IBM Plex Sans Thai",Inter,sans-serif}
-  .msg{display:flex;gap:10px;align-items:flex-end;animation:pop .35s steps(4) both}
-  .msg.me{flex-direction:row-reverse}
-  @keyframes pop{from{opacity:0;transform:translateY(12px) scale(.9)}to{opacity:1;transform:none}}
-  .ava{flex:none;width:34px;height:34px;background:var(--bg);border:2px solid var(--ink);padding:2px}
-  .ava svg{width:100%;height:100%;display:block}
-  .bub{max-width:78%;background:var(--bg);border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);padding:8px 11px;font-size:14px;line-height:1.5}
-  .msg.me .bub{background:var(--butter)}
-  .bub .nm{display:block;font-family:"Press Start 2P","IBM Plex Sans Thai",monospace;font-size:8px;color:var(--accent);margin-bottom:5px}
-  .file{display:flex;align-items:center;gap:8px;margin-top:6px;padding:6px 8px;background:var(--paper);border:2px dashed var(--ink);font-family:"IBM Plex Mono",monospace;font-size:12px}
-  .file i{width:14px;height:16px;background:var(--accent);box-shadow:inset -4px 4px 0 var(--accent-soft)}
-  .typing .bub{display:flex;gap:5px;padding:12px 12px}
-  .typing .bub i{width:6px;height:6px;background:var(--ink);animation:dot 1s steps(2) infinite}
-  .typing .bub i:nth-child(2){animation-delay:.2s}.typing .bub i:nth-child(3){animation-delay:.4s}
-  @keyframes dot{50%{transform:translateY(-4px)}}
-  .compose{grid-column:2;display:flex;gap:8px;padding:10px 14px;border-top:3px solid var(--ink)}
-  .compose span{flex:1;font-size:13px;color:var(--muted);padding:7px 10px;border:2px solid var(--ink);background:var(--bg)}
-  .compose b{font-family:"Press Start 2P","IBM Plex Sans Thai",monospace;font-size:9px;padding:8px 10px;background:var(--ink);color:var(--bg)}
-  .spark{position:absolute;width:10px;height:10px;background:var(--butter);border:2px solid var(--ink);animation:float 2.4s steps(6) infinite}
-  .spark.a{top:-14px;right:40px}.spark.b{bottom:30px;left:-16px;background:var(--pink);animation-delay:.8s}.spark.c{top:60px;right:-16px;background:var(--sage);animation-delay:1.4s}
-  @keyframes float{50%{transform:translateY(-8px) rotate(45deg)}}
-  .demo-tag{position:absolute;top:-30px;left:0;font-size:11.5px;color:var(--muted)}
-  @media (max-width:900px){
-    .club{grid-template-columns:1fr;gap:56px}
-    .pxwin{grid-template-columns:1fr}
-    .side{display:none}
-    .compose{grid-column:1}
-    .feed{height:340px}
-  }
-  @media (prefers-reduced-motion:reduce){
-    .msg,.spark,.pxwin .tbar .online i,.typing .bub i{animation:none}
-  }
 </style>
 </head>
 <body>
@@ -203,7 +159,7 @@
       <a class="logo" href="#">sali<b>.</b></a>
       <ul class="tags">
         <li class="keep"><a class="hot" href="guides.html" data-th="ไกด์ฟรี ✦">Free guides ✦</a></li>
-        <li><a href="#club" data-th="คอมมูนิตี้">AI Club</a></li>
+        <li><a href="club.html" data-th="คอมมูนิตี้">AI Club</a></li>
         <li><a href="#about" data-th="เกี่ยวกับฉัน">About</a></li>
         <li><a href="course.html" data-th="คอร์ส">Course</a></li>
         <li><a href="https://instagram.com/silly._.sali" target="_blank" rel="noopener" data-th="คอนเทนต์">Content</a></li>
@@ -213,85 +169,89 @@
   </div>
 </div>
 
-<div class="wrap">
-  <section id="club">
-    <div class="club">
-      <div class="club-copy">
-        <span class="label hand" data-th="มาคุยกัน">come hang out</span>
-        <h2><span class="px-title">AI CLUB ✦</span><span data-th="ห้องเล็ก ๆ ไว้แชร์<br>เรื่อง AI ด้วยกัน">A small room to share<br>what we learn about AI.</span></h2>
-        <p data-th="คอมมูนิตี้เล็ก ๆ สำหรับคนที่ชอบลองของใหม่ แชร์วิธีสร้าง skill ส่ง tool ที่ใช้แล้วเวิร์ค ถามได้ทุกเรื่อง ไม่ต้องเป็นสายโค้ดก็เข้าได้">A cozy group for people who like trying new things: share how you build skills, pass around tools that actually work, and ask anything. No coding background needed.</p>
-        <div class="chan">
-          <a href="skills.html"><b>#</b>skills</a>
-          <a href="tools.html"><b>#</b>tools</a>
-          <a href="plugins.html"><b>#</b>plugins</a>
-          <a href="showcase.html"><b>#</b>showcase</a>
-        </div>
-        <div class="club-cta">
-          <a class="px-btn" id="club-join" href="#" target="_blank" rel="noopener">▶ <span data-th="เข้าร่วมคลับ">JOIN THE CLUB</span></a>
-          <a class="px-btn ask" href="ask.html">💬 <span data-th="ทิ้งคำถามไว้">ASK THE CLUB</span></a>
-        </div>
-        <p class="club-note" id="club-note" data-th="กลุ่มเล็ก เป็นกันเอง ภาษาไทย/อังกฤษ ✦">Small, friendly, Thai &amp; English ✦</p>
-      </div>
+<section class="walk" id="walk" aria-label="Walk through sillysali.com">
+  <div class="walk-stage" id="walk-stage">
+    <h1 class="sr-only" data-th="สาลี่: ไกด์ AI ฟรี เครื่องมือ และคลับ AI เล็ก ๆ">Sali: free AI guides, tools and a small AI club</h1>
 
-      <div class="pxwin" aria-label="Example community chat">
-        <span class="demo-tag mono" data-th="ตัวอย่างบรรยากาศในกลุ่ม">example of what the chat looks like</span>
-        <i class="spark a"></i><i class="spark b"></i><i class="spark c"></i>
-        <div class="tbar"><span class="sq"></span>#skills<span class="online"><i></i><span id="club-online">5</span> online</span></div>
-        <div class="side">
-          <div class="h">CHANNELS</div>
-          <span># general</span><span class="on"># skills</span><span># tools</span><span># plugins</span><span># showcase</span>
-          <div class="h" style="margin-top:10px">ONLINE</div>
-          <div id="club-who"></div>
-        </div>
-        <div class="feed" id="club-feed"></div>
-        <div class="compose"><span data-th="พิมพ์ข้อความ…">type a message…</span><b>SEND</b></div>
-      </div>
-    </div>
-  </section>
-
-  <header class="hero">
-    <div>
-      <span class="hi hand" data-th="สวัสดี ฉันชื่อสาลี่ ✦">Hi, I'm Sali ✦</span>
-      <h1 data-th="เปลี่ยน AI ให้เป็น<em>งานสร้างเงียบ ๆ</em>
-        <em>ที่ฉลาด</em>">Turning Ai into <em>quiet Building, </em>
-        <em>smart things.</em></h1>
-      <p class="lead">Data scientist &amp; full-stack builder in Melbourne. I build ML models, data pipelines and small apps — and explain AI tools simply for anyone who wants to make things.</p>
-      <p class="lead-th">สอนใช้ AI และสร้างแอปแบบเข้าใจง่าย สำหรับคนไทย ✦</p>
-      <div class="cta">
-        <a class="btn butter" href="guides.html" data-th="ไกด์ฟรี ✦">Free guides ✦</a>
-      </div>
+    <div class="walk-head" aria-live="polite">
+      <p class="walk-count mono" id="walk-count">01 / 08</p>
+      <p class="walk-title" id="walk-title">Free guides</p>
     </div>
 
-    <div class="stage">
-      <div class="folder-tab mono">~/sali</div>
-      <svg class="flag" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="4" fill="#fff" stroke="#1d1c1a" stroke-width="2"/><g fill="#1d1c1a"><rect x="2" y="2" width="9" height="9"/><rect x="20" y="2" width="9" height="9"/><rect x="11" y="11" width="9" height="9"/><rect x="29" y="11" width="9" height="9"/><rect x="2" y="20" width="9" height="9"/><rect x="20" y="20" width="9" height="9"/><rect x="11" y="29" width="9" height="9"/><rect x="29" y="29" width="9" height="9"/></g></svg>
-      <div class="window">
-        <div class="bar">
-          <span class="ctrl"></span>
-          <span class="search mono">sillysali.com</span>
-          <span class="ctrl"></span>
-        </div>
-        <div class="screen">
-          <div class="fallback">
-            <div class="big">Data · AI ·<br>Apps · F1</div>
-            <div class="small mono">📁 portfolio / 2026</div>
-          </div>
-          <img src="sali.jpg" alt="Sali" onerror="this.remove()">
-        </div>
-      </div>
-      <span class="sticker s1 hand">data nerd ✦</span>
-      <span class="sticker s2 hand">AI builder</span>
-      <span class="sticker s3">Melbourne · 🇹🇭🇦🇺</span>
-    </div>
-  </header>
-</div>
+    <ol class="walk-track" id="walk-track">
+      <li class="walk-pill mono" data-at="-0.5" data-th="หมวดเรียนรู้">Learn</li>
+      <li class="walk-item" data-series="Learn" data-series-th="หมวดเรียนรู้">
+        <a class="walk-card" href="guides.html">
+          <img src="img/walk/guides.jpg" alt="" width="720" height="450" loading="eager">
+          <span class="walk-go" data-th="เปิดดู ↗">Open ↗</span>
+        </a>
+        <span class="walk-name" data-th="ไกด์ฟรี">Free guides</span>
+      </li>
+      <li class="walk-item" data-series="Learn" data-series-th="หมวดเรียนรู้">
+        <a class="walk-card" href="course.html">
+          <img src="img/walk/course.jpg" alt="" width="720" height="450" loading="lazy">
+          <span class="walk-go" data-th="เปิดดู ↗">Open ↗</span>
+        </a>
+        <span class="walk-name" data-th="คอร์ส">Course</span>
+      </li>
 
-<div class="ticker" aria-hidden="true">
-  <div class="track">
-    <span>Machine Learning</span><span>Python</span><span>Data Pipelines</span><span>Vibe Coding</span><span>AI Agents</span><span>React Native</span><span>FastAPI</span><span>Time Series</span><span>F1 Analytics</span><span>Thai AI Content</span>
-    <span>Machine Learning</span><span>Python</span><span>Data Pipelines</span><span>Vibe Coding</span><span>AI Agents</span><span>React Native</span><span>FastAPI</span><span>Time Series</span><span>F1 Analytics</span><span>Thai AI Content</span>
+      <li class="walk-pill mono" data-at="1.5" data-th="หมวดคลับ">Club</li>
+      <li class="walk-item" data-series="Club" data-series-th="หมวดคลับ">
+        <a class="walk-card" href="club.html" id="walk-club">
+          <img src="img/walk/club.jpg" alt="" width="720" height="450" loading="lazy">
+          <span class="walk-go" data-th="เปิดดู ↗">Open ↗</span>
+        </a>
+        <span class="walk-name" data-th="AI คลับ">AI Club</span>
+      </li>
+      <li class="walk-item" data-series="Club" data-series-th="หมวดคลับ">
+        <a class="walk-card" href="ask.html">
+          <img src="img/walk/ask.jpg" alt="" width="720" height="450" loading="lazy">
+          <span class="walk-go" data-th="เปิดดู ↗">Open ↗</span>
+        </a>
+        <span class="walk-name" data-th="บอร์ดถามตอบ">Ask board</span>
+      </li>
+      <li class="walk-item" data-series="Club" data-series-th="หมวดคลับ">
+        <a class="walk-card" href="showcase.html">
+          <img src="img/walk/showcase.jpg" alt="" width="720" height="450" loading="lazy">
+          <span class="walk-go" data-th="เปิดดู ↗">Open ↗</span>
+        </a>
+        <span class="walk-name" data-th="โชว์ผลงาน">Showcase</span>
+      </li>
+
+      <li class="walk-pill mono" data-at="4.5" data-th="หมวดคลังเครื่องมือ">Library</li>
+      <li class="walk-item" data-series="Library" data-series-th="หมวดคลังเครื่องมือ">
+        <a class="walk-card" href="tools.html">
+          <img src="img/walk/tools.jpg" alt="" width="720" height="450" loading="lazy">
+          <span class="walk-go" data-th="เปิดดู ↗">Open ↗</span>
+        </a>
+        <span class="walk-name" data-th="เครื่องมือ AI">Tools</span>
+      </li>
+      <li class="walk-item" data-series="Library" data-series-th="หมวดคลังเครื่องมือ">
+        <a class="walk-card" href="skills.html">
+          <img src="img/walk/skills.jpg" alt="" width="720" height="450" loading="lazy">
+          <span class="walk-go" data-th="เปิดดู ↗">Open ↗</span>
+        </a>
+        <span class="walk-name" data-th="สกิล">Skills</span>
+      </li>
+      <li class="walk-item" data-series="Library" data-series-th="หมวดคลังเครื่องมือ">
+        <a class="walk-card" href="plugins.html">
+          <img src="img/walk/plugins.jpg" alt="" width="720" height="450" loading="lazy">
+          <span class="walk-go" data-th="เปิดดู ↗">Open ↗</span>
+        </a>
+        <span class="walk-name" data-th="ปลั๊กอิน">Plugins</span>
+      </li>
+    </ol>
+
+    <div class="walk-me" id="walk-me">
+      <img src="img/walk/sali-px.webp" alt="Sali as a pixel-art character giving a thumbs up" data-th-alt="สาลี่เวอร์ชันการ์ตูนพิกเซล ชูนิ้วโป้ง" width="480" height="627">
+    </div>
+
+    <div class="walk-ground" aria-hidden="true"><div class="walk-ticks" id="walk-ticks"></div></div>
+
+    <p class="walk-total mono" data-th="8 กล่อง 3 หมวด">8 boxes in 3 groups</p>
+    <p class="walk-hint mono" data-th="เลื่อนหรือลากเพื่อเดิน<br>กดกล่องเพื่อเปิดดู">Scroll or drag to walk.<br>Click a box to open it.</p>
   </div>
-</div>
+</section>
 
 <div class="wrap">
   <section id="news">
@@ -367,96 +327,176 @@
 <script src="lang.js"></script>
 <script>
 /* ============================================================
-   AI CLUB — paste your group invite link here (Discord, LINE
-   OpenChat, Telegram…). Leave empty to send people to the
-   waitlist survey (club.html).
+   WALK — pixel Sali walks past a box for each part of the site.
+   Scrolling down (or dragging sideways) moves her along the row;
+   the box she stands under lifts up in colour and can be opened.
+   Without script the boxes are a plain sideways-scrolling row.
    ============================================================ */
-const CLUB_URL = "";
-
 (function(){
-  // 8x8 pixel sprites: a = body, b = ink, c = accent, d = blush
-  const SPRITES = {
-    sali:  {pal:{a:"#f4d3b5",b:"#1d1c1a",c:"#2f4bd6",d:"#f3a6a0"}, px:["..bbbb..",".bbbbbb.","bbaaaabb","babaabab","baaaaaab","bdaccadb",".aaaaaa.",".cc..cc."]},
-    bunny: {pal:{a:"#f3cfc4",b:"#1d1c1a",c:"#e58f86",d:"#ffffff"}, px:[".a....a.",".a....a.",".aa..aa.","aaaaaaaa","abaaaaba","aaacc aa".replace(" ","a"),".aaaaaa.","..a..a.."]},
-    bot:   {pal:{a:"#cfd8ff",b:"#1d1c1a",c:"#2f4bd6",d:"#ffffff"}, px:["...cc...","...b....",".aaaaaa.","abbaabba","abdaabda","aaaaaaaa","aaccccaa",".a....a."]},
-    cat:   {pal:{a:"#f6e7a8",b:"#1d1c1a",c:"#e58f86",d:"#ffffff"}, px:["a......a","aa....aa","aaaaaaaa","abaaaaba","aaaccaaa","aaaaaaaa",".aaaaaa.","a......a"]},
-    frog:  {pal:{a:"#a9c99a",b:"#1d1c1a",c:"#e58f86",d:"#ffffff"}, px:[".aa..aa.","adbaadba","aaaaaaaa","aaaaaaaa","abbbbbba","aaaaaaaa",".aaaaaa.","a.a..a.a"]}
+  const sec = document.getElementById("walk");
+  if (!sec || !("requestAnimationFrame" in window)) return;
+  const stage = document.getElementById("walk-stage");
+  const items = [...sec.querySelectorAll(".walk-item")];
+  const pills = [...sec.querySelectorAll(".walk-pill")];
+  const me = document.getElementById("walk-me");
+  const meImg = me.querySelector("img");
+  const ticks = document.getElementById("walk-ticks");
+  const countEl = document.getElementById("walk-count");
+  const titleEl = document.getElementById("walk-title");
+  const N = items.length;
+  const still = matchMedia("(prefers-reduced-motion: reduce)");
+  const pad = n => String(n).padStart(2, "0");
+
+  // AI Club box: the invite link once the club opens (CLUB_URL), else the waitlist
+  const CLUB_URL = "";
+  if (CLUB_URL){ const c = document.getElementById("walk-club"); c.href = CLUB_URL; c.target = "_blank"; c.rel = "noopener"; }
+
+  sec.classList.add("is-live");
+
+  let step = 400, gap = 360, top = 0, G = {};
+  function measure(){
+    const W = innerWidth, H = stage.clientHeight || innerHeight;
+    const phone = W < 700;
+    step = Math.max(240, H * 0.42);                    // scroll distance per box
+    sec.style.height = (H + step * (N - 1)) + "px";
+    top = sec.getBoundingClientRect().top + scrollY;
+    const cardW = phone ? Math.min(W * 0.62, 260) : Math.max(170, Math.min(W * 0.17, 250));
+    gap = phone ? W * 0.7 : Math.max(cardW * 1.55, Math.min(W * 0.25, 400));
+    const groundH = phone ? 96 : Math.max(64, H * 0.09);
+    const meH = Math.min(H * (phone ? 0.4 : 0.44), 460);
+    const lift = phone ? 1.3 : 1.55;                    // how much bigger the box she is under gets
+    const cardH = cardW * 0.625;
+    const meTop = H - groundH - meH;
+    const activeY = meTop + 18 - (cardH * lift) / 2;   // centre of the lifted box: just over her head
+    const rowY = H - groundH - Math.max(cardH * 0.9, H * 0.2);
+    G = { H, cardW, cardH, lift, activeY, rowY, phone, meW: meH * (480 / 627) };
+    sec.style.setProperty("--card-w", cardW);
+    sec.style.setProperty("--ground-h", groundH);
+    sec.style.setProperty("--me-w", meH * (480 / 627));
+    sec.style.setProperty("--head-y", Math.max(76, activeY - (cardH * lift) / 2 - (phone ? 92 : 118)));
+  }
+
+  const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+  const target = () => clamp((scrollY - top) / step, 0, N - 1);
+  let pos = target(), shown = -1, lastMove = 0;
+
+  function header(i){
+    const it = items[i];
+    const series = t(it.dataset.series, it.dataset.seriesTh);
+    countEl.innerHTML = `${pad(i + 1)} / ${pad(N)}<span class="walk-series">${series}</span>`;
+    titleEl.textContent = it.querySelector(".walk-name").textContent;
+  }
+
+  function render(){
+    items.forEach((it, i) => {
+      const d = i - pos, a = Math.max(0, 1 - Math.abs(d));
+      const s = 1 + (G.lift - 1) * a;
+      const y = G.rowY + (G.activeY - G.rowY) * a - G.cardH / 2;
+      const far = clamp(3.1 - Math.abs(d), 0, 1);
+      it.style.transform = `translate3d(${d * gap}px,${y}px,0) scale(${s})`;
+      it.style.opacity = far;
+      it.style.zIndex = a > 0.5 ? 2 : 1;
+      it.style.setProperty("--grey", (1 - a).toFixed(3));
+      it.style.visibility = far ? "" : "hidden";
+      it.classList.toggle("on", a > 0.6);
+    });
+    pills.forEach(p => {
+      const d = +p.dataset.at - pos;
+      // fade a group label out before it reaches Sali, so it never sits on her
+      const o = clamp((Math.abs(d) * gap - G.meW * 0.5 - 30) / 60, 0, 1) * clamp(3.1 - Math.abs(d), 0, 1);
+      p.style.transform = `translate3d(calc(-50% + ${d * gap}px),${G.rowY - 14}px,0)`;
+      p.style.opacity = o;
+    });
+    ticks.style.transform = `translateX(${-((pos * gap * 0.6) % 60)}px)`;
+    const i = Math.round(pos);
+    if (i !== shown){
+      shown = i; header(i);
+      titleEl.classList.remove("swap"); void titleEl.offsetWidth; titleEl.classList.add("swap");
+    }
+  }
+
+  // follow the scroll, eased so she glides instead of jumping
+  function frame(now){
+    const goal = target();
+    const diff = goal - pos;
+    if (still.matches || Math.abs(diff) < 0.0015) pos = goal;
+    else pos += diff * 0.16;
+    const moving = Math.abs(diff) > 0.004;
+    if (moving){
+      lastMove = now;
+      me.style.setProperty("--lean", clamp(diff * 14, -4, 4).toFixed(2));
+    }
+    const walking = now - lastMove < 120;
+    me.classList.toggle("walking", walking);
+    me.classList.toggle("idle", !walking);
+    if (!walking) me.style.setProperty("--lean", 0);
+    render();
+    requestAnimationFrame(frame);
+  }
+
+  function goTo(i, smooth = true){
+    scrollTo({ top: top + clamp(i, 0, N - 1) * step, behavior: smooth && !still.matches ? "smooth" : "instant" });
+  }
+
+  // settle on the nearest box when scrolling stops inside the walk
+  let settle;
+  addEventListener("scroll", () => {
+    clearTimeout(settle);
+    settle = setTimeout(() => {
+      if (dragging) return;
+      const raw = (scrollY - top) / step;
+      if (raw <= 0 || raw >= N - 1) return;
+      if (Math.abs(raw - Math.round(raw)) > 0.02) goTo(Math.round(raw));
+    }, 160);
+  }, { passive: true });
+
+  // drag sideways to walk (mouse, pen, or a sideways swipe on touch)
+  let dragging = false, downX = 0, downPos = 0, moved = false, pid = null;
+  stage.addEventListener("pointerdown", e => {
+    if (e.button !== 0) return;
+    pid = e.pointerId; downX = e.clientX; downPos = target(); moved = false;
+  });
+  stage.addEventListener("pointermove", e => {
+    if (e.pointerId !== pid) return;
+    const dx = e.clientX - downX;
+    if (!dragging && Math.abs(dx) > 6){ dragging = true; moved = true; stage.classList.add("dragging"); stage.setPointerCapture(pid); }
+    if (dragging) scrollTo({ top: top + clamp(downPos - dx / gap, 0, N - 1) * step, behavior: "instant" });
+  });
+  const release = () => {
+    if (dragging){ dragging = false; stage.classList.remove("dragging"); goTo(Math.round(target())); }
+    pid = null;
   };
-  function sprite(k){
-    const s = SPRITES[k]; let r = "";
-    s.px.forEach((row,y)=>[...row].forEach((ch,x)=>{ if (s.pal[ch]) r += `<rect x="${x}" y="${y}" width="1" height="1" fill="${s.pal[ch]}"/>`; }));
-    return `<svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true">${r}</svg>`;
+  stage.addEventListener("pointerup", release);
+  stage.addEventListener("pointercancel", release);
+
+  // a click on a side box walks to it; a click on the lifted box opens it
+  items.forEach((it, i) => {
+    const card = it.querySelector(".walk-card");
+    card.draggable = false;
+    card.querySelector("img").draggable = false;
+    card.addEventListener("click", e => {
+      if (moved){ e.preventDefault(); moved = false; return; }
+      if (Math.round(pos) !== i){ e.preventDefault(); goTo(i); }
+    });
+    card.addEventListener("focus", () => { if (Math.round(target()) !== i) goTo(i, false); });
+  });
+  stage.addEventListener("keydown", e => {
+    if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+    e.preventDefault();
+    const i = clamp(Math.round(target()) + (e.key === "ArrowRight" ? 1 : -1), 0, N - 1);
+    items[i].querySelector(".walk-card").focus({ preventScroll: true });
+    goTo(i, false);
+  });
+
+  function lang(){
+    meImg.alt = t("Sali as a pixel-art character giving a thumbs up", meImg.dataset.thAlt);
+    if (shown >= 0) header(shown);
   }
-  const NAMES = {sali:"sali", bunny:"mochi", bot:"b0t_ken", cat:"nom", frog:"kero"};
+  document.addEventListener("langchange", lang);
+  addEventListener("resize", () => { measure(); render(); });
 
-  // example conversation (illustrative only)
-  const SCRIPT = () => [
-    {w:"bunny", m:t("Has anyone built their own Claude Skill yet? 👀","มีใครเคยสร้าง Claude Skill ไว้ใช้เองบ้าง? 👀")},
-    {w:"bot",   m:t("Yep! Mine turns meeting notes into a to-do list","มี! ของเราเอาโน้ตประชุมมาแปลงเป็น to-do list"), file:"meeting-todo.skill"},
-    {w:"cat",   m:t("Ooh can I copy that? 🙏","ขอก๊อปไปลองด้วยได้มั้ย 🙏")},
-    {w:"bot",   m:t("Go for it, it's in #skills","ได้เลย อยู่ใน #skills นะ")},
-    {w:"frog",  m:t("Tool tip: Gamma for slides is 🔥","แชร์ tool: ทำสไลด์ใช้ Gamma ดีมาก 🔥")},
-    {w:"sali",  m:t("Love this! Got a tool that works? Drop it in #tools ✦","ชอบมาก! ใครมี tool เด็ด ๆ โยนเข้า #tools ได้เลย ✦"), me:true}
-  ];
-
-  const feed = document.getElementById("club-feed");
-  const who = document.getElementById("club-who");
-  const el = (tag, cls, html) => { const n = document.createElement(tag); if (cls) n.className = cls; if (html != null) n.innerHTML = html; return n; };
-  const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-
-  who.innerHTML = Object.keys(SPRITES).map(k => `<div class="who">${sprite(k)}${NAMES[k]}</div>`).join("");
-
-  function bubble(x){
-    const row = el("div", "msg" + (x.me ? " me" : ""));
-    row.appendChild(el("div", "ava", sprite(x.w)));
-    const b = el("div", "bub", `<span class="nm">${NAMES[x.w]}</span>${esc(x.m)}`);
-    if (x.file) b.appendChild(el("div", "file", `<i></i>${esc(x.file)}`));
-    row.appendChild(b);
-    return row;
-  }
-  function typing(w){
-    const row = el("div", "msg typing");
-    row.append(el("div", "ava", sprite(w)), el("div", "bub", "<i></i><i></i><i></i>"));
-    return row;
-  }
-  function trim(){ while (feed.children.length > 6) feed.firstChild.remove(); }
-
-  let timer, run = 0;
-  const still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-  function play(){
-    const id = ++run; clearTimeout(timer); feed.innerHTML = "";
-    const msgs = SCRIPT();
-    if (still){ msgs.forEach(x => feed.appendChild(bubble(x))); trim(); return; }
-    let i = 0;
-    (function next(){
-      if (id !== run) return;
-      if (i >= msgs.length){ timer = setTimeout(play, 5000); return; }
-      const x = msgs[i++], tp = typing(x.w);
-      feed.appendChild(tp); trim();
-      timer = setTimeout(() => {
-        if (id !== run) return;
-        tp.replaceWith(bubble(x)); trim();
-        timer = setTimeout(next, 1100);
-      }, 900 + Math.min(x.m.length * 18, 900));
-    })();
-  }
-
-  // start when the chat scrolls into view
-  if ("IntersectionObserver" in window){
-    let started = false;
-    new IntersectionObserver((es, o) => { if (es[0].isIntersecting && !started){ started = true; play(); o.disconnect(); } }, {threshold:.3}).observe(feed);
-  } else play();
-  document.addEventListener("langchange", () => { if (feed.children.length) play(); });
-
-  // join button
-  const join = document.getElementById("club-join");
-  if (CLUB_URL){ join.href = CLUB_URL; }
-  else {
-    // club not open yet → send people to the waitlist survey
-    join.href = "club.html"; join.removeAttribute("target");
-    const span = join.querySelector("span");
-    span.setAttribute("data-th", "ลงชื่อรอเข้าคลับ ✦"); span.textContent = "JOIN THE WAITLIST ✦";
-  }
+  measure(); lang(); render();
+  requestAnimationFrame(frame);
 })();
 </script>
 </body>
