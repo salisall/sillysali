@@ -1,89 +1,113 @@
 {
- "title": "CapCut Web: generate, then fix only what you need",
- "uses": "✦ Made with CapCut Web · Seedance 2.5 Flash model",
- "subtitle": "The 3 features behind this clip: select a range on the timeline, the production studio, and a giant billboard",
- "link": {
-  "url": "https://www.capcut.com",
-  "text": "✨ Everything here happens on CapCut Web",
-  "label": "Open capcut.com ↗"
- },
- "greeting": "Thanks for commenting CAPCUTWEB 😊 Here are the 3 features and the prompts I used.",
- "sections": [
-  {
-   "type": "steps",
-   "label": "3 features",
-   "heading": "3 features",
-   "items": [
-    [
-     "Put it on the timeline and pick the range",
-     "Drag your clip onto the timeline and select only the part you want to change. AI Edit changes just that part and leaves the rest as it is",
-     {
-      "img": "guides/img/capcut-web/01-timeline.jpg",
-      "alt": "A clip on the CapCut Web timeline",
-      "list": [
-       "Click the clip on the timeline, then Edit with AI",
-       "Pick the time range to edit, e.g. 0:00 – 0:16",
-       "Type what you want to change",
-       "Pick the Seedance 2.5 model and press ✦ (the number next to it is the credits it uses)"
+  "title": "CapCut Web: generate, then fix only what you need",
+  "uses": "✦ Made with CapCut Web · Seedance 2.5 Flash model",
+  "subtitle": "The 3 features behind this clip: select a range on the timeline, the production studio, and a giant billboard",
+  "link": {
+    "url": "https://www.capcut.com",
+    "text": "✨ Everything here happens on CapCut Web",
+    "label": "Open capcut.com ↗"
+  },
+  "greeting": "Thanks for commenting CAPCUTWEB 😊 Here are the 3 features and the prompts I used.",
+  "sections": [
+    {
+      "type": "steps",
+      "label": "3 features",
+      "heading": "3 features",
+      "items": [
+        [
+          "Put it on the timeline and pick the range",
+          "Drag your clip onto the timeline and select only the part you want to change. AI Edit changes just that part and leaves the rest as it is",
+          {
+            "img": "guides/img/capcut-web/01-timeline.jpg",
+            "alt": "A clip on the CapCut Web timeline",
+            "list": [
+              "Click the clip on the timeline, then Edit with AI",
+              "Pick the time range to edit, e.g. 0:00 – 0:16",
+              "Type what you want to change",
+              "Pick the Seedance 2.5 model and press ✦ (the number next to it is the credits it uses)"
+            ],
+            "code": "Change the shirt color to red",
+            "img2": "guides/img/capcut-web/01b-edit-with-ai.jpg",
+            "alt2": "The Edit with AI box: range 0:00 – 0:16, Change the shirt color to red, Seedance 2.5"
+          }
+        ],
+        [
+          "Production studio",
+          "Create a new background, change colours, edit the image, and pull elements in and out, all on one page (Remove BG, Recolor, Separate layers, Expand). Attach your Christmas photo as the reference before pasting the prompt",
+          {
+            "img": "guides/img/capcut-web/02-studio.jpg",
+            "alt": "The CapCut Web canvas with the Edit tools panel",
+            "prompt": {
+              "title": "Christmas scene (AI Edit)",
+              "text": "Use {Video 1} as the source and the reference image for the background, accessories, and photo style only. Do not copy the person from the reference image.\n\nFor the entire clip, replace the background to match the reference image: white window blinds with soft daylight, and a decorated Christmas tree on the right side with red berries, gold and red ornaments, a white snowflake, and a red-and-white candy cane.\n\nAdd the same accessories as the reference image: a mini red-and-white Santa hat clip and small star clips in the hair, a small red bow sticker on the cheek, and soft floating soap bubbles with glitter sparkles. The accessories must stay in the same place in every frame.\n\nPreserve the person's face, hair, outfit, pose, movement, timing, camera framing, and original audio. Keep natural skin texture. Match the soft, bright lighting on the person to the new background. Natural photo look, no glossy AI look."
+            }
+          }
+        ],
+        [
+          "Giant billboard",
+          "Put the Christmas photo on a giant city billboard with Seedance 2.5 Flash. Attach your Christmas photo as the reference before pasting the prompt",
+          {
+            "video": "guides/img/capcut-web/03-billboard.mp4",
+            "poster": "guides/img/capcut-web/03-billboard.jpg",
+            "alt": "A giant Merry Christmas billboard",
+            "w": 260,
+            "prompt": {
+              "title": "Giant billboard (Seedance 2.5 Flash)",
+              "text": "A real photograph-style video of a huge freestanding billboard on a single steel pole, shot from a low angle looking up from the ground, with the billboard angled slightly to the left. A row of metal spotlights is mounted on top of the billboard. Behind it: a deep blue sky with soft white clouds, warm golden-hour sunlight, and a city skyline at the bottom of the frame.\n\nThe billboard is a real LED screen showing a Christmas welcome ad:\n- Left side: the person from the reference image, with the same face, outfit, hair accessories, and Christmas background. On the screen, the person slowly smiles and winks. Soap bubbles float gently and glitter sparkles twinkle around them.\n- Right side: elegant text that reads \"Merry Christmas\" with a smaller line \"Holiday Collection\" below, in red, white, and gold, with small snowflakes.\n\nPhotorealistic, shot on a 24mm lens, natural sunlight reflections and slight glare on the screen surface, visible LED screen texture, realistic metal frame with slight wear. The clouds drift slowly. Slow, smooth camera push-in with a slight upward tilt. No brand logos, no CGI or 3D render look."
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "type": "tips",
+      "label": "tip",
+      "heading": "Tips",
+      "items": [
+        "AI Edit works on 4–30 seconds at a time. Select the narrowest range you can, only where the fix is",
+        "If the face on the billboard looks off, generate a blank billboard and place your clip on the screen yourself in CapCut (mask + match the screen angle)"
+      ]
+    },
+    {
+      "type": "steps",
+      "label": "try it",
+      "heading": "Test Seedance yourself",
+      "intro": "A short guide from the Seedance page on CapCut's site. Follow these 3 steps",
+      "items": [
+        [
+          "Open the Seedance page and paste a prompt",
+          "Paste the prompt into the box in the middle of the page. If you have a reference image, press Upload reference, then press Create video",
+          {
+            "img": "guides/img/capcut-web/04-seedance-hero.jpg",
+            "alt": "The Seedance page on CapCut: prompt box, Upload reference and Create video",
+            "prompt": {
+              "title": "Test prompt",
+              "text": "A short product shot of a plain white ceramic mug on a wooden table. The camera moves slowly from left to right in soft morning light. Keep the mug's shape, texture and shadows the same in every frame. One continuous shot, no text, no extra objects."
+            }
+          }
+        ],
+        [
+          "Compare a few shots",
+          "The page shows example shots to compare, such as a moving camera and a locked camera. Generate both and check the object stays steady",
+          {
+            "img": "guides/img/capcut-web/05-seedance-shots.jpg",
+            "alt": "The Simple Shots for Comparing Results section of the Seedance page"
+          }
+        ],
+        [
+          "Check the models in your own account",
+          "Before generating, check which models your account can pick and what inputs it takes (image, text, length)",
+          {
+            "img": "guides/img/capcut-web/06-seedance-access.jpg",
+            "alt": "The What the Official Sources Establish section of the Seedance page"
+          }
+        ]
       ],
-      "code": "Change the shirt color to red",
-      "img2": "guides/img/capcut-web/01b-edit-with-ai.jpg",
-      "alt2": "The Edit with AI box: range 0:00 – 0:16, Change the shirt color to red, Seedance 2.5"
-     }
-    ],
-    [
-     "Production studio",
-     "Create a new background, change colours, edit the image, and pull elements in and out, all on one page (Remove BG, Recolor, Separate layers, Expand). Attach your Christmas photo as the reference before pasting the prompt",
-     {
-      "img": "guides/img/capcut-web/02-studio.jpg",
-      "alt": "The CapCut Web canvas with the Edit tools panel",
-      "prompt": {
-       "title": "Christmas scene (AI Edit)",
-       "text": "Use {Video 1} as the source and the reference image for the background, accessories, and photo style only. Do not copy the person from the reference image.\n\nFor the entire clip, replace the background to match the reference image: white window blinds with soft daylight, and a decorated Christmas tree on the right side with red berries, gold and red ornaments, a white snowflake, and a red-and-white candy cane.\n\nAdd the same accessories as the reference image: a mini red-and-white Santa hat clip and small star clips in the hair, a small red bow sticker on the cheek, and soft floating soap bubbles with glitter sparkles. The accessories must stay in the same place in every frame.\n\nPreserve the person's face, hair, outfit, pose, movement, timing, camera framing, and original audio. Keep natural skin texture. Match the soft, bright lighting on the person to the new background. Natural photo look, no glossy AI look."
+      "link": {
+        "url": "https://www.capcut.com/features/seedance-2-5-flash",
+        "text": "📖 Read the Seedance page on CapCut's site",
+        "label": "Open the Seedance page ↗"
       }
-     }
-    ],
-    [
-     "Giant billboard",
-     "Put the Christmas photo on a giant city billboard with Seedance 2.5 Flash. Attach your Christmas photo as the reference before pasting the prompt",
-     {
-      "video": "guides/img/capcut-web/03-billboard.mp4",
-      "poster": "guides/img/capcut-web/03-billboard.jpg",
-      "alt": "A giant Merry Christmas billboard",
-      "w": 260,
-      "prompt": {
-       "title": "Giant billboard (Seedance 2.5 Flash)",
-       "text": "A real photograph-style video of a huge freestanding billboard on a single steel pole, shot from a low angle looking up from the ground, with the billboard angled slightly to the left. A row of metal spotlights is mounted on top of the billboard. Behind it: a deep blue sky with soft white clouds, warm golden-hour sunlight, and a city skyline at the bottom of the frame.\n\nThe billboard is a real LED screen showing a Christmas welcome ad:\n- Left side: the person from the reference image, with the same face, outfit, hair accessories, and Christmas background. On the screen, the person slowly smiles and winks. Soap bubbles float gently and glitter sparkles twinkle around them.\n- Right side: elegant text that reads \"Merry Christmas\" with a smaller line \"Holiday Collection\" below, in red, white, and gold, with small snowflakes.\n\nPhotorealistic, shot on a 24mm lens, natural sunlight reflections and slight glare on the screen surface, visible LED screen texture, realistic metal frame with slight wear. The clouds drift slowly. Slow, smooth camera push-in with a slight upward tilt. No brand logos, no CGI or 3D render look."
-      }
-     }
-    ]
-   ]
-  },
-  {
-   "type": "tips",
-   "label": "tip",
-   "heading": "Tips",
-   "items": [
-    "AI Edit works on 4–30 seconds at a time. Select the narrowest range you can, only where the fix is",
-    "If the face on the billboard looks off, generate a blank billboard and place your clip on the screen yourself in CapCut (mask + match the screen angle)"
-   ]
-  },
-  {
-   "type": "prompts",
-   "label": "try it",
-   "heading": "Test Seedance yourself",
-   "intro": "Generate this simple shot and check that the object's shape, shadows and continuity hold in every frame",
-   "items": [
-    [
-     "Test prompt",
-     "A short product shot of a plain white ceramic mug on a wooden table. The camera moves slowly from left to right in soft morning light. Keep the mug's shape, texture and shadows the same in every frame. One continuous shot, no text, no extra objects."
-    ]
-   ],
-   "link": {
-    "url": "https://www.capcut.com/features/seedance-2-5-flash",
-    "text": "📖 Read the Seedance page on CapCut's site",
-    "label": "Open the Seedance page ↗"
-   }
-  }
- ]
+    }
+  ]
 }
