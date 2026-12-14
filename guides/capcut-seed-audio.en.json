@@ -1,0 +1,99 @@
+{
+  "title": "Seed Audio 1.5: clone your voice, audio from prompts, 30 languages",
+  "uses": "✦ Made with CapCut Web · Seed Audio 1.5 model",
+  "subtitle": "Upload your voice once, type any line, and the AI says it in your voice. No re-recording.",
+  "link": {
+    "url": "https://www.capcut.com",
+    "text": "✨ Every step happens on CapCut Web",
+    "label": "Open capcut.com ↗"
+  },
+  "greeting": "Thanks for commenting SEEDAUDIO 😊 Here are the steps and the prompts from the video.",
+  "sections": [
+    {
+      "type": "cards",
+      "label": "before we start",
+      "heading": "What you need",
+      "items": [
+        [
+          "A CapCut Web account",
+          "Sign in at capcut.com. Generating uses credits."
+        ],
+        [
+          "One recording of your voice",
+          "10–30 seconds of normal talking in a quiet room, no music. This is the reference voice."
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "label": "clone your voice",
+      "heading": "Clone your voice",
+      "items": [
+        [
+          "Open Generate audio",
+          "On the CapCut Web home page, under Start with AI, click the Generate audio card.",
+          {
+            "img": "guides/img/capcut-seed-audio/01-generate-audio.jpg",
+            "alt": "CapCut Web home: the Generate audio card under Start with AI"
+          }
+        ],
+        [
+          "Pick the Seed Audio 1.5 model",
+          "In the Describe your needs box, click the model name and choose Seedaudio 1.5.",
+          {
+            "img": "guides/img/capcut-seed-audio/02-seed-audio-15.jpg",
+            "alt": "Describe your needs box with the Seedaudio 1.5 model"
+          }
+        ],
+        [
+          "Upload your voice",
+          "Click the voice icon in the box. In Select your voice, click Create custom voice, then upload or record your voice.",
+          {
+            "img": "guides/img/capcut-seed-audio/03-custom-voice.jpg",
+            "alt": "Select your voice window with Create custom voice"
+          }
+        ],
+        [
+          "Type your line and generate",
+          "Type the sentence, pick the voice you just made, and click ✦. You get an audio file in your own voice to play and download.",
+          {
+            "code": "Everything I just explained was AI audio, all of it.",
+            "img": "guides/img/capcut-seed-audio/04-result.jpg",
+            "alt": "Generated audio with play and download buttons"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "label": "more features",
+      "heading": "2 more features",
+      "items": [
+        [
+          "Text to Audio with exact timestamps",
+          "Say which second gets which sound: dialogue, sound effects or music. Fine-tune just one moment.",
+          {
+            "code": "0:00–0:03 a woman says \"Hello!\" · 0:03 a man answers · 0:05 applause"
+          }
+        ],
+        [
+          "Translate into 30 languages + lip sync",
+          "Add your talking clip and ask for a translation. It keeps your voice and the lips match the new language.",
+          {
+            "code": "Translate this clip into English and lip-sync it to my mouth, using my original voice"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "tips",
+      "label": "tip",
+      "heading": "Tips",
+      "items": [
+        "The cleaner the reference voice, the closer the clone. Record somewhere quiet, with no music or aircon noise.",
+        "Fix a wrong word in a clip without re-recording: generate only that line and place it over the mistake.",
+        "Swap English in the translate prompt for any other language, up to 30."
+      ]
+    }
+  ]
+}

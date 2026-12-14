@@ -18,6 +18,13 @@ const TOPICS = ["Image & photo", "Office & productivity", "Presentation", "AI vi
 const TOOLS  = ["ChatGPT", "Gamma", "HeyGen", "Higgsfield", "Claude", "CapCut", "Multi-tool"];
 
 const GUIDES = [
+  { // keyword SEEDAUDIO
+    slug: "capcut-seed-audio", title: "Seed Audio 1.5: โคลนเสียงตัวเอง ทำเสียงจากพรอมต์ แปลได้ 30 ภาษา",
+    desc: "อัปโหลดเสียงเราครั้งเดียว พิมพ์ประโยคไหนก็ได้ AI พูดเป็นเสียงเรา + พรอมต์",
+    topic: "AI video", tool: "CapCut", keyword: "SEEDAUDIO", count: "3 ฟีเจอร์", isNew: true,
+    titleEn: "Seed Audio 1.5: clone your voice, audio from prompts, 30 languages",
+    descEn: "Upload your voice once, type any line, the AI says it in your voice + prompts", countEn: "3 features"
+  },
   {
     slug: "capcut-web", title: "CapCut Web: เจนแล้วแก้เฉพาะจุด ไม่ต้องเจนใหม่ทั้งคลิป",
     desc: "3 ฟีเจอร์: เลือกช่วงบนไทม์ไลน์, สตูดิโอโปรดักชัน, บิลบอร์ดยักษ์ + พรอมต์",
