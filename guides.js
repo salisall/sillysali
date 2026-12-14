@@ -20,10 +20,10 @@ const TOOLS  = ["ChatGPT", "Gamma", "HeyGen", "Higgsfield", "Claude", "CapCut", 
 const GUIDES = [
   {
     slug: "capcut-web", title: "CapCut Web: เจนแล้วแก้เฉพาะจุด ไม่ต้องเจนใหม่ทั้งคลิป",
-    desc: "เวิร์กชีต 3 ฟีเจอร์: Generate ด้วย Seedance 2.5 Flash, AI Edit และใช้รวมกัน",
+    desc: "3 ฟีเจอร์: เลือกช่วงบนไทม์ไลน์, สตูดิโอโปรดักชัน, บิลบอร์ดยักษ์ + พรอมต์",
     topic: "AI video", tool: "CapCut", keyword: "CAPCUTWEB", count: "3 ฟีเจอร์", isNew: true,
     titleEn: "CapCut Web: generate, then fix only what you need",
-    descEn: "A worksheet for 3 features: Generate with Seedance 2.5 Flash, AI Edit, and both together", countEn: "3 features"
+    descEn: "3 features: select a timeline range, the production studio, a giant billboard + prompts", countEn: "3 features"
   },
   {
     slug: "studio", title: "Studio — สตูดิโอตัดคลิปของฉันเอง",

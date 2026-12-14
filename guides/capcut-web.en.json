@@ -1,193 +1,62 @@
 {
  "title": "CapCut Web: generate, then fix only what you need",
  "uses": "✦ Made with CapCut Web · Seedance 2.5 Flash model",
- "subtitle": "A worksheet for 3 features: generate a first draft with Seedance 2.5 Flash, use AI Edit to fix just one section by typing what you want, and combine the two to finish faster.",
- "greeting": "Thanks for commenting CAPCUTWEB 😊 Here's a step-by-step worksheet.",
+ "subtitle": "The 3 features behind this clip: select a range on the timeline, the production studio, and a giant billboard",
+ "greeting": "Thanks for commenting CAPCUTWEB 😊 Here are the 3 features and the prompts I used.",
  "sections": [
   {
-   "type": "cards",
-   "label": "before we start",
-   "heading": "What you need",
-   "items": [
-    [
-     "CapCut Web",
-     "Open capcut.com. Every step in this worksheet happens on the web"
-    ],
-    [
-     "A clip idea",
-     "Know what kind of clip you want, or have a starting image/video"
-    ],
-    [
-     "A list of fixes",
-     "Note what isn't right yet. You'll use it in the worksheet below"
-    ]
-   ]
-  },
-  {
    "type": "steps",
-   "label": "feature 1",
-   "heading": "Generate with Seedance 2.5 Flash",
-   "intro": "Use it for the first draft. According to CapCut, it costs about 35% less to generate than Seedance 2.5, with higher quality than 2.0 Mini and 2.0 Fast",
+   "label": "3 features",
+   "heading": "3 features",
    "items": [
     [
-     "Open Video Editor",
-     "From anywhere on CapCut Web, e.g. Home → Video Editor or Video Studio → Generate Video"
+     "Put it on the timeline and pick the range",
+     "Drag your clip onto the timeline and select only the part you want to change. AI Edit changes just that part and leaves the rest as it is",
+     {
+      "img": "guides/img/capcut-web/01-timeline.jpg",
+      "alt": "A clip on the CapCut Web timeline",
+      "list": [
+       "Click the clip on the timeline, then Edit with AI",
+       "Pick the time range to edit, e.g. 0:00 – 0:16",
+       "Type what you want to change",
+       "Pick the Seedance 2.5 model and press ✦ (the number next to it is the credits it uses)"
+      ],
+      "code": "Change the shirt color to red"
+     }
     ],
     [
-     "Pick Seedance 2.5 Flash",
-     "Select this model and generate your clip"
+     "Production studio",
+     "Create a new background, change colours, edit the image, and pull elements in and out, all on one page (Remove BG, Recolor, Separate layers, Expand)",
+     {
+      "img": "guides/img/capcut-web/02-studio.jpg",
+      "alt": "The CapCut Web canvas with the Edit tools panel"
+     }
     ],
     [
-     "Add it to the timeline",
-     "Click the generated clip to add it to the timeline"
-    ]
-   ]
-  },
-  {
-   "type": "steps",
-   "label": "feature 2",
-   "heading": "AI Edit: fix just one part",
-   "intro": "Type what you want changed instead of adjusting settings by hand. It edits only the section you pick, no full regeneration",
-   "items": [
-    [
-     "Select a clip on the timeline",
-     "Pick the image or video to fix. You can drag to select just a time range"
-    ],
-    [
-     "Describe the change",
-     "Write it in plain words. You can add an image, video or audio reference too"
-    ],
-    [
-     "AI Edit the selection",
-     "The result replaces the original clip in that section"
-    ],
-    [
-     "Export",
-     "Click Export in the top-right corner"
-    ]
-   ],
-   "footnote": "📌 Works with images and with videos 4–30 seconds long, keeping the original aspect ratio and resolution. It picks the most cost-effective model for the clip length"
-  },
-  {
-   "type": "cards",
-   "label": "what it can do",
-   "heading": "What AI Edit can do",
-   "items": [
-    [
-     "Remove things",
-     "Remove subtitles, watermarks or objects you don't want in frame"
-    ],
-    [
-     "Change the background",
-     "Swap a product's background and make several ad versions"
-    ],
-    [
-     "Change the style",
-     "Adjust colours, mood or the overall look"
-    ],
-    [
-     "Use references",
-     "Add an image, video or audio for AI to follow, so the look stays consistent"
+     "Giant billboard",
+     "Put the Christmas photo on a giant city billboard with Seedance 2.5 Flash",
+     {
+      "video": "guides/img/capcut-web/03-billboard.mp4",
+      "poster": "guides/img/capcut-web/03-billboard.jpg",
+      "alt": "A giant Merry Christmas billboard",
+      "w": 260
+     }
     ]
    ]
   },
   {
    "type": "prompts",
    "label": "copy-paste",
-   "heading": "AI Edit prompt examples",
-   "intro": "Paste one into AI Edit and change the details to match your clip",
+   "heading": "The prompts",
+   "intro": "Attach your Christmas photo as the reference before pasting the prompt",
    "items": [
     [
-     "Remove subtitles",
-     "Remove the subtitles from this clip"
+     "Feature 2 · Christmas scene (AI Edit)",
+     "Use {Video 1} as the source and the reference image for the background, accessories, and photo style only. Do not copy the person from the reference image.\n\nFor the entire clip, replace the background to match the reference image: white window blinds with soft daylight, and a decorated Christmas tree on the right side with red berries, gold and red ornaments, a white snowflake, and a red-and-white candy cane.\n\nAdd the same accessories as the reference image: a mini red-and-white Santa hat clip and small star clips in the hair, a small red bow sticker on the cheek, and soft floating soap bubbles with glitter sparkles. The accessories must stay in the same place in every frame.\n\nPreserve the person's face, hair, outfit, pose, movement, timing, camera framing, and original audio. Keep natural skin texture. Match the soft, bright lighting on the person to the new background. Natural photo look, no glossy AI look."
     ],
     [
-     "Remove an object",
-     "Remove the cup on the left side of the table"
-    ],
-    [
-     "Change the background",
-     "Replace the background with a clean white studio"
-    ],
-    [
-     "Change the look",
-     "Make the colours warmer, like golden hour light"
-    ]
-   ]
-  },
-  {
-   "type": "steps",
-   "label": "feature 3",
-   "heading": "Generate + AI Edit together",
-   "intro": "Generate once, then fix only what needs fixing, instead of regenerating over and over",
-   "items": [
-    [
-     "Generate a first draft",
-     "Use Seedance 2.5 Flash, as in feature 1"
-    ],
-    [
-     "List the fixes",
-     "Watch the draft and write down everything that isn't right, in the worksheet below"
-    ],
-    [
-     "Edit or regenerate?",
-     "Objects, backgrounds, subtitles and colours can be fixed with AI Edit. Character movement or wrong scene content needs regenerating"
-    ],
-    [
-     "AI Edit only that section",
-     "Keep everything that already works and edit just the selected range"
-    ],
-    [
-     "Compare before and after",
-     "Put the first draft next to the final one and see how long the fixes took"
-    ],
-    [
-     "Export",
-     "Click Export in the top-right corner for a ready-to-use clip"
-    ]
-   ]
-  },
-  {
-   "type": "worksheet",
-   "label": "worksheet",
-   "heading": "Worksheet: before you fix",
-   "intro": "Fill it in right here. It's saved in your browser",
-   "items": [
-    [
-     "First draft generated with Seedance 2.5 Flash",
-     "check"
-    ],
-    [
-     "Fix 1:",
-     "text"
-    ],
-    [
-     "Fix 2:",
-     "text"
-    ],
-    [
-     "Fix 3:",
-     "text"
-    ],
-    [
-     "Needs regenerating (movement/scene content):",
-     "text"
-    ],
-    [
-     "Selected only the range to fix on the timeline (30 s max)",
-     "check"
-    ],
-    [
-     "Total time spent fixing:",
-     "text"
-    ],
-    [
-     "Compared before and after",
-     "check"
-    ],
-    [
-     "Exported",
-     "check"
+     "Feature 3 · Giant billboard (Seedance 2.5 Flash)",
+     "A real photograph-style video of a huge freestanding billboard on a single steel pole, shot from a low angle looking up from the ground, with the billboard angled slightly to the left. A row of metal spotlights is mounted on top of the billboard. Behind it: a deep blue sky with soft white clouds, warm golden-hour sunlight, and a city skyline at the bottom of the frame.\n\nThe billboard is a real LED screen showing a Christmas welcome ad:\n- Left side: the person from the reference image, with the same face, outfit, hair accessories, and Christmas background. On the screen, the person slowly smiles and winks. Soap bubbles float gently and glitter sparkles twinkle around them.\n- Right side: elegant text that reads \"Merry Christmas\" with a smaller line \"Holiday Collection\" below, in red, white, and gold, with small snowflakes.\n\nPhotorealistic, shot on a 24mm lens, natural sunlight reflections and slight glare on the screen surface, visible LED screen texture, realistic metal frame with slight wear. The clouds drift slowly. Slow, smooth camera push-in with a slight upward tilt. No brand logos, no CGI or 3D render look."
     ]
    ]
   },
@@ -196,10 +65,8 @@
    "label": "tip",
    "heading": "Tips",
    "items": [
-    "For a small fix, don't regenerate the whole clip. AI Edit just that section and save time and credits",
-    "Select the narrowest time range you can, only where the fix is",
-    "Add an image, video or audio reference for results closer to what you want",
-    "Character movement or scene content can't be fixed with AI Edit. Regenerate that section instead"
+    "AI Edit works on 4–30 seconds at a time. Select the narrowest range you can, only where the fix is",
+    "If the face on the billboard looks off, generate a blank billboard and place your clip on the screen yourself in CapCut (mask + match the screen angle)"
    ]
   }
  ]
