@@ -19,8 +19,65 @@
           "Sign in at capcut.com. Generating uses credits."
         ],
         [
-          "One recording of your voice",
+          "One recording of your voice (for cloning only)",
           "10–30 seconds of normal talking in a quiet room, no music. This is the reference voice."
+        ]
+      ]
+    },
+    {
+      "type": "voices",
+      "label": "ai dialogue",
+      "heading": "Generate dialogue with AI",
+      "intro": "Same script, same characters. Change the prompt and the mood changes. Tap 1, 2 or 3 to compare (the samples speak Thai, made with the Thai version of these prompts)",
+      "items": [
+        {
+          "name": "Funny",
+          "video": "guides/img/capcut-seed-audio/dialogue-1.mp4",
+          "poster": "guides/img/capcut-seed-audio/dialogue-1.jpg",
+          "prompt": "Create a fast 14-second old-time comedy cartoon audio scene with two clearly distinct voices, speaking English.\nAlarm clock: male, loud, impatient, panicky\nCactus: female, drowsy, cheeky, drawn-out words\nOne speaker at a time. Speak only quoted dialogue.\nBackground: soft ragtime piano.\n[00:00-00:01] An alarm bell rings wildly.\n[00:01-00:04] The alarm clock shouts, \"Wake up! It's already seven o'clock!\"\n[00:04-00:08] The cactus mumbles sleepily, \"Five more minutes. I was having a lovely dream.\"\n[00:08-00:10] The alarm clock complains, \"You said that yesterday!\"\n[00:10-00:13] The cactus answers deadpan, \"Well, yesterday's dream wasn't finished.\"\n[00:13-00:14] The piano ends on a comic note."
+        },
+        {
+          "name": "Radio drama",
+          "video": "guides/img/capcut-seed-audio/dialogue-2.mp4",
+          "poster": "guides/img/capcut-seed-audio/dialogue-2.jpg",
+          "prompt": "Create a 16-second vintage radio drama scene, warm like an old radio with two clearly distinct voices, speaking English.\nAlarm clock: male, deep, far too serious\nCactus: female, sweet, dramatic\nOne speaker at a time. Speak only quoted dialogue.\nBackground: quiet violin and vinyl crackle.\n[00:00-00:02] The violin swells dramatically.\n[00:02-00:05] The alarm clock announces gravely, \"Wake up! It's already seven o'clock!\"\n[00:05-00:09] The cactus sighs and says, \"Five more minutes. I was having a lovely dream.\"\n[00:09-00:12] The alarm clock says, disappointed, \"You said that yesterday!\"\n[00:12-00:15] The cactus replies, voice trembling, \"Well, yesterday's dream wasn't finished.\"\n[00:15-00:16] The violin ends dramatically."
+        },
+        {
+          "name": "Spooky",
+          "video": "guides/img/capcut-seed-audio/dialogue-3.mp4",
+          "poster": "guides/img/capcut-seed-audio/dialogue-3.jpg",
+          "prompt": "Create a 16-second retro ghost cartoon audio scene, slow and quiet but still funny with two clearly distinct voices, speaking English.\nAlarm clock: male, low creepy whisper\nCactus: female, flat, not scared of anything\nOne speaker at a time. Speak only quoted dialogue.\nBackground: wind and a ticking clock.\n[00:00-00:02] Wind blows and a door creaks.\n[00:02-00:05] The alarm clock whispers slowly, \"Wake up! It's already seven o'clock!\"\n[00:05-00:09] The cactus answers flatly, \"Five more minutes. I was having a lovely dream.\"\n[00:09-00:12] The alarm clock whispers eerily, \"You said that yesterday!\"\n[00:12-00:15] The cactus answers deadpan, \"Well, yesterday's dream wasn't finished.\"\n[00:15-00:16] The wind fades out."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "label": "how to",
+      "heading": "How to generate it",
+      "items": [
+        [
+          "Open Seed Audio 1.5",
+          "In CapCut Web, open Video Studio, scroll to Quick actions and click Seed Audio 1.5",
+          {
+            "img": "guides/img/capcut-seed-audio/05-quick-action.jpg",
+            "alt": "CapCut Web: the Seed Audio 1.5 card in Quick actions"
+          }
+        ],
+        [
+          "Click audio box 02 and paste a prompt",
+          "You get a canvas with CapCut's own examples. Click “02 · Rainy café dialogue”, delete its prompt and paste prompt 1, 2 or 3 from above",
+          {
+            "img": "guides/img/capcut-seed-audio/06-prompt-box.jpg",
+            "alt": "CapCut Web: the Seedaudio 1.5 prompt box with a dialogue prompt pasted in"
+          }
+        ],
+        [
+          "Make it your own story",
+          "Change the characters, their personalities and the quoted lines. The times in [ ] are when each one speaks, so give long lines more time"
+        ],
+        [
+          "Click ↑, listen, then put it under your clip",
+          "Check that the model is Seedaudio 1.5, then click ↑. If a line is off, change its emotion or timing and generate again. Then click the download icon above the box"
         ]
       ]
     },

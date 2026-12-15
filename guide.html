@@ -147,6 +147,15 @@
   .row.hide,.group.hide{display:none}
   .none{display:none;color:var(--muted);padding:20px 0}
 
+  /* dialogue samples: one clip + 1/2/3 voice options */
+  .voices{border:1.5px solid var(--ink);border-radius:16px;background:var(--paper);box-shadow:4px 4px 0 var(--ink);padding:16px;max-width:620px}
+  .voices video{display:block;width:100%;aspect-ratio:4/3;border:1.5px solid var(--ink);border-radius:12px;background:#000}
+  .voices .opts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+  .voices .opts button{font:inherit;font-size:14px;line-height:1.35;color:var(--ink);background:transparent;border:1.5px solid var(--ink);border-radius:12px;padding:10px 8px;cursor:pointer;min-height:44px}
+  .voices .opts button b{display:block;font-size:17px}
+  .voices .opts button[aria-pressed="true"]{background:var(--butter);box-shadow:2px 2px 0 var(--ink)}
+  .voices .opts button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .voices .draft{margin:0 0 10px;font-size:13.5px;font-weight:600}
   /* image slot waiting for a real screenshot */
   .slot{margin:12px 0 2px;max-width:520px;border:2px dashed var(--muted);border-radius:12px;padding:22px 18px;text-align:center;color:var(--muted);font-size:13.5px;background:repeating-linear-gradient(45deg,transparent 0 10px,rgba(0,0,0,.025) 10px 20px)}
   .slot b{display:block;color:var(--ink);font-size:13px;margin-bottom:4px}
@@ -330,6 +339,22 @@
       const ul = el("ul", "tips");
       s.items.forEach(t => ul.appendChild(el("li", "", t)));
       sec.appendChild(ul);
+    },
+    // one clip with voice options: items = [{ name, video, poster, prompt }]; tapping 1/2/3 plays that version and shows its prompt
+    voices(s, sec){
+      const box = el("div", "voices"); const v = el("video"); v.controls = true; v.playsInline = true; v.setAttribute("playsinline", ""); v.preload = "metadata";
+      if (s.draft) box.appendChild(el("p", "draft", s.draft));
+      const opts = el("div", "opts"); const c = el("div", "code"); const h = el("header"); const name = el("span"); const pre = el("pre");
+      const b = el("button", "copy", t("Copy", "ก๊อป")); b.type = "button"; let cur = 0;
+      b.onclick = () => copy(s.items[cur].prompt, t("Prompt copied", "ก๊อป prompt แล้ว")); h.append(name, b); c.append(h, pre);
+      const pick = (i, play) => {
+        cur = i; const o = s.items[i]; v.poster = o.poster; v.src = o.video; v.setAttribute("aria-label", o.name);
+        name.textContent = t("Prompt ", "พรอมต์ ") + (i + 1) + " · " + o.name; pre.textContent = o.prompt;
+        [...opts.children].forEach((x, n) => x.setAttribute("aria-pressed", n === i));
+        if (play) v.play().catch(() => {});
+      };
+      s.items.forEach((o, i) => { const x = el("button"); x.type = "button"; x.append(el("b", "", String(i + 1)), document.createTextNode(o.name)); x.onclick = () => pick(i, true); opts.appendChild(x); });
+      box.append(v, opts, c); pick(0); sec.appendChild(box);
     },
     prompts(s, sec){
       const box = el("div", "prompts");
