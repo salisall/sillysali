@@ -1,0 +1,188 @@
+{
+  "title": "ChatGPT × CapCut: สร้างโมชั่น AI แล้วแก้ต่อบนไทม์ไลน์ได้เลย",
+  "uses": "✦ ใช้ ChatGPT Desktop (โหมด Codex) · โมเดล GPT-6.3 Astra Light · ปลั๊กอิน CapCut",
+  "subtitle": "ให้ ChatGPT คิดไอเดียและเขียนพรอมต์จากคลิปของเรา สร้างโมชั่นด้วย CapCut แล้วแก้บนไทม์ไลน์ใน ChatGPT ได้เลย",
+  "link": {
+    "url": "https://www.capcut.com/tools/capcut-x-codex",
+    "text": "✨ หน้าติดตั้งปลั๊กอินของ CapCut",
+    "label": "เปิดหน้า CapCut ↗"
+  },
+  "greeting": "ขอบคุณที่คอมเมนต์ CapCut นะคะ😊 นี่คือขั้นตอนและพรอมต์จากในคลิป พร้อมสไตล์ให้ลองค่ะ",
+  "sections": [
+    {
+      "type": "cards",
+      "label": "before we start",
+      "heading": "ต้องมีอะไรบ้าง",
+      "items": [
+        [
+          "แอป ChatGPT บนคอม",
+          "ต้องเป็นแอปบนคอมที่มีโหมด Codex"
+        ],
+        [
+          "บัญชี CapCut",
+          "ใช้ตอนกดอนุญาตให้ ChatGPT เชื่อมกับ CapCut สิทธิ์ใช้งานและจำนวนที่เจนได้ขึ้นกับบัญชีและประเทศ"
+        ],
+        [
+          "คลิปของเรา 1 คลิป",
+          "ใช้เป็นต้นแบบหน้า ท่าทาง และบทพูด"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "label": "step by step",
+      "heading": "ทำตามนี้ทีละขั้น",
+      "items": [
+        [
+          "ติดตั้งปลั๊กอิน CapCut",
+          "เปิดแอป ChatGPT แล้วสลับไปโหมด Codex ก๊อปข้อความนี้ไปวางแล้วกดส่ง จากนั้นกดอนุญาตให้เชื่อมกับ CapCut",
+          {
+            "prompt": {
+              "title": "ข้อความติดตั้ง",
+              "text": "Download and read https://sf16-sg.tiktokcdn.com/obj/eden-sg/962370eh7nupenuhbo/capcut_codex_plugin/SKILL.md, then follow it exactly to install and authorize the CapCut plugin. If needed, fork this chat, send my request and progress to the fork, and open it."
+            },
+            "img": "guides/img/chatgpt-capcut/01-install-prompt.jpg",
+            "alt": "หน้า CapCut in ChatGPT ที่มีข้อความติดตั้งและปุ่ม Copy",
+            "cap": "ก๊อปจากหน้าเว็บ CapCut ก็ได้ ข้อความเดียวกัน",
+            "w": 360
+          }
+        ],
+        [
+          "แนบคลิปของเรา",
+          "กด + แล้วเลือก Files and folders เลือกคลิปที่อยากทำโมชั่น รอจนไฟล์ขึ้นในช่องแชต",
+          {
+            "img": "guides/img/chatgpt-capcut/02-attach-menu.jpg",
+            "alt": "เมนู + ใน ChatGPT เลือก Files and folders",
+            "img2": "guides/img/chatgpt-capcut/03-attached.jpg",
+            "alt2": "ไฟล์วิดีโอแนบอยู่ในช่องแชตแล้ว",
+            "cap2": "แนบเสร็จจะเห็นไฟล์อยู่เหนือช่องพิมพ์"
+          }
+        ],
+        [
+          "ให้ช่วยคิดไอเดีย",
+          "ส่งพรอมต์นี้พร้อมคลิป ChatGPT จะดูคลิปแล้วเสนอไอเดียโมชั่นให้แต่ละซีน",
+          {
+            "prompt": {
+              "title": "พรอมต์คิดไอเดีย",
+              "text": "จากวิดีโอที่แนบ ช่วยคิดไอเดีย 3D Animation และ Motion Graphics ในสไตล์ของฉัน ให้แต่ละซีนมีลูกเล่นที่สร้างสรรค์และสัมพันธ์กับบทพูด"
+            }
+          }
+        ],
+        [
+          "ให้เขียนพรอมต์สำหรับ CapCut",
+          "เลือกไอเดียที่ชอบแล้วส่งพรอมต์นี้ พอได้คำตอบให้กดปุ่มก๊อปมุมขวาบนของกล่อง",
+          {
+            "prompt": {
+              "title": "พรอมต์สั่งเขียน Prompt",
+              "text": "สร้าง Motion สไตล์ Realistic 3D Animation จากภาพและวิดีโอที่แนบ เลียนแบบสีหน้า ท่าทาง และจังหวะการพูดให้สมจริง พร้อมเลือกโมเดลและเขียน Prompt สำหรับ CapCut"
+            },
+            "img": "guides/img/chatgpt-capcut/04-copy-prompt.jpg",
+            "alt": "พรอมต์ Image to Video ที่ ChatGPT เขียนให้ พร้อมปุ่ม Copy code"
+          }
+        ],
+        [
+          "สร้างโมชั่นด้วย $motion video",
+          "เปิดแชตใหม่ แนบคลิป พิมพ์ $motion video เว้นวรรค แล้ววางพรอมต์ที่ก๊อปมา กดส่ง",
+          {
+            "code": "$motion video ",
+            "img": "guides/img/chatgpt-capcut/05-motion-video.jpg",
+            "alt": "ช่องแชตที่พิมพ์ $motion video ตามด้วยพรอมต์",
+            "cap": "พรอมต์ของฉันอยู่ด้านล่าง เอาไปเป็นตัวอย่างได้"
+          }
+        ],
+        [
+          "แก้ต่อบนไทม์ไลน์ CapCut ใน ChatGPT",
+          "พิมพ์ @ แล้วเลือก CapCut ตามด้วยข้อความนี้ จะได้ไทม์ไลน์ที่ขยับ ตัด และแก้ซับเองได้ หรือจะสั่งแก้ในแชตก็ได้",
+          {
+            "prompt": {
+              "title": "พรอมต์เปิดไทม์ไลน์",
+              "text": "@CapCut makeวิดีโอนี้เป็น Time Frame ที่สามารถแก้ไขบน ChatGPT ให้หน่อย"
+            },
+            "img": "guides/img/chatgpt-capcut/06-timeline.jpg",
+            "alt": "ไทม์ไลน์ CapCut เปิดอยู่ใน ChatGPT มีแชตด้านซ้าย"
+          }
+        ],
+        [
+          "เซฟสไตล์ไว้เป็น Skill",
+          "ชอบสไตล์ไหนก็ให้เก็บไว้ ครั้งหน้าเรียกใช้ซ้ำได้ ไม่ต้องอธิบายใหม่",
+          {
+            "prompt": {
+              "title": "พรอมต์เซฟสไตล์",
+              "text": "@CapCut save this style as a skill for my next videos."
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "type": "prompts",
+      "label": "copy-paste",
+      "heading": "ตัวอย่างพรอมต์ที่ ChatGPT เขียนให้ฉัน",
+      "intro": "เอาไปแก้เป็นของตัวเองก่อนใช้: ลักษณะหน้า ผม เสื้อผ้า บทพูด และความยาวประโยค ฉันตัดส่วนท่าทางรายวินาทีออก เพราะใช้ได้กับคลิปของฉันเท่านั้น",
+      "items": [
+        [
+          "$motion video",
+          "$motion video Animate the uploaded character with highly realistic cinematic anime acting and subtle human facial expressions.\n\nPreserve her exact facial identity, black hair bun, loose face-framing hair strands, denim shirt, accessories and original room lighting.\n\nShe is a Thai female content creator explaining an important insight directly to her audience.\n\nHer expression is thoughtful, confident, genuine and slightly reassuring.\n\nEXACT THAI DIALOGUE:\n\n\"จริง ๆ แล้วมันอาจจะไม่ได้เกี่ยวกับโมชั่นที่สร้างนะคะ\"\n\nSpeak naturally in conversational Thai.\nComplete the entire sentence within 2.30 seconds.\nBegin speaking immediately.\n\nSlightly emphasize \"ไม่ได้เกี่ยว\" and gently soften the ending \"นะคะ\".\n\nHIGH PRIORITY — REALISTIC FACIAL ANIMATION:\n\nPrecise Thai phoneme-based lip synchronization.\nNatural transitions between connected syllables.\nAccurate lip closure for Thai consonants.\nSoft lip compression and relaxation.\nSubtle jaw rotation and cheek movement.\nNatural asymmetrical mouth articulation.\nRealistic lower lip movement.\nControlled mouth opening for different vowels.\nMinimal teeth exposure.\n\nHer mouth should behave like a real person speaking naturally at conversational speed.\n\nAvoid giving every syllable the same mouth-opening intensity.\n\nMaintain subtle emotional expression through the eyes, eyebrows and corners of the lips.\n\nBODY LANGUAGE:\n\nNatural finger articulation.\nRealistic wrist rotation.\nRelaxed shoulder position.\nSubtle breathing.\nGentle secondary hair movement.\nNo unnecessary body movements.\n\nCAMERA:\n\nStatic chest-up close-up.\nVertical 9:16 composition.\nSoft natural indoor lighting.\nSingle continuous shot.\n\nSTRICTLY AVOID:\n\nExaggerated anime facial expressions.\nOversized mouth openings.\nMechanical lip movements.\nConstantly visible teeth.\nRubbery facial deformation.\nForced smiling.\nExcessive blinking.\nRepeated head nodding.\nHand waving.\nAdditional hand gestures.\nExtra fingers.\nFacial identity changes.\nCamera zoom or movement.\nAdditional dialogue, subtitles and music.\n\nIf additional duration is required, remain silent with subtle natural breathing."
+        ]
+      ]
+    },
+    {
+      "type": "prompts",
+      "label": "10 styles",
+      "heading": "สไตล์ให้เลือกลอง",
+      "intro": "ก๊อปสไตล์ที่ชอบไปแทนคำว่า Realistic 3D Animation ในพรอมต์ขั้นที่ 4",
+      "items": [
+        [
+          "Soft 3D",
+          "soft 3D animated-film avatar (smooth rounded shading, soft subsurface skin, clean matte materials)"
+        ],
+        [
+          "Flat cartoon",
+          "flat 2D cartoon avatar (flat solid color fills, clean bold dark outlines, simple cel shading, no gradients)"
+        ],
+        [
+          "16-bit pixel",
+          "16-bit pixel art avatar (SNES-era sprite style, clearly visible square pixels, limited 64-color palette, dithered shading, crisp pixel edges)"
+        ],
+        [
+          "90s low poly",
+          "1990s low-poly 3D avatar (faceted flat-shaded polygons, visible triangular facets, low-res textures, early PlayStation CG character look)"
+        ],
+        [
+          "Line art",
+          "clean line-art avatar (white continuous contour lines on a solid black figure, no fill or shading, single-weight vector line drawing)"
+        ],
+        [
+          "Halftone print",
+          "halftone-print avatar (bold flat colors built from visible round halftone dots of varying size, slightly misregistered print look, clean dark outlines, pop-art print feel)"
+        ],
+        [
+          "Ink silhouette",
+          "ink silhouette avatar (solid matte black ink silhouette with only tiny highlight details for the eyes, collar and bracelet, crisp clean edges, graphic poster look)"
+        ],
+        [
+          "Vintage comic",
+          "vintage 1960s comic-book avatar (bold black ink linework, Ben-Day halftone dots, slightly off-register CMYK print colors, aged paper texture)"
+        ],
+        [
+          "8-bit sprite",
+          "8-bit NES sprite avatar (very large chunky square pixels, strict 16-color palette, flat color blocks with no dithering, hard pixel edges, retro video game character)"
+        ],
+        [
+          "Paper cutout",
+          "paper cutout collage avatar (layered cut craft paper, visible paper fiber texture, uneven cut edges, soft shadows between layers)"
+        ]
+      ]
+    },
+    {
+      "type": "tips",
+      "label": "tip",
+      "heading": "เคล็ดลับ",
+      "items": [
+        "ปลั๊กอินในร้านปลั๊กอินของ ChatGPT เปิดเฉพาะสหรัฐฯ (เช็กจากหน้า CapCut 18 ธ.ค. 2026) ที่อื่นให้ติดตั้งด้วยข้อความในขั้นที่ 1",
+        "ให้ประโยคในพรอมต์ตรงกับที่พูดในคลิปทุกคำ ปากจะได้ขยับตรงกับบท",
+        "ทำทีละประโยคสั้นๆ ตัวอย่างของฉันยาว 2.30 วินาที"
+      ]
+    }
+  ]
+}
