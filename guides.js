@@ -20,10 +20,10 @@ const TOOLS  = ["ChatGPT", "Gamma", "HeyGen", "Higgsfield", "Claude", "CapCut", 
 const GUIDES = [
   { // keyword CapCut
     slug: "chatgpt-capcut", title: "ChatGPT × CapCut: สร้างโมชั่น AI แล้วแก้ต่อบนไทม์ไลน์ได้เลย",
-    desc: "ติดตั้งปลั๊กอิน ให้ ChatGPT คิดไอเดีย เขียนพรอมต์ สร้างโมชั่น + 10 สไตล์ให้ก๊อป",
+    desc: "ติดตั้งปลั๊กอิน ให้ ChatGPT คิดไอเดีย เขียนพรอมต์ สร้างโมชั่น + 8 สไตล์ให้ก๊อป",
     topic: "AI video", tool: "Multi-tool", keyword: "CapCut", count: "7 ขั้น", isNew: true,
     titleEn: "ChatGPT × CapCut: make AI motion, then edit it on the timeline",
-    descEn: "Install the plugin, get ideas and a prompt from ChatGPT, create the motion + 10 styles to copy", countEn: "7 steps"
+    descEn: "Install the plugin, get ideas and a prompt from ChatGPT, create the motion + 8 styles to copy", countEn: "7 steps"
   },
   { // keyword SEEDAUDIO
     slug: "capcut-seed-audio", title: "Seed Audio 1.5: โคลนเสียงตัวเอง ทำเสียงจากพรอมต์ แปลได้ 30 ภาษา",

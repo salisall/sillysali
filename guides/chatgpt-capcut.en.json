@@ -128,9 +128,9 @@
     },
     {
       "type": "prompts",
-      "label": "10 styles",
+      "label": "8 styles",
       "heading": "Styles to try",
-      "intro": "Copy a style you like and use it in place of Realistic 3D Animation in the step 4 prompt. The pictures are frames from clips I actually generated (no pictures yet for Line art and Ink silhouette)",
+      "intro": "Copy a style you like and use it in place of Realistic 3D Animation in the step 4 prompt. The pictures are frames from clips I actually generated",
       "items": [
         [
           "Soft 3D",
@@ -171,14 +171,6 @@
           "Paper cutout",
           "paper cutout collage avatar (layered cut craft paper, visible paper fiber texture, uneven cut edges, soft shadows between layers)",
           "guides/img/chatgpt-capcut/style-paper-cutout.jpg"
-        ],
-        [
-          "Line art",
-          "clean line-art avatar (white continuous contour lines on a solid black figure, no fill or shading, single-weight vector line drawing)"
-        ],
-        [
-          "Ink silhouette",
-          "ink silhouette avatar (solid matte black ink silhouette with only tiny highlight details for the eyes, collar and bracelet, crisp clean edges, graphic poster look)"
         ]
       ],
       "grid": true
