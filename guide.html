@@ -167,6 +167,11 @@
   .cta a{display:inline-block;font-weight:600;padding:12px 26px;border-radius:999px;background:var(--ink);color:var(--bg)}
   /* prompts */
   .prompts{display:grid;gap:16px}
+  .prompts.grid{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+  .prompts.grid .code{display:flex;flex-direction:column}
+  .prompts.grid .code img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-bottom:1.5px solid var(--ink);background:var(--bg)}
+  .prompts.grid .code pre{font-size:12.5px;line-height:1.6}
+  @media (max-width:520px){.prompts.grid{grid-template-columns:1fr 1fr;gap:10px}.prompts.grid .code header{flex-direction:column;align-items:flex-start;gap:6px;padding:8px 10px}.prompts.grid .code pre{padding:10px;font-size:11.5px}}
   .code{background:var(--code);color:var(--code-ink);border-radius:14px;overflow:hidden;border:1.5px solid var(--ink)}
   .code header{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 12px 9px 16px;border-bottom:1px solid rgba(255,255,255,.12);font-size:13.5px;font-weight:600}
   .copy{font-size:12px;font-weight:600;padding:5px 12px;border:1px solid rgba(255,255,255,.35);border-radius:8px;color:var(--code-ink);white-space:nowrap}
@@ -357,9 +362,10 @@
       box.append(v, opts, c); pick(0); sec.appendChild(box);
     },
     prompts(s, sec){
-      const box = el("div", "prompts");
-      s.items.forEach(([title, code]) => {
+      const box = el("div", s.grid ? "prompts grid" : "prompts");
+      s.items.forEach(([title, code, img]) => {
         const c = el("div", "code"); const h = el("header");
+        if (img){ const im = el("img"); im.src = img; im.alt = title; im.loading = "lazy"; c.appendChild(im); }
         const b = el("button", "copy", t("Copy", "ก๊อป")); b.type = "button"; b.onclick = () => copy(code, t("Prompt copied", "ก๊อป prompt แล้ว"));
         h.append(el("span", "", title), b);
         c.append(h, el("pre", "", code)); box.appendChild(c);

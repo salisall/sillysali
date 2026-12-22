@@ -130,49 +130,58 @@
       "type": "prompts",
       "label": "10 styles",
       "heading": "Styles to try",
-      "intro": "Copy a style and put it in place of “Realistic 3D Animation” in the step 4 prompt",
+      "intro": "Copy a style you like and use it in place of Realistic 3D Animation in the step 4 prompt. The pictures are frames from clips I actually generated (no pictures yet for Line art and Ink silhouette)",
       "items": [
         [
           "Soft 3D",
-          "soft 3D animated-film avatar (smooth rounded shading, soft subsurface skin, clean matte materials)"
+          "soft 3D animated-film avatar (smooth rounded shading, soft subsurface skin, clean matte materials)",
+          "guides/img/chatgpt-capcut/style-soft-3d.jpg"
         ],
         [
           "Flat cartoon",
-          "flat 2D cartoon avatar (flat solid color fills, clean bold dark outlines, simple cel shading, no gradients)"
+          "flat 2D cartoon avatar (flat solid color fills, clean bold dark outlines, simple cel shading, no gradients)",
+          "guides/img/chatgpt-capcut/style-flat-cartoon.jpg"
         ],
         [
           "16-bit pixel",
-          "16-bit pixel art avatar (SNES-era sprite style, clearly visible square pixels, limited 64-color palette, dithered shading, crisp pixel edges)"
+          "16-bit pixel art avatar (SNES-era sprite style, clearly visible square pixels, limited 64-color palette, dithered shading, crisp pixel edges)",
+          "guides/img/chatgpt-capcut/style-16bit-pixel.jpg"
         ],
         [
           "90s low poly",
-          "1990s low-poly 3D avatar (faceted flat-shaded polygons, visible triangular facets, low-res textures, early PlayStation CG character look)"
+          "1990s low-poly 3D avatar (faceted flat-shaded polygons, visible triangular facets, low-res textures, early PlayStation CG character look)",
+          "guides/img/chatgpt-capcut/style-90s-low-poly.jpg"
+        ],
+        [
+          "Halftone print",
+          "halftone-print avatar (bold flat colors built from visible round halftone dots of varying size, slightly misregistered print look, clean dark outlines, pop-art print feel)",
+          "guides/img/chatgpt-capcut/style-halftone-print.jpg"
+        ],
+        [
+          "Vintage comic",
+          "vintage 1960s comic-book avatar (bold black ink linework, Ben-Day halftone dots, slightly off-register CMYK print colors, aged paper texture)",
+          "guides/img/chatgpt-capcut/style-vintage-comic.jpg"
+        ],
+        [
+          "8-bit sprite",
+          "8-bit NES sprite avatar (very large chunky square pixels, strict 16-color palette, flat color blocks with no dithering, hard pixel edges, retro video game character)",
+          "guides/img/chatgpt-capcut/style-8bit-sprite.jpg"
+        ],
+        [
+          "Paper cutout",
+          "paper cutout collage avatar (layered cut craft paper, visible paper fiber texture, uneven cut edges, soft shadows between layers)",
+          "guides/img/chatgpt-capcut/style-paper-cutout.jpg"
         ],
         [
           "Line art",
           "clean line-art avatar (white continuous contour lines on a solid black figure, no fill or shading, single-weight vector line drawing)"
         ],
         [
-          "Halftone print",
-          "halftone-print avatar (bold flat colors built from visible round halftone dots of varying size, slightly misregistered print look, clean dark outlines, pop-art print feel)"
-        ],
-        [
           "Ink silhouette",
           "ink silhouette avatar (solid matte black ink silhouette with only tiny highlight details for the eyes, collar and bracelet, crisp clean edges, graphic poster look)"
-        ],
-        [
-          "Vintage comic",
-          "vintage 1960s comic-book avatar (bold black ink linework, Ben-Day halftone dots, slightly off-register CMYK print colors, aged paper texture)"
-        ],
-        [
-          "8-bit sprite",
-          "8-bit NES sprite avatar (very large chunky square pixels, strict 16-color palette, flat color blocks with no dithering, hard pixel edges, retro video game character)"
-        ],
-        [
-          "Paper cutout",
-          "paper cutout collage avatar (layered cut craft paper, visible paper fiber texture, uneven cut edges, soft shadows between layers)"
         ]
-      ]
+      ],
+      "grid": true
     },
     {
       "type": "tips",
