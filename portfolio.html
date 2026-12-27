@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio — Sali</title>
+<meta name="description" content="@silly._.sali — AI tools and productivity, explained simply for Thai-speaking professionals. Channel stats, sample Reels and audience.">
+<meta property="og:title" content="Portfolio ✦ — @silly._.sali">
+<meta property="og:description" content="Channel stats, sample Reels and audience for brand partners.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Nanum+Pen+Script&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f5f1e8; --paper:#fbf9f3; --ink:#1d1c1a; --muted:#6c675e; --line:#e2dccf;
+    --accent:#2f4bd6; --accent-soft:#e3e8ff; --butter:#f6e7a8; --sage:#cfdcc4; --pink:#f3cfc4;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#141413; --paper:#1c1b19; --ink:#efebe3; --muted:#a19b90; --line:#2e2c28;
+      --accent:#8ea2ff; --accent-soft:#232a4a; --butter:#5a5022; --sage:#36432f; --pink:#4d3530;
+    }
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--bg);color:var(--ink);
+    font:400 16px/1.65 Inter,"IBM Plex Sans Thai",system-ui,sans-serif;-webkit-font-smoothing:antialiased;
+    background-image:radial-gradient(rgba(0,0,0,.035) 1px,transparent 1px);background-size:4px 4px;
+  }
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;cursor:pointer}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+  .narrow{max-width:760px;margin:0 auto}
+  .hand{font-family:"Nanum Pen Script",cursive}
+  .mono{font-family:"IBM Plex Mono",monospace}
+
+  /* top bar (same as home) */
+  .topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px dashed var(--line)}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:16px}
+  .logo{font-family:"Instrument Serif",serif;font-size:26px;letter-spacing:-.01em}
+  .logo b{color:var(--accent);font-weight:400}
+  .tags{display:flex;gap:8px;list-style:none;flex-wrap:wrap}
+  .tags a{display:inline-block;font-size:13px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--muted);transition:.2s}
+  .tags a:hover{color:var(--ink);border-color:var(--ink)}
+  .tags a.hot{background:var(--butter);border-color:var(--ink);color:var(--ink);font-weight:600}
+  .pill{font-size:14px;font-weight:600;padding:10px 20px;border-radius:999px;background:var(--ink);color:var(--bg);box-shadow:0 6px 16px -6px rgba(0,0,0,.35);white-space:nowrap}
+
+  /* header */
+  .head{text-align:center;padding:52px 0 32px}
+  .head .eyebrow{font-size:30px;color:var(--accent);display:inline-block;transform:rotate(-2deg)}
+  .head h1{font-family:"Press Start 2P","IBM Plex Sans Thai",monospace;font-weight:400;font-size:clamp(24px,5vw,40px);line-height:1.3;margin:12px 0 18px}
+  .head h1 span{background:var(--pink);padding:0 8px;box-shadow:4px 4px 0 var(--ink);border:3px solid var(--ink);display:inline-block}
+  .head p{color:var(--muted);font-size:17px;max-width:560px;margin:0 auto}
+
+  /* shared pixel bits */
+  .pxbox{position:relative;background:var(--paper);border:3px solid var(--ink);box-shadow:7px 7px 0 var(--ink)}
+  .tbar{display:flex;align-items:center;gap:10px;padding:9px 12px;background:var(--accent);color:#fff;border-bottom:3px solid var(--ink);font-family:"Press Start 2P","IBM Plex Sans Thai",monospace;font-size:10px}
+  .tbar .sq{width:12px;height:12px;background:#fff;border:2px solid var(--ink)}
+  .tbar .r{margin-left:auto}
+  .pxbtn{font-family:"Press Start 2P","IBM Plex Sans Thai",monospace;font-size:10px;line-height:1.4;padding:11px 14px;background:var(--ink);color:var(--bg);border:3px solid var(--ink);box-shadow:4px 4px 0 var(--accent);transition:transform .08s steps(2),box-shadow .08s steps(2);white-space:nowrap}
+  .pxbtn:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--accent)}
+  .pxbtn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--accent)}
+  .pxbtn:disabled{opacity:.4;cursor:not-allowed;transform:none}
+  .pxbtn.ghost{background:var(--paper);color:var(--ink);box-shadow:4px 4px 0 var(--ink)}
+  .inp{width:100%;font:inherit;font-size:15px;padding:10px 12px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);outline:none;font-family:"IBM Plex Sans Thai",Inter,sans-serif}
+  .inp:focus{border-color:var(--accent);background:var(--paper)}
+  textarea.inp{resize:vertical;min-height:92px;line-height:1.55}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{font-family:"IBM Plex Mono",monospace;font-size:13px;padding:5px 10px;background:var(--paper);border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink);transition:transform .08s steps(2)}
+  .chip b{color:var(--accent);font-weight:500}
+  .chip[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+  .chip[aria-pressed="true"] b{color:var(--butter)}
+  .ava{flex:none;width:34px;height:34px;background:var(--bg);border:2px solid var(--ink);padding:2px}
+  .ava svg{width:100%;height:100%;display:block}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+
+
+  footer{padding:32px 0 48px;font-size:13px;color:var(--muted);display:flex;justify-content:space-between;border-top:1px dashed var(--line)}
+  @media (max-width:900px){ .tags li:not(.keep){display:none} }
+  .tags a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .head h1 span{background:var(--sage)}
+  .th{font-family:"IBM Plex Sans Thai",Inter,sans-serif}
+
+  .intro{max-width:860px;margin:0 auto 56px;padding:20px 22px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
+  .intro .me{width:74px;height:74px;object-fit:cover;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
+  .intro b{font-size:18px}
+  .intro p{font-size:15px;color:var(--muted);margin-top:4px}
+
+  .sec{margin:0 auto 64px;max-width:1000px}
+  .cat{display:flex;align-items:center;gap:12px;margin:0 0 18px}
+  .cat .n{font-family:"Press Start 2P",monospace;font-size:11px;background:var(--ink);color:var(--bg);padding:6px 8px}
+  .cat h2{font-family:"Press Start 2P","IBM Plex Sans Thai",monospace;font-weight:400;font-size:13px;line-height:1.5}
+  .cat i{flex:1;height:3px;background:repeating-linear-gradient(90deg,var(--ink) 0 6px,transparent 6px 10px)}
+  .src{font-size:12px;color:var(--muted);margin-top:16px;line-height:1.6}
+
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .stat{background:var(--paper);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:14px 16px}
+  .stat .ic{font-size:18px}
+  .stat b{display:block;font-family:Inter,sans-serif;font-size:30px;font-weight:600;letter-spacing:-.02em;line-height:1.2;margin-top:4px}
+  .stat span{font-size:13.5px;color:var(--muted);line-height:1.45;display:block}
+  .stat.hi{background:var(--butter)}
+
+  .lead{font-style:italic;font-weight:600;margin-bottom:18px}
+  .clips{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+  .clip{display:flex;flex-direction:column;gap:10px}
+  .vbox{position:relative;aspect-ratio:9/16;background:var(--ink);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);overflow:hidden}
+  .vbox video{width:100%;height:100%;object-fit:cover;display:block;background:#000}
+  .vbox .ph{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:var(--paper);color:var(--muted);text-align:center;padding:10px}
+  .vbox .ph i{font-style:normal;width:44px;height:44px;display:grid;place-items:center;border:3px solid var(--ink);background:var(--butter);color:var(--ink);font-size:16px}
+  .vbox .ph span{font-family:"Press Start 2P",monospace;font-size:8px;line-height:1.6}
+  .vbox.empty video{display:none}
+  .vbox.empty .ph{display:flex}
+  .clip h3{font-size:14.5px;font-weight:600;line-height:1.4}
+  .clip small{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted)}
+
+  .aud-lead{font-size:16px;margin-bottom:18px}
+  .aud{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .tbl{background:var(--paper);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+  .tbl .tbar{font-size:9px}
+  .tbl ul{list-style:none;padding:12px 14px;display:flex;flex-direction:column;gap:10px}
+  .tbl li{display:grid;grid-template-columns:1fr auto;gap:4px 10px;font-size:14px}
+  .tbl li em{font-style:normal;font-family:"IBM Plex Mono",monospace}
+  .tbl li .bar{grid-column:1/-1;height:8px;border:2px solid var(--ink);background:var(--bg)}
+  .tbl li .bar s{display:block;height:100%;background:var(--accent);text-decoration:none}
+  .tbl .note{padding:0 14px 12px;font-size:12px;color:var(--muted)}
+
+  .contact{max-width:860px;margin:0 auto 70px;padding:20px 22px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+  .contact b{font-family:"Press Start 2P","IBM Plex Sans Thai",monospace;font-weight:400;font-size:12px;line-height:1.5}
+  .contact p{color:var(--muted);font-size:14.5px;margin-top:6px}
+  .contact .btns{display:flex;gap:10px;flex-wrap:wrap}
+
+  html[lang="th"] .cat h2{font-family:"IBM Plex Sans Thai",sans-serif;font-weight:600;font-size:19px}
+  html[lang="th"] .tbl .tbar span:last-child{font-family:"IBM Plex Sans Thai",sans-serif;font-size:14px;font-weight:600}
+  html[lang="th"] .contact b{font-family:"IBM Plex Sans Thai",sans-serif;font-weight:600;font-size:18px}
+  @media (max-width:900px){ .stats{grid-template-columns:repeat(2,1fr)} .clips{grid-template-columns:repeat(3,1fr)} .aud{grid-template-columns:1fr} }
+  @media (max-width:560px){ .clips{grid-template-columns:repeat(2,1fr)} .stat b{font-size:24px} .intro{grid-template-columns:1fr;text-align:center} .intro .me{margin:0 auto} }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="index.html">sali<b>.</b></a>
+      <ul class="tags">
+        <li class="keep"><a class="hot" href="guides.html" data-th="ไกด์ฟรี ✦">Free guides ✦</a></li>
+        <li><a href="club.html" data-th="คอมมูนิตี้">AI Club</a></li>
+        <li><a href="course.html" data-th="คอร์ส">Course</a></li>
+        <li class="keep"><a class="on" aria-current="page" href="portfolio.html" data-th="พอร์ตโฟลิโอ">Portfolio</a></li>
+        <li><a href="https://instagram.com/silly._.sali" target="_blank" rel="noopener" data-th="คอนเทนต์">Content</a></li>
+      </ul>
+      <a class="pill" href="index.html#contact" data-th="ทักทาย ↗">Say hi ↗</a>
+    </nav>
+  </div>
+</div>
+
+<div class="wrap">
+  <header class="head">
+    <span class="eyebrow hand" data-th="สำหรับแบรนด์ ✦">for brands ✦</span>
+    <h1><span>#PORTFOLIO</span></h1>
+    <p class="th" data-th="ตัวเลขช่อง ตัวอย่างคลิป และกลุ่มผู้ชมของ @silly._.sali">Channel stats, sample Reels and audience for @silly._.sali.</p>
+  </header>
+
+  <section class="intro pxbox th">
+    <img class="me" src="sali.jpg" alt="Sali" width="74" height="74">
+    <div>
+      <b>@silly._.sali</b>
+      <p data-th="สอนใช้เครื่องมือ AI และเพิ่มประสิทธิภาพการทำงาน แบบเข้าใจง่าย สำหรับคนทำงานที่พูดไทย">AI tools and productivity, explained simply for Thai-speaking professionals.</p>
+      <p data-th="Instagram Reels · สอน AI · รีวิวเครื่องมือ · คอนเทนต์ภาษาไทย — Sali · เมลเบิร์น ออสเตรเลีย">Instagram Reels · AI tutorials · Tool reviews · Thai-language content — Sali · Melbourne, Australia</p>
+    </div>
+  </section>
+
+  <section class="sec th" id="snapshot">
+    <div class="cat"><span class="n">1</span><h2 data-th="ภาพรวมช่อง">Channel snapshot</h2><i></i></div>
+    <div class="stats">
+      <div class="stat hi"><span class="ic">👥</span><b>19.4K</b><span data-th="ผู้ติดตาม Instagram">Instagram followers</span></div>
+      <div class="stat"><span class="ic">📈</span><b>+2.9K</b><span data-th="ผู้ติดตามใหม่ใน 30 วัน">New followers in 30 days</span></div>
+      <div class="stat"><span class="ic">👀</span><b>403K</b><span data-th="ยอดวิวใน 30 วันล่าสุด">Views in the last 30 days</span></div>
+      <div class="stat"><span class="ic">🌍</span><b>91%</b><span data-th="ของยอดวิวมาจากคนที่ยังไม่ได้ติดตาม">of views come from non-followers</span></div>
+      <div class="stat"><span class="ic">🎯</span><b>73K</b><span data-th="ยอดวิวเฉลี่ยต่อคลิป AI">Average views per AI Reel</span></div>
+      <div class="stat"><span class="ic">💬</span><b>12.5%</b><span data-th="อัตราการมีส่วนร่วมต่อคลิป AI">Engagement rate per AI Reel</span></div>
+      <div class="stat"><span class="ic">🔖</span><b>3.2K</b><span data-th="ยอดเซฟเฉลี่ยต่อคลิป AI">Average saves per AI Reel</span></div>
+      <div class="stat hi"><span class="ic">🔥</span><b>5.9M</b><span data-th="ยอดวิวคลิปสูงสุด (213K เซฟ)">Views on the top Reel (213K saves)</span></div>
+    </div>
+    <p class="src" data-th="ตัวเลข 30 วัน: 27 พ.ย. – 26 ธ.ค. 2026 · ค่าเฉลี่ยต่อคลิป: คลิป AI 18 คลิป 28 ก.ย. – 26 ธ.ค. 2026 ไม่รวมคลิปไวรัล 5.9M วิว · การมีส่วนร่วม = การโต้ตอบ ÷ ยอดวิว · ที่มา: Instagram Insights ผ่าน Windsor.ai, 27 ธ.ค. 2026">30-day figures: 27 Nov – 26 Dec 2026 · Per-Reel averages: 18 AI Reels, 28 Sep – 26 Dec 2026, excluding the 5.9M-view viral Reel · Engagement = interactions ÷ views · Source: Instagram Insights via Windsor.ai, 27 Dec 2026</p>
+  </section>
+
+  <section class="sec th" id="reels">
+    <div class="cat"><span class="n">2</span><h2 data-th="ตัวอย่างผลงาน">Content portfolio</h2><i></i></div>
+    <p class="lead" data-th="กดดูคลิปด้านล่าง เพื่อดูไอเดียการเปิดคลิปและรูปแบบวิดีโอของช่อง">Check out the videos below for hook ideas and the video format of the channel.</p>
+    <!-- To add a clip: put the file in portfolio/ as clip1.mp4 … clip5.mp4 (optional cover: clip1.jpg …) -->
+    <div class="clips">
+      <div class="clip">
+        <div class="vbox"><video controls playsinline preload="metadata" src="portfolio/clip1.mp4"></video><div class="ph"><i>▶</i><span>COMING SOON</span></div></div>
+        <h3 data-th="โค้ดพรอมต์ภาพ ChatGPT">ChatGPT visual prompt codes</h3>
+        <small data-th="5.87M วิว · 213K เซฟ">5.87M views · 213K saves</small>
+      </div>
+      <div class="clip">
+        <div class="vbox"><video controls playsinline preload="metadata" src="portfolio/clip2.mp4"></video><div class="ph"><i>▶</i><span>COMING SOON</span></div></div>
+        <h3 data-th="พรอมต์ ChatGPT สำหรับงานออฟฟิศ">ChatGPT prompts for office work</h3>
+        <small data-th="510K วิว · 24.3K เซฟ">510K views · 24.3K saves</small>
+      </div>
+      <div class="clip">
+        <div class="vbox"><video controls playsinline preload="metadata" src="portfolio/clip3.mp4"></video><div class="ph"><i>▶</i><span>COMING SOON</span></div></div>
+        <h3 data-th="เปลี่ยนงาน Canva เป็นเว็บไซต์ด้วย Claude">Turn a Canva design into a website with Claude</h3>
+        <small data-th="208K วิว · 10.1K เซฟ">208K views · 10.1K saves</small>
+      </div>
+      <div class="clip">
+        <div class="vbox"><video controls playsinline preload="metadata" src="portfolio/clip4.mp4"></video><div class="ph"><i>▶</i><span>COMING SOON</span></div></div>
+        <h3 data-th="ทำสไลด์ด้วย AI กับ Gamma">AI slide decks with Gamma</h3>
+        <small data-th="103K วิว · 4.2K เซฟ">103K views · 4.2K saves</small>
+      </div>
+      <div class="clip">
+        <div class="vbox"><video controls playsinline preload="metadata" src="portfolio/clip5.mp4"></video><div class="ph"><i>▶</i><span>COMING SOON</span></div></div>
+        <h3 data-th="โฆษณา UGC ทำด้วย AI ไม่ต้องถ่ายเอง">UGC ad made with AI, no filming needed</h3>
+        <small data-th="103K วิว · 3.6K คอมเมนต์">103K views · 3.6K comments</small>
+      </div>
+    </div>
+    <p class="src" data-th="ชื่อคลิปแปลจากภาษาไทย">Titles translated from Thai.</p>
+  </section>
+
+  <section class="sec th" id="audience">
+    <div class="cat"><span class="n">3</span><h2 data-th="กลุ่มผู้ชม">Audience profile</h2><i></i></div>
+    <p class="aud-lead" data-th="คนวัยทำงาน ส่วนใหญ่อยู่ในไทย — ผู้ติดตามอายุ 25–44 ปี คิดเป็น 70% ของผู้ชม">Working-age professionals, mostly in Thailand — followers aged 25–44 make up 70% of the audience.</p>
+    <div class="aud">
+      <div class="tbl">
+        <div class="tbar"><span class="sq"></span><span data-th="ช่วงอายุ">TOP AGE GROUPS</span></div>
+        <ul>
+          <li>25–34<em>36.7%</em><span class="bar"><s style="width:36.7%"></s></span></li>
+          <li>35–44<em>32.9%</em><span class="bar"><s style="width:32.9%"></s></span></li>
+          <li>45–54<em>15.9%</em><span class="bar"><s style="width:15.9%"></s></span></li>
+          <li>18–24<em>9.7%</em><span class="bar"><s style="width:9.7%"></s></span></li>
+        </ul>
+      </div>
+      <div class="tbl">
+        <div class="tbar"><span class="sq"></span><span data-th="เพศ">GENDER</span></div>
+        <ul>
+          <li><span data-th="ผู้หญิง">Women</span><em>66.7%</em><span class="bar"><s style="width:66.7%"></s></span></li>
+          <li><span data-th="ผู้ชาย">Men</span><em>33.3%</em><span class="bar"><s style="width:33.3%"></s></span></li>
+        </ul>
+        <p class="note" data-th="จากผู้ติดตามที่ระบุเพศ">Based on followers who list a gender</p>
+      </div>
+      <div class="tbl">
+        <div class="tbar"><span class="sq"></span><span data-th="ประเทศ">TOP COUNTRIES</span></div>
+        <ul>
+          <li><span data-th="ไทย">Thailand</span><em>82.3%</em><span class="bar"><s style="width:82.3%"></s></span></li>
+          <li><span data-th="ลาว">Laos</span><em>5.5%</em><span class="bar"><s style="width:5.5%"></s></span></li>
+          <li><span data-th="อินเดีย">India</span><em>2.0%</em><span class="bar"><s style="width:2%"></s></span></li>
+        </ul>
+        <p class="note" data-th="เมืองอันดับ 1: กรุงเทพฯ (37%)">Top city: Bangkok (37%)</p>
+      </div>
+    </div>
+    <p class="src" data-th="สนใจเครื่องมือ AI การทำงานให้เร็วขึ้น และการพัฒนาทักษะ คอนเทนต์เป็นภาษาไทย ชื่อเครื่องมือบนจอเป็นภาษาอังกฤษ">Interested in AI tools, productivity and upskilling. Content is in Thai, with English on-screen tool names.</p>
+  </section>
+
+  <section class="contact pxbox th">
+    <div>
+      <b data-th="อยากทำงานด้วยกัน?">Work together?</b>
+      <p data-th="ทักมาทาง Instagram DM ได้เลย">Send a DM on Instagram.</p>
+    </div>
+    <div class="btns">
+      <a class="pxbtn" href="https://instagram.com/silly._.sali" target="_blank" rel="noopener">@silly._.sali ↗</a>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Sali</span>
+    <span data-th="ทำในเมลเบิร์น ✦">Made in Melbourne ✦</span>
+  </footer>
+</div>
+
+<script src="lang.js"></script>
+<script>
+  // show a "coming soon" box until the clip file is uploaded
+  document.querySelectorAll(".vbox video").forEach(function (v) {
+    var box = v.parentNode;
+    var poster = v.getAttribute("src").replace(/\.mp4$/, ".jpg");
+    var img = new Image(); img.onload = function () { v.poster = poster; }; img.src = poster;
+    // the error can fire before this script runs, so check now too
+    if (v.error || v.networkState === 3) box.classList.add("empty");
+    v.addEventListener("error", function () { box.classList.add("empty"); });
+    // pause the others when one plays
+    v.addEventListener("play", function () {
+      document.querySelectorAll(".vbox video").forEach(function (o) { if (o !== v) o.pause(); });
+    });
+  });
+</script>
+</body>
+</html>
