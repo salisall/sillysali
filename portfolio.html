@@ -114,6 +114,13 @@
   .clip h3{font-size:14.5px;font-weight:600;line-height:1.4}
   .clip small{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted)}
 
+  .sub{font-family:"Press Start 2P","IBM Plex Sans Thai",monospace;font-weight:400;font-size:11px;line-height:1.6;margin:0 0 14px;display:inline-block;background:var(--butter);border:2px solid var(--ink);padding:6px 10px}
+  html[lang="th"] .sub{font-family:"IBM Plex Sans Thai",sans-serif;font-weight:600;font-size:15px}
+  .clips + .sub,.src + .sub{margin-top:34px}
+  .clips.gen{display:flex;gap:16px;align-items:flex-start}
+  .clips.gen .clip{flex:var(--g) 1 0;min-width:0}
+  .clips.gen .vbox{aspect-ratio:var(--ar)}
+  @media (max-width:700px){ .clips.gen{flex-direction:column} .clips.gen .clip{width:100%} .clips.gen .clip.tall{width:62%;margin:0 auto} }
   .aud-lead{font-size:16px;margin-bottom:18px}
   .aud{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   .tbl{background:var(--paper);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
@@ -189,7 +196,8 @@
   <section class="sec th" id="reels">
     <div class="cat"><span class="n">2</span><h2 data-th="ตัวอย่างผลงาน">Content portfolio</h2><i></i></div>
     <p class="lead" data-th="กดดูคลิปด้านล่าง เพื่อดูไอเดียการเปิดคลิปและรูปแบบวิดีโอของช่อง">Check out the videos below for hook ideas and the video format of the channel.</p>
-    <!-- To add a clip: put the file in portfolio/ as clip1.mp4 … clip5.mp4 (optional cover: clip1.jpg …) -->
+    <!-- To add a clip: put the file in portfolio/ as clipN.mp4 (optional cover: clipN.jpg) -->
+    <h3 class="sub" data-th="สอนใช้ AI">AI tutorials</h3>
     <div class="clips">
       <div class="clip">
         <div class="vbox"><video controls playsinline preload="metadata" src="portfolio/clip1.mp4"></video><div class="ph"><i>▶</i><span>COMING SOON</span></div></div>
@@ -218,6 +226,21 @@
       </div>
     </div>
     <p class="src" data-th="ชื่อคลิปแปลจากภาษาไทย">Titles translated from Thai.</p>
+    <h3 class="sub" data-th="คอนเทนต์สร้างด้วย AI">AI generation content</h3>
+    <div class="clips gen">
+      <div class="clip tall" style="--ar:9/16;--g:0.5625">
+        <div class="vbox"><video controls playsinline preload="metadata" src="portfolio/clip6.mp4"></video><div class="ph"><i>▶</i><span>COMING SOON</span></div></div>
+        <h3 data-th="วิดีโอ AI ด้วย Seedance 2.5">AI video with Seedance 2.5</h3>
+      </div>
+      <div class="clip" style="--ar:4/3;--g:1.3333">
+        <div class="vbox"><video controls playsinline preload="metadata" src="portfolio/clip7.mp4"></video><div class="ph"><i>▶</i><span>COMING SOON</span></div></div>
+        <h3 data-th="หนังสั้นสไตล์ภาพยนตร์ทำด้วย AI">Cinematic AI short film</h3>
+      </div>
+      <div class="clip" style="--ar:4/3;--g:1.3333">
+        <div class="vbox"><video controls playsinline preload="metadata" src="portfolio/clip8.mp4"></video><div class="ph"><i>▶</i><span>COMING SOON</span></div></div>
+        <h3 data-th="โฆษณาสัตว์เลี้ยงทำด้วย AI">AI pet ad with a ragdoll cat</h3>
+      </div>
+    </div>
   </section>
 
   <section class="sec th" id="audience">
@@ -278,7 +301,8 @@
     var poster = v.getAttribute("src").replace(/\.mp4$/, ".jpg");
     var img = new Image(); img.onload = function () { v.poster = poster; }; img.src = poster;
     // the error can fire before this script runs, so check now too
-    if (v.error || v.networkState === 3) box.classList.add("empty");
+    if (v.error) box.classList.add("empty");
+    v.addEventListener("loadeddata", function () { box.classList.remove("empty"); });
     v.addEventListener("error", function () { box.classList.add("empty"); });
     // pause the others when one plays
     v.addEventListener("play", function () {
