@@ -159,7 +159,7 @@
       <a class="logo" href="#">sali<b>.</b></a>
       <ul class="tags">
         <li class="keep"><a class="hot" href="guides.html" data-th="ไกด์ฟรี ✦">Free guides ✦</a></li>
-        <li><a href="club.html" data-th="คอมมูนิตี้">AI Club</a></li>
+        <li><a href="ai-club.html" data-th="คอมมูนิตี้">AI Club</a></li>
         <li><a href="#about" data-th="เกี่ยวกับฉัน">About</a></li>
         <li><a href="course.html" data-th="คอร์ส">Course</a></li>
         <li><a href="portfolio.html" data-th="พอร์ตโฟลิโอ">Portfolio</a></li>
@@ -175,7 +175,7 @@
     <h1 class="sr-only" data-th="สาลี่: ไกด์ AI ฟรี เครื่องมือ และคลับ AI เล็ก ๆ">Sali: free AI guides, tools and a small AI club</h1>
 
     <div class="walk-head" aria-live="polite">
-      <p class="walk-count mono" id="walk-count">01 / 08</p>
+      <p class="walk-count mono" id="walk-count">01 / 04</p>
       <p class="walk-title" id="walk-title">Free guides</p>
     </div>
 
@@ -198,48 +198,20 @@
 
       <li class="walk-pill mono" data-at="1.5" data-th="หมวดคลับ">Club</li>
       <li class="walk-item" data-series="Club" data-series-th="หมวดคลับ">
-        <a class="walk-card" href="club.html" id="walk-club">
-          <img src="img/walk/club.jpg" alt="" width="720" height="450" loading="lazy">
+        <a class="walk-card" href="ai-club.html" id="walk-club">
+          <img src="img/walk/ai-club.jpg" alt="" width="720" height="450" loading="lazy">
           <span class="walk-go" data-th="เปิดดู ↗">Open ↗</span>
         </a>
         <span class="walk-name" data-th="AI คลับ">AI Club</span>
       </li>
-      <li class="walk-item" data-series="Club" data-series-th="หมวดคลับ">
-        <a class="walk-card" href="ask.html">
-          <img src="img/walk/ask.jpg" alt="" width="720" height="450" loading="lazy">
-          <span class="walk-go" data-th="เปิดดู ↗">Open ↗</span>
-        </a>
-        <span class="walk-name" data-th="บอร์ดถามตอบ">Ask board</span>
-      </li>
-      <li class="walk-item" data-series="Club" data-series-th="หมวดคลับ">
-        <a class="walk-card" href="showcase.html">
-          <img src="img/walk/showcase.jpg" alt="" width="720" height="450" loading="lazy">
-          <span class="walk-go" data-th="เปิดดู ↗">Open ↗</span>
-        </a>
-        <span class="walk-name" data-th="โชว์ผลงาน">Showcase</span>
-      </li>
 
-      <li class="walk-pill mono" data-at="4.5" data-th="หมวดคลังเครื่องมือ">Library</li>
-      <li class="walk-item" data-series="Library" data-series-th="หมวดคลังเครื่องมือ">
-        <a class="walk-card" href="tools.html">
-          <img src="img/walk/tools.jpg" alt="" width="720" height="450" loading="lazy">
+      <li class="walk-pill mono" data-at="2.5" data-th="หมวดผลงาน">Work</li>
+      <li class="walk-item" data-series="Work" data-series-th="หมวดผลงาน">
+        <a class="walk-card" href="portfolio.html">
+          <img src="img/walk/portfolio.jpg" alt="" width="720" height="450" loading="lazy">
           <span class="walk-go" data-th="เปิดดู ↗">Open ↗</span>
         </a>
-        <span class="walk-name" data-th="เครื่องมือ AI">Tools</span>
-      </li>
-      <li class="walk-item" data-series="Library" data-series-th="หมวดคลังเครื่องมือ">
-        <a class="walk-card" href="skills.html">
-          <img src="img/walk/skills.jpg" alt="" width="720" height="450" loading="lazy">
-          <span class="walk-go" data-th="เปิดดู ↗">Open ↗</span>
-        </a>
-        <span class="walk-name" data-th="สกิล">Skills</span>
-      </li>
-      <li class="walk-item" data-series="Library" data-series-th="หมวดคลังเครื่องมือ">
-        <a class="walk-card" href="plugins.html">
-          <img src="img/walk/plugins.jpg" alt="" width="720" height="450" loading="lazy">
-          <span class="walk-go" data-th="เปิดดู ↗">Open ↗</span>
-        </a>
-        <span class="walk-name" data-th="ปลั๊กอิน">Plugins</span>
+        <span class="walk-name" data-th="พอร์ตโฟลิโอ">Portfolio</span>
       </li>
     </ol>
 
@@ -249,7 +221,7 @@
 
     <div class="walk-ground" aria-hidden="true"><div class="walk-ticks" id="walk-ticks"></div></div>
 
-    <p class="walk-total mono" data-th="8 กล่อง 3 หมวด">8 boxes in 3 groups</p>
+    <p class="walk-total mono" data-th="4 กล่อง 3 หมวด">4 boxes in 3 groups</p>
     <p class="walk-hint mono" data-th="เลื่อนหรือลากเพื่อเดิน<br>กดกล่องเพื่อเปิดดู">Scroll or drag to walk.<br>Click a box to open it.</p>
   </div>
 </section>
@@ -348,7 +320,7 @@
   const still = matchMedia("(prefers-reduced-motion: reduce)");
   const pad = n => String(n).padStart(2, "0");
 
-  // AI Club box: the invite link once the club opens (CLUB_URL), else the waitlist
+  // AI Club box: the invite link once the club opens (CLUB_URL), else the AI Club page
   const CLUB_URL = "";
   if (CLUB_URL){ const c = document.getElementById("walk-club"); c.href = CLUB_URL; c.target = "_blank"; c.rel = "noopener"; }
 

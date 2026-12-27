@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Club — Sali</title>
+<meta name="description" content="Everything in the AI Club: the waitlist, the ask board, member showcase, and a library of AI tools, skills and plugins.">
+<meta property="og:title" content="AI Club ✦ — Sali">
+<meta property="og:description" content="The waitlist, ask board, showcase, and a library of AI tools, skills and plugins.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Nanum+Pen+Script&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f5f1e8; --paper:#fbf9f3; --ink:#1d1c1a; --muted:#6c675e; --line:#e2dccf;
+    --accent:#2f4bd6; --accent-soft:#e3e8ff; --butter:#f6e7a8; --sage:#cfdcc4; --pink:#f3cfc4;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#141413; --paper:#1c1b19; --ink:#efebe3; --muted:#a19b90; --line:#2e2c28;
+      --accent:#8ea2ff; --accent-soft:#232a4a; --butter:#5a5022; --sage:#36432f; --pink:#4d3530;
+    }
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--bg);color:var(--ink);
+    font:400 16px/1.65 Inter,"IBM Plex Sans Thai",system-ui,sans-serif;-webkit-font-smoothing:antialiased;
+    background-image:radial-gradient(rgba(0,0,0,.035) 1px,transparent 1px);background-size:4px 4px;
+  }
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;cursor:pointer}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+  .narrow{max-width:760px;margin:0 auto}
+  .hand{font-family:"Nanum Pen Script",cursive}
+  .mono{font-family:"IBM Plex Mono",monospace}
+
+  /* top bar (same as home) */
+  .topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px dashed var(--line)}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:16px}
+  .logo{font-family:"Instrument Serif",serif;font-size:26px;letter-spacing:-.01em}
+  .logo b{color:var(--accent);font-weight:400}
+  .tags{display:flex;gap:8px;list-style:none;flex-wrap:wrap}
+  .tags a{display:inline-block;font-size:13px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--muted);transition:.2s}
+  .tags a:hover{color:var(--ink);border-color:var(--ink)}
+  .tags a.hot{background:var(--butter);border-color:var(--ink);color:var(--ink);font-weight:600}
+  .pill{font-size:14px;font-weight:600;padding:10px 20px;border-radius:999px;background:var(--ink);color:var(--bg);box-shadow:0 6px 16px -6px rgba(0,0,0,.35);white-space:nowrap}
+
+  /* header */
+  .head{text-align:center;padding:52px 0 32px}
+  .head .eyebrow{font-size:30px;color:var(--accent);display:inline-block;transform:rotate(-2deg)}
+  .head h1{font-family:"Press Start 2P","IBM Plex Sans Thai",monospace;font-weight:400;font-size:clamp(24px,5vw,40px);line-height:1.3;margin:12px 0 18px}
+  .head h1 span{background:var(--pink);padding:0 8px;box-shadow:4px 4px 0 var(--ink);border:3px solid var(--ink);display:inline-block}
+  .head p{color:var(--muted);font-size:17px;max-width:560px;margin:0 auto}
+
+  /* shared pixel bits */
+  .pxbox{position:relative;background:var(--paper);border:3px solid var(--ink);box-shadow:7px 7px 0 var(--ink)}
+  .tbar{display:flex;align-items:center;gap:10px;padding:9px 12px;background:var(--accent);color:#fff;border-bottom:3px solid var(--ink);font-family:"Press Start 2P","IBM Plex Sans Thai",monospace;font-size:10px}
+  .tbar .sq{width:12px;height:12px;background:#fff;border:2px solid var(--ink)}
+  .tbar .r{margin-left:auto}
+  .pxbtn{font-family:"Press Start 2P","IBM Plex Sans Thai",monospace;font-size:10px;line-height:1.4;padding:11px 14px;background:var(--ink);color:var(--bg);border:3px solid var(--ink);box-shadow:4px 4px 0 var(--accent);transition:transform .08s steps(2),box-shadow .08s steps(2);white-space:nowrap}
+  .pxbtn:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--accent)}
+  .pxbtn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--accent)}
+  .pxbtn:disabled{opacity:.4;cursor:not-allowed;transform:none}
+  .pxbtn.ghost{background:var(--paper);color:var(--ink);box-shadow:4px 4px 0 var(--ink)}
+  .inp{width:100%;font:inherit;font-size:15px;padding:10px 12px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);outline:none;font-family:"IBM Plex Sans Thai",Inter,sans-serif}
+  .inp:focus{border-color:var(--accent);background:var(--paper)}
+  textarea.inp{resize:vertical;min-height:92px;line-height:1.55}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{font-family:"IBM Plex Mono",monospace;font-size:13px;padding:5px 10px;background:var(--paper);border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink);transition:transform .08s steps(2)}
+  .chip b{color:var(--accent);font-weight:500}
+  .chip[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+  .chip[aria-pressed="true"] b{color:var(--butter)}
+  .ava{flex:none;width:34px;height:34px;background:var(--bg);border:2px solid var(--ink);padding:2px}
+  .ava svg{width:100%;height:100%;display:block}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+
+
+  footer{padding:32px 0 48px;font-size:13px;color:var(--muted);display:flex;justify-content:space-between;border-top:1px dashed var(--line)}
+  @media (max-width:900px){ .tags li:not(.keep){display:none} }
+  .tags a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .head h1 span{background:var(--butter)}
+  .th{font-family:"IBM Plex Sans Thai",Inter,sans-serif}
+  .sec{margin:0 auto 56px;max-width:1000px}
+  .cat{display:flex;align-items:center;gap:12px;margin:0 0 18px}
+  .cat h2{font-family:"Press Start 2P","IBM Plex Sans Thai",monospace;font-weight:400;font-size:13px;line-height:1.5}
+  .cat i{flex:1;height:3px;background:repeating-linear-gradient(90deg,var(--ink) 0 6px,transparent 6px 10px)}
+  html[lang="th"] .cat h2{font-family:"IBM Plex Sans Thai",sans-serif;font-weight:600;font-size:19px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .box{display:flex;flex-direction:column;background:var(--paper);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);transition:transform .08s steps(2),box-shadow .08s steps(2)}
+  .box:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+  .box:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+  .box img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-bottom:3px solid var(--ink)}
+  .box .in{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .box h3{font-size:18px;font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:10px}
+  .box h3 span{font-family:"Press Start 2P",monospace;font-size:8.5px;font-weight:400;padding:6px 8px;background:var(--butter);border:2px solid var(--ink)}
+  .box p{font-size:14.5px;color:var(--muted);line-height:1.6}
+  @media (max-width:900px){ .grid{grid-template-columns:1fr 1fr} }
+  @media (max-width:560px){ .grid{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="index.html">sali<b>.</b></a>
+      <ul class="tags">
+        <li class="keep"><a class="hot" href="guides.html" data-th="ไกด์ฟรี ✦">Free guides ✦</a></li>
+        <li><a class="on" aria-current="page" href="ai-club.html" data-th="คอมมูนิตี้">AI Club</a></li>
+        <li><a href="course.html" data-th="คอร์ส">Course</a></li>
+        <li><a href="portfolio.html" data-th="พอร์ตโฟลิโอ">Portfolio</a></li>
+        <li><a href="https://instagram.com/silly._.sali" target="_blank" rel="noopener" data-th="คอนเทนต์">Content</a></li>
+      </ul>
+      <a class="pill" href="index.html#contact" data-th="ทักทาย ↗">Say hi ↗</a>
+    </nav>
+  </div>
+</div>
+
+<div class="wrap th">
+  <header class="head">
+    <span class="eyebrow hand" data-th="ทุกอย่างในคลับ ✦">all in one place ✦</span>
+    <h1><span>AI CLUB</span></h1>
+    <p data-th="ลงชื่อรอเข้าคลับ ถามคำถาม ดูผลงานเพื่อน ๆ และคลังเครื่องมือ สกิล ปลั๊กอิน AI">Join the waitlist, ask questions, see what members made, and browse AI tools, skills and plugins.</p>
+  </header>
+
+  <section class="sec">
+    <div class="cat"><h2 data-th="คลับ">Club</h2><i></i></div>
+    <div class="grid">
+      <a class="box" href="club.html" id="club-join">
+        <img src="img/walk/club.jpg" alt="" width="720" height="450">
+        <div class="in"><h3><b data-th="ลงชื่อรอเข้าคลับ">Join the waitlist</b><span data-th="ฟรี">FREE</span></h3>
+        <p data-th="ตอบ 5 คำถามสั้น ๆ แล้วรับลิงก์เชิญตอนคลับเปิด">Answer 5 quick questions and get an invite when the club opens.</p></div>
+      </a>
+      <a class="box" href="ask.html">
+        <img src="img/walk/ask.jpg" alt="" width="720" height="450" loading="lazy">
+        <div class="in"><h3 data-th="บอร์ดถามตอบ">Ask board</h3>
+        <p data-th="ฝากคำถาม AI ไว้ ใครรู้ก็แวะมาช่วยตอบ">Leave an AI question. Anyone who knows can drop by and answer.</p></div>
+      </a>
+      <a class="box" href="showcase.html">
+        <img src="img/walk/showcase.jpg" alt="" width="720" height="450" loading="lazy">
+        <div class="in"><h3 data-th="โชว์ผลงาน">Showcase</h3>
+        <p data-th="ดูว่าคลับสร้างอะไรด้วย AI บ้าง แล้วแชร์งานของคุณ">See what the club has built with AI, and share your own project.</p></div>
+      </a>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="cat"><h2 data-th="คลังเครื่องมือ">Library</h2><i></i></div>
+    <div class="grid">
+      <a class="box" href="tools.html">
+        <img src="img/walk/tools.jpg" alt="" width="720" height="450" loading="lazy">
+        <div class="in"><h3 data-th="เครื่องมือ AI">Tools</h3>
+        <p data-th="เครื่องมือ AI ที่น่ารู้ตอนนี้ แบ่งตามงานที่อยากทำ">AI tools worth knowing right now, sorted by what you want to get done.</p></div>
+      </a>
+      <a class="box" href="skills.html">
+        <img src="img/walk/skills.jpg" alt="" width="720" height="450" loading="lazy">
+        <div class="in"><h3 data-th="สกิล">Skills</h3>
+        <p data-th="สกิลที่ทำให้ใช้ AI ตัวไหนก็เก่งขึ้น พร้อมสิ่งที่ลองทำได้เลย">Skills that make every AI tool better, each with something to try today.</p></div>
+      </a>
+      <a class="box" href="plugins.html">
+        <img src="img/walk/plugins.jpg" alt="" width="720" height="450" loading="lazy">
+        <div class="in"><h3 data-th="ปลั๊กอิน">Plugins</h3>
+        <p data-th="ปลั๊กอินที่ต่อ AI เข้ากับแอปที่ใช้อยู่">Plugins that connect AI to the apps you already use.</p></div>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Sali</span>
+    <span data-th="ทำในเมลเบิร์น ✦">Made in Melbourne ✦</span>
+  </footer>
+</div>
+
+<script src="lang.js"></script>
+</body>
+</html>
