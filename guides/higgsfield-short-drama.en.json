@@ -80,14 +80,19 @@
           "Open the Higgsfield plugin page in ChatGPT, click add, then sign in to Higgsfield. You only do this once",
           {
             "code": "https://chatgpt.com/plugins/higgsfield",
-            "img": "guides/img/higgsfield-short-drama/01-presenter.jpg",
-            "alt": "Frame from my clip, talking about Higgsfield's new feature",
-            "cap": "From my clip"
+            "video": "guides/img/higgsfield-short-drama/step01.mp4",
+            "poster": "guides/img/higgsfield-short-drama/step01.jpg",
+            "cap": "Illustration of this step"
           }
         ],
         [
           "Type /short-drama and tell your story",
-          "Copy the prompt below, fill in the brackets, and attach your character sheet and location image before you send"
+          "Copy the prompt below, fill in the brackets, and attach your character sheet and location image before you send",
+          {
+            "video": "guides/img/higgsfield-short-drama/step02.mp4",
+            "poster": "guides/img/higgsfield-short-drama/step02.jpg",
+            "cap": "Illustration of this step"
+          }
         ],
         [
           "Check the plan and credits before it generates",

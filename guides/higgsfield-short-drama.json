@@ -80,14 +80,19 @@
           "เปิดหน้าปลั๊กอิน Higgsfield ใน ChatGPT กดเพิ่ม แล้วล็อกอินบัญชี Higgsfield ทำครั้งเดียว ครั้งต่อไปเรียกใช้ได้เลย",
           {
             "code": "https://chatgpt.com/plugins/higgsfield",
-            "img": "guides/img/higgsfield-short-drama/01-presenter.jpg",
-            "alt": "ภาพจากคลิป ตอนเล่าว่า Higgsfield เปิดตัวฟีเจอร์ใหม่",
-            "cap": "ภาพจากคลิป"
+            "video": "guides/img/higgsfield-short-drama/step01.mp4",
+            "poster": "guides/img/higgsfield-short-drama/step01.jpg",
+            "cap": "ภาพจำลองขั้นตอน"
           }
         ],
         [
           "พิมพ์ /short-drama แล้วเล่าเรื่อง",
-          "ก๊อปพรอมต์ด้านล่าง เติมข้อมูลในวงเล็บให้ครบ แล้วแนบ character sheet กับภาพสถานที่ก่อนกดส่ง"
+          "ก๊อปพรอมต์ด้านล่าง เติมข้อมูลในวงเล็บให้ครบ แล้วแนบ character sheet กับภาพสถานที่ก่อนกดส่ง",
+          {
+            "video": "guides/img/higgsfield-short-drama/step02.mp4",
+            "poster": "guides/img/higgsfield-short-drama/step02.jpg",
+            "cap": "ภาพจำลองขั้นตอน"
+          }
         ],
         [
           "ดูแผนและเครดิตก่อนเจน",
