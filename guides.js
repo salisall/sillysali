@@ -18,6 +18,13 @@ const TOPICS = ["Image & photo", "Office & productivity", "Presentation", "AI vi
 const TOOLS  = ["ChatGPT", "Gamma", "HeyGen", "Higgsfield", "Claude", "CapCut", "Multi-tool"];
 
 const GUIDES = [
+  { // keyword ดราม่า
+    slug: "higgsfield-short-drama", title: "Higgsfield × ChatGPT: สร้างละครสั้นจากเรื่องของเรา",
+    desc: "พรอมต์ character sheet + ภาพสถานที่ แล้วสั่ง /short-drama ใน ChatGPT",
+    topic: "AI video", tool: "Higgsfield", keyword: "ดราม่า", count: "5 ขั้น", isNew: true,
+    titleEn: "Higgsfield × ChatGPT: turn your story into a short drama",
+    descEn: "Character sheet + location prompts, then /short-drama in ChatGPT", countEn: "5 steps"
+  },
   { // keyword CapCut
     slug: "chatgpt-capcut", title: "ChatGPT × CapCut: สร้างโมชั่น AI แล้วแก้ต่อบนไทม์ไลน์ได้เลย",
     desc: "ติดตั้งปลั๊กอิน ให้ ChatGPT คิดไอเดีย เขียนพรอมต์ สร้างโมชั่น + 8 สไตล์ให้ก๊อป",

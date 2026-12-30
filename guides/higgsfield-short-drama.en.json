@@ -1,0 +1,129 @@
+{
+  "title": "Higgsfield × ChatGPT: turn your story into a short drama",
+  "uses": "✦ Uses ChatGPT + the Higgsfield plugin (/short-drama command) · uses Higgsfield credits",
+  "subtitle": "Tell ChatGPT your story and attach one photo of your character. Higgsfield plans the script, cast and scenes, and tells you the credit cost before it generates",
+  "link": {
+    "url": "https://higgsfield.ai/mcp?tab=chatgpt",
+    "text": "✨ Higgsfield's page on connecting to ChatGPT",
+    "label": "Open Higgsfield ↗"
+  },
+  "greeting": "Thanks for commenting ดราม่า (drama) 😊 Here's the prompt and how to make a short drama from my clip",
+  "sections": [
+    {
+      "type": "cards",
+      "label": "before we start",
+      "heading": "What you need",
+      "items": [
+        [
+          "The ChatGPT app",
+          "The app or chatgpt.com, signed in to your account"
+        ],
+        [
+          "A Higgsfield account + credits",
+          "Videos made through ChatGPT use Higgsfield credits, not ChatGPT"
+        ],
+        [
+          "A character sheet",
+          "Your character from 3 angles in one image, so the face and outfit stay the same in every scene (step 1)"
+        ],
+        [
+          "A location image",
+          "The background of the scene, with no people in it (step 2)"
+        ],
+        [
+          "A story to tell",
+          "2–3 sentences is enough: who, what happens, how it ends"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "label": "prepare first",
+      "heading": "Prepare your images first",
+      "intro": "Copy each prompt into ChatGPT or any image app you use, and fill in the brackets for your story",
+      "items": [
+        [
+          "Make a character sheet",
+          "Attach a clear photo of the person who will play the main character, then paste this prompt. You get full body, front and side views in one image",
+          {
+            "prompt": {
+              "title": "Character sheet prompt",
+              "text": "Create a character sheet of the person in the attached photo: 3 panels side by side in one image, 16:9\nLeft panel: full body, standing straight, outfit visible from head to toe\nMiddle panel: front-facing close-up, down to the shoulders\nRight panel: side profile, facing right\nOutfit: [e.g. cream shirt with rolled sleeves, grey slacks, black heels]\nPlain grey background, soft studio light, photorealistic\nSame face, hair and outfit in all 3 panels. No text in the image"
+            },
+            "img": "guides/img/higgsfield-short-drama/character-sheet.jpg",
+            "alt": "Example 3-angle character sheet",
+            "cap": "The character sheet used in my clip"
+          }
+        ],
+        [
+          "Make the location",
+          "One image per location, with no people, because the character comes from the character sheet",
+          {
+            "prompt": {
+              "title": "Location prompt",
+              "text": "Create a location image for a drama scene, with no people in it, aspect ratio [9:16 or 16:9 to match the video]\nLocation: [e.g. a 90s study room, wooden desk, old CRT computer, warm lamp light at night]\nProps: [e.g. certificates on the wall, curtains, a trophy, a bookshelf]\nEye-level camera, realistic like a film set. No text in the image"
+            },
+            "img": "guides/img/higgsfield-short-drama/location.jpg",
+            "alt": "Example location, a 90s study room",
+            "cap": "The location used in my clip"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "label": "step by step",
+      "heading": "Make the drama in ChatGPT",
+      "items": [
+        [
+          "Connect Higgsfield to ChatGPT",
+          "Open the Higgsfield plugin page in ChatGPT, click add, then sign in to Higgsfield. You only do this once",
+          {
+            "code": "https://chatgpt.com/plugins/higgsfield",
+            "img": "guides/img/higgsfield-short-drama/01-presenter.jpg",
+            "alt": "Frame from my clip, talking about Higgsfield's new feature",
+            "cap": "From my clip"
+          }
+        ],
+        [
+          "Type /short-drama and tell your story",
+          "Copy the prompt below, fill in the brackets, and attach your character sheet and location image before you send"
+        ],
+        [
+          "Check the plan and credits before it generates",
+          "ChatGPT plans the script, episodes, scenes and cast, and tells you how many credits it needs. Read it all and ask for any changes",
+          {
+            "img": "guides/img/higgsfield-short-drama/03-plan.jpg",
+            "alt": "Frame from my clip, explaining that it plans everything and shows credits first",
+            "cap": "From my clip"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "prompts",
+      "label": "copy-paste",
+      "heading": "The /short-drama prompt",
+      "intro": "Paste it into ChatGPT and fill in the brackets. Leave a field empty if you're not sure and it will ask you",
+      "items": [
+        [
+          "Full prompt",
+          "/short-drama Use @Higgsfield to make a short drama from my story\n\nStory: [2–3 sentences: who, what happens, how it ends]\nGenre and mood: [e.g. heartfelt / romantic / drama with a twist]\nMain character: [name, age, personality], looks like the attached photo\nOther characters: [names, and how they relate to the main character]\nLocation: [e.g. an old office, evening light through the curtains]\nVisual style: [e.g. realistic, like a Japanese or Korean film]\nAspect ratio: [9:16 or 16:9]\nLength: [number of episodes, and seconds per episode]\nDialogue language: [English]\n\nWhat I want:\n1. Write the script and split it into episodes and scenes. Hook the viewer in the first 3 seconds\n2. Keep each character's face, outfit and voice the same in every scene\n3. Make the acting natural, with short lines like real people talking\n4. Send me the whole plan with the credit cost first, and do not generate until I approve\n5. If anything is missing, ask me first"
+        ],
+        [
+          "Example story (use it for the first two fields)",
+          "Story: A woman is about to drag her 2026 folder into the trash, but the computer asks if she's sure. She looks back at the whole year, from graduation day to a goodbye at the airport, and in the end she decides to keep it\nGenre and mood: heartfelt, nostalgic"
+        ]
+      ]
+    },
+    {
+      "type": "tips",
+      "label": "tip",
+      "heading": "Tips",
+      "items": [
+        "Always ask for the plan and credit cost first, then approve, so no credits go to waste",
+        "Start with a short story of 1–2 episodes, then go longer once you like the look"
+      ]
+    }
+  ]
+}
